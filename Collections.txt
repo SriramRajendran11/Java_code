@@ -1,0 +1,1597 @@
+//Collections:
+
+
+
+
+//Two pointer
+//Maximum sum of any subarray of size k
+//For array: [-1, 2, 3, 3, 4, 5, -1]
+
+//Subarrays of size 4 are:
+//[-1, 2, 3, 3] → sum = 7
+//[2, 3, 3, 4] → sum = 12
+//[3, 3, 4, 5] → sum = 15
+//[3, 4, 5, -1] → sum = 11
+
+ Maximum sum = 15
+
+
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    int arr[] = {-1, 2, 3, 3, 4, 5, -1};
+// 	    int k = 4;
+// 	    int sum = 0 ;
+// 	    int n= arr.length;
+// 	    for(int i=0;i<k;i++){
+// 	        sum += arr[i];
+// 	    }
+// 	    int ans = sum;
+// 	    for(int i=k;i<n;i++){
+// 	        sum = ans - arr[i-k] + arr[i];
+// 	        ans = Math.max(sum, ans);
+// 	    }
+// 	    System.out.print(ans);
+	    
+// 	}
+// }
+
+
+// ans :15 
+
+
+
+
+//  Just to generate subarrays:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//                 for(int k=i;k<=j;k++){
+//                     System.out.print(arr[k] + " ");
+//                 }
+//                 System.out.println();
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+// 2 
+// 2 5 
+// 2 5 1 
+// 2 5 1 7 
+// 2 5 1 7 10 
+
+// 5 
+// 5 1 
+// 5 1 7 
+// 5 1 7 10 
+
+// 1 
+// 1 7 
+// 1 7 10 
+
+// 7 
+// 7 10 
+
+// 10 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//ArrayList:
+
+//List of Integers:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+        
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//                 List<Integer> lis = new ArrayList<>();
+//                 for(int k=i;k<=j;k++){
+//                     lis.add(arr[k]);
+                    
+//                 }
+//                 System.out.print(lis + " ");
+                
+//             }
+//             System.out.println();
+            
+//         }
+        
+//     }
+// }
+
+
+
+
+// [2] [2, 5] [2, 5, 1] [2, 5, 1, 7] [2, 5, 1, 7, 10] 
+// [5] [5, 1] [5, 1, 7] [5, 1, 7, 10] 
+// [1] [1, 7] [1, 7, 10] 
+// [7] [7, 10] 
+// [10] 
+
+
+
+
+
+
+//List of List of Integer
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+//         List<List<Integer>> list = new ArrayList<>();
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//             List<Integer> sub = new ArrayList<>();
+//             for(int k=i;k<=j;k++){
+//                 sub.add(arr[k]);
+//             }
+//             list.add(sub);
+        
+//         }
+//     }
+//     System.out.print(list);
+//     }
+// }
+
+
+// [[2], [2, 5], [2, 5, 1], [2, 5, 1, 7], [2, 5, 1, 7, 10], [5], [5, 1], [5, 1, 7], [5, 1, 7, 10], 
+//[1], [1, 7], [1, 7, 10], [7], [7, 10], [10]]
+
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+//         int n = arr.length;
+//         List<List<Integer>> list = new ArrayList<>();
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//                 List<Integer> lis = new ArrayList<>();
+//                 for(int k=i;k<=j;k++){
+//                     lis.add(arr[k]);
+//                 }
+//                 list.add(lis);
+//             }
+//         }
+        
+//         // for(List<Integer> lis : list){
+//         //     System.out.println(lis);
+//         // }
+        
+        
+//         for(int i=0;i<list.size();i++){
+//             System.out.println(list.get(i));
+//         }
+//     }
+// }
+
+
+
+// [2]
+// [2, 5]
+// [2, 5, 1]
+// [2, 5, 1, 7]
+// [2, 5, 1, 7, 10]
+// [5]
+// [5, 1]
+// [5, 1, 7]
+// [5, 1, 7, 10]
+// [1]
+// [1, 7]
+// [1, 7, 10]
+// [7]
+// [7, 10]
+// [10]
+
+
+
+// To add multiple elements at once into ArrayList:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         System.out.print(list);
+//     }
+// }
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         int n = list.size();
+//         List<Integer> sum = new ArrayList<>();
+//         for(int i=n-1;i>=0;i--){
+//             sum.add(list.get(i));
+//         }
+//         System.out.print(sum);
+//     }
+    
+// }
+
+
+// [5, 4, 3, 2, 1]
+
+
+
+
+//Another way
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         int i=0;
+//         int j=list.size() - 1;
+//         while(i<j){
+//             int temp = list.get(i);
+//             list.set(i, list.get(j));
+//             list.set(j, temp);
+            
+//             i++;
+//             j--;
+//         }
+//         System.out.print(list);
+//     }
+// }
+
+
+// [5, 4, 3, 2, 1]
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 2, 3, 4, 4, 5));
+//         int n = list.size();
+//         Set<Integer> set = new HashSet<>();
+//         List<Integer> fin = new ArrayList<>();
+        
+        
+//         for(int var:list){
+//             if(!set.contains(var)){
+//                 set.add(var);
+//                 fin.add(var);
+//             }
+//         }
+//         System.out.print(fin);
+//     }
+// }
+
+
+// [1, 2, 3, 4, 5]
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(10, 20, 4, 45, 99));
+//         //int a = 1;
+//         int a = list.get(0);
+//         for(int var:list){
+//             a = Math.max(a, var);
+//         }
+//         System.out.print(a);
+//     }
+// }
+
+// ans: 99
+
+
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<List<Integer>> mal = new ArrayList<>();
+//         List<Integer> ans = new ArrayList<>();
+//         mal.add(Arrays.asList(1, 2, 3));
+//         mal.add(Arrays.asList(4, 5, 6));
+//         for(List<Integer> var : mal){
+//             for(int num : var){
+//                 ans.add(num);
+//             }
+            
+//         }
+//         System.out.print(ans);
+//     }
+// }
+
+
+// [1, 2, 3, 4, 5, 6];
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         int k = 2;
+//         Collections.rotate(list, k);
+//         System.out.print(list);
+//     }
+// }
+
+
+
+
+// [4, 5, 1, 2, 3];
+
+
+
+
+
+
+
+//Array Rotation:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>(Arrays.asList(1, 2, 3, 4, 5));
+//         int k = 2;
+//         List<Integer> soln = new ArrayList<>();
+//         int n = list.size();
+//         k = k%n;
+//         for(int i=n-k;i<n;i++){
+//             soln.add(list.get(i));
+//         }
+//         for(int i=0;i<n-k;i++){
+//             soln.add(list.get(i));
+//         }
+//         System.out.print(soln);
+//     }
+// }
+
+
+
+// [4, 5, 1, 2, 3]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//HashSet:
+
+
+//Basic opreations:
+
+// import java.util.*;
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    Set<Integer> set = new HashSet<>(Set.of(10, 20, 30, 40, 50));
+// 	    set.remove(30);
+// 	    System.out.println(set.contains(20));
+// 	    System.out.print(set);
+	    
+// 	}
+// }
+
+
+
+
+
+
+
+
+
+
+
+//Removing duplicates:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Set<Integer> set = new LinkedHashSet<>();
+//         int arr[] = {1, 2, 2, 3, 3, 4, 4, 5};
+//         System.out.println(Arrays.toString(arr));
+//         int n = arr.length;
+//         for(int var : arr){
+//             set.add(var);
+//         }
+//         System.out.print(set);
+//     }
+// }
+
+
+//[1, 2, 3, 4, 5]
+
+
+
+
+
+
+
+
+
+//Merging sets:  to maintain insertion order, each element has to added individually
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Set<Integer> set1 = new LinkedHashSet<>();
+//         set1.add(1);
+//         set1.add(2);
+//         set1.add(3);
+//         Set<Integer> set2 = new LinkedHashSet<>();
+//         set2.add(4);
+//         set2.add(5);
+//         set2.add(6);
+//         set1.addAll(set2);
+// //         for(int var : set2){
+// //             set1.add(var);
+// //         }
+//          System.out.print(set1);
+//     }
+// }
+
+
+
+//[1, 2, 3, 4, 5, 6]
+
+
+
+
+
+
+
+
+//Set intersection:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Set<Integer> set1 = new HashSet<>(Set.of(1, 2, 3, 4));
+//         Set<Integer> set2 = new HashSet<>(Set.of(3, 4, 5, 6));
+//         Set<Integer> ans = new HashSet<>();
+        
+        
+//         //set1.retainAll(set2);
+        
+//         for(int var : set2){
+//             if(set1.contains(var)){
+//                 ans.add(var);
+//             }
+//         }
+//         System.out.print(ans);
+//     }
+// }
+
+
+//[3, 4]
+
+
+
+
+
+
+//Difference of two set:
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Set<Integer> set1 = new HashSet<>(Set.of(1, 2, 3, 4));
+//         Set<Integer> set2 = new HashSet<>(Set.of(3, 4, 5, 6));
+//         Set<Integer> ans = new HashSet<>();
+        
+//         for(int var : set2){
+//             if(set1.contains(var)){
+//                 ans.add(var);
+//             }
+//         }
+        
+//         for(int var : ans){
+//             if(set1.contains(var)){
+//                 set1.remove(var);
+//             }
+//         }
+        
+//         for(int var : ans){
+//             if(set2.contains(var)){
+//                 set2.remove(var);
+//             }
+//         }
+        
+//         System.out.println(set1);
+//         System.out.print(set2);
+        
+//         // ans.addAll(set1);
+//         // set1.removeAll(set2);
+//         // set2.removeAll(ans);
+        
+//         // System.out.println(set1);
+//         // System.out.println(set2);
+        
+//     }
+// }
+
+
+//[1, 2]
+//[5, 6]
+
+
+
+
+
+
+//Repeated Elements:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {1, 5, 6, 3, 4, 2, 3, 3, 4, 5, 6, 7 };
+//         Set<Integer> set = new HashSet<>();
+//         Set<Integer> res = new HashSet<>();
+//         for(int var : arr){
+//             if(!set.contains(var)){
+//                 set.add(var);
+//             }
+//             else{
+//                 res.add(var);
+//             }
+            
+//         }
+//         System.out.print(res);
+//     }
+// }
+
+
+//[3, 4, 5 ,6]
+
+
+
+
+
+
+//First Repeated Element:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {5, 3, 4, 2, 3, 5, 1};
+//         Set<Integer> set = new HashSet<>();
+        
+//         for(int var : arr){
+//             if(!set.contains(var)){
+//                 set.add(var);
+//             }
+//             else{
+//                 System.out.print(var);
+//                 break;
+//             }
+//         }
+//     }
+// }
+
+
+
+//o/p : 3
+
+
+
+
+
+
+
+
+
+
+
+
+//Finding unique elements:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "Java is fun and Java is powerful";
+//         int n = a.length();
+//         String words[] = a.split(" ");
+//         Set<String> set = new HashSet<>();
+//         Set<String> ans = new HashSet<>();
+//         System.out.println(Arrays.toString(words));
+        
+        
+//         for(String var: words){
+//             if(!set.contains(var)){
+//                 set.add(var);
+//             }
+//             else{
+//                 ans.add(var);
+//             }
+//         }
+//         System.out.print(ans);
+//     }
+// }
+
+
+
+
+
+// [Java, is, fun, and, Java, is, powerful]
+// [Java, is]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Conversions:
+
+
+
+//String to int:
+
+// public class Main{
+//     public static void main(String args[]){
+// String str = "123";
+// int num = Integer.parseInt(str);
+
+// System.out.println(num); 
+//System.out.println(num + 10); 
+
+// }
+// }
+
+
+//123
+//133
+
+
+
+
+
+//int to string:
+
+// public class Main{
+//     public static void main(String args[]){
+//         int num = 456;
+//         String str = String.valueOf(num);
+
+//         System.out.println(str ); 
+//         System.out.println(str + 10 ); 
+//     }
+// }
+
+
+//456
+//45610
+
+
+
+
+
+
+//String[] to String:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String arr[] = {"Java", "is","fun"};
+//         String str = String.join(" ", arr);
+//         System.out.print(str);
+//     }
+// }
+
+
+//Java is fun
+
+
+
+
+
+//String to string[]:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String str = "Java is fun";
+//         System.out.println(str);
+//         String [] arr = str.split(" ");
+//         System.out.println(Arrays.toString(arr));
+//     }
+// }
+
+
+//Java is fun
+//[Java, is, fun]
+
+
+
+
+
+
+//int to String[]:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int num = 789;
+//         String[] arr = String.valueOf(num).split("");
+//         System.out.println(Arrays.toString(arr));
+//     }
+// }
+
+
+// [7, 8, 9]
+
+
+
+
+//String to char[]:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String str = "programming";
+//         char ch[] = str.toCharArray();
+//         System.out.print(Arrays.toString(ch));
+        
+        
+//     }
+// }
+
+
+// [p, r, o, g, r, a, m, m, i, n, g];
+
+
+
+
+
+
+
+
+
+//Conversion:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String str  = "123";
+//         int n = Integer.parseInt(str);
+//         System.out.println(n);
+//         System.out.println(n + 10);
+//         System.out.println();
+        
+        
+//         int a = 777;
+//         String s = String.valueOf(a);
+//         System.out.println(s);
+//         System.out.println(s + 10);
+//         System.out.println();
+        
+        
+        
+//         String q = "Java is fun";
+//         String arr[] = q.split(" ");
+//         System.out.println(q);
+//         System.out.println(Arrays.toString(arr));
+//         System.out.println();
+        
+        
+//         String ar[] = {"Java", "is","fun"};
+//         String as = String.join(" ",arr);
+//         System.out.println(Arrays.toString(ar));
+//         System.out.println(as);
+//         System.out.println();
+        
+        
+        
+//         int g = 987;
+//         String h[] = String.valueOf(g).split("");
+//         System.out.println(g);
+//         System.out.println(Arrays.toString(h));
+//         System.out.println();
+
+
+
+//         String str = "programming";
+//         char ch[] = str.toCharArray();
+//         System.out.print(Arrays.toString(ch));
+        
+//     }
+// }
+
+
+
+// 123
+// 133
+
+// 777
+// 77710
+
+// Java is fun
+// [Java, is, fun]
+
+// [Java, is, fun]
+// Java is fun
+
+// 987
+// [9, 8, 7]
+
+//[p, r, o, g, r, a, m, m, i, n, g];
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// HashMap:
+
+// basic Opreations:
+
+// import java.util.*;
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    Map<String, Integer> map = new HashMap<>();
+// 	    map.put("Mike", 123);
+// 	    map.put("Saul", 321);
+// 	    map.put("Jesse", 432);
+// 	    map.put("Walt", 456);
+// 	    System.out.println(map);
+	    
+// 	    for(String var : map.keySet()){
+// 	        if(map.get(var) == 123){
+// 	            System.out.println(var);
+// 	        }
+// 	    }
+	    
+// 	    map.putIfAbsent("Hank", 911);
+// 	    map.putIfAbsent("Skyler", 999);
+// 	    System.out.println(map);
+	    
+// 	    map.remove("Skyler");
+// 	    System.out.println(map);
+	    
+// 	    System.out.println(map.containsKey("Saul"));
+// 	    System.out.println(map.containsValue(345));
+	    
+// 	}
+// }
+
+
+
+// {Walt=456, Mike=123, Jesse=432, Saul=321}
+// Mike
+// {Walt=456, Mike=123, Jesse=432, Saul=321, Hank=911, Skyler=999}
+// {Walt=456, Mike=123, Jesse=432, Saul=321, Hank=911}
+// true
+// false
+
+
+
+
+
+
+
+
+
+//Word Frequency:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String str = "Java is fun and Java is powerful";
+//         String arr[] = str.split(" ");
+//         System.out.println(Arrays.toString(arr));
+//         Map<String , Integer> map = new HashMap<>();
+//         int n = arr.length;
+//         for(String var : arr){
+//             if(map.containsKey(var)){
+//                 map.put(var, map.get(var) + 1);
+//             }
+//             else{
+//                 map.put(var, 1);
+//             }
+//         }
+//         System.out.print(map);
+//     }
+// }
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String str = "Java is fun and Java is powerful";
+//         String arr[] = str.split(" ");
+//         System.out.println(Arrays.toString(arr));
+//         Map<String , Integer> map = new HashMap<>();
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             if(map.containsKey(arr[i])){
+//                 map.put(arr[i], map.get(arr[i]) + 1);
+//             }
+//             else{
+//                 map.put(arr[i], 1);
+//             }
+//         }
+//         System.out.print(map);
+//     }
+// }
+
+
+// [java, is, fun, and, java, is, powerful]
+// {java=2, is=2, fun=1, and=1, powerful=1}
+
+
+
+
+
+//basic programing:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Map<String, Integer> map = new HashMap<>(Map.of("Mike", 77, "Saul", 64, "Jesse" ,78, "Hank", 86,"Walt", 80));
+//         System.out.println(map);
+//         map.put("Saul", 77);
+//         System.out.println(map);
+//         int a = 1;
+//         for(int var : map.values()){
+//             a = Math.max(a, var);
+//         }
+//         for(Map.Entry<String, Integer> entry : map.entrySet()){
+//             if(entry.getValue() == a){
+//                 System.out.print(entry.getKey());
+//             }
+//         }
+//     }
+// }
+
+
+// {Mike=77, Saul=64, Jesse=78, Hank=86, Walt=80}
+// {Mike=77, Saul=77, Jesse=78, Hank=86, Walt=80}
+// Hank
+
+
+
+
+
+
+
+//First non repeating character:
+
+
+//import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String str = "programming";
+//         Map<Character, Integer> map = new HashMap<>();
+//         char ch[] = str.toCharArray();
+//         System.out.println(Arrays.toString(ch));
+//         int n = ch.length;
+//         for(int i=0;i<n;i++){
+//             if(map.containsKey(ch[i])){
+//                 map.put(ch[i], map.get(ch[i]) + 1);
+//             }
+//             else{
+//                 map.put(ch[i], 1);
+//             }
+//         }
+//         System.out.println(map);
+        
+//         for(int i=0;i<n;i++){
+//             if(map.get(ch[i]) ==1){
+//                 System.out.print("First non-repeating character: " + ch[i]);
+//                 break;
+//             }
+//         }
+//     }
+// }
+
+
+// [p, r, o, g, r, a, m, m, i, n, g]
+// {p=1, r=2, o=1, g=2, a=1, m=2, i=1, n=1}
+// First non-repeating character: p
+
+
+
+
+
+
+
+
+//Anagram:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "listen";
+//         String b = "silent";
+        
+//         char ch[] = a.toCharArray();
+//         char chh[] = b.toCharArray();
+        
+//         int m = chh.length;
+//         int n = ch.length;
+        
+//         Map<Character, Integer> map = new HashMap<>();
+//         for(int i=0;i<n;i++){
+//             if(map.containsKey(ch[i])){
+//                 map.put(ch[i], map.get(ch[i]) + 1);
+//             }
+//             else{
+//                 map.put(ch[i], 1);
+//             }
+//         }
+//         System.out.println(map);
+        
+//         for(int i=0;i<m;i++){
+//             if(map.containsKey(ch[i])){
+//                 map.put(ch[i], map.get(ch[i]) - 1);
+//             }
+//             else{
+//                 continue;
+//             }
+//         }
+//         System.out.println(map);
+//         int s = map.size();
+//         boolean isAnagram = true;
+        
+//         for(int var : map.values()){
+//             if(var !=0){
+//                 isAnagram = false;
+//                 break;
+//             }
+//         }
+//         if(isAnagram){
+//             System.out.print("Anagram");
+//         }
+//         else{
+//             System.out.print("Not Anagram");
+//         }
+
+//     }
+// }
+
+
+// {l=1, i=1, s=1, t=1, e=1, n=1}
+// {l=0, i=0, s=0, t=0, e=0, n=0}
+// Anagram
+
+
+
+
+
+
+
+
+//Frequency:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {1, 2, 2, 3, 1, 4, 2};
+//         Map<Integer, Integer> map = new HashMap<>();
+//         for(int var : arr){
+//             if(map.containsKey(var)){
+//                 map.put(var, map.get(var) + 1);
+//             }
+//             else{
+//                 map.put(var,1);
+//             }
+//         }
+//         System.out.println(map);
+        
+//         for(Map.Entry<Integer, Integer> entry : map.entrySet()){
+//             System.out.println(entry.getKey() + "->" + entry.getValue());
+//         }
+//     }
+// }
+
+
+
+
+
+// {1=2, 2=3, 3=1, 4=1}
+// 1 -> 2
+// 2 -> 3
+// 3 -> 1
+// 4 -> 1
+
+
+
+
+
+//String Builder:
+
+// import java.util.*;
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    StringBuilder sb = new StringBuilder();
+// 	    sb.append("Java");
+// 	    sb.append(" is fun");
+// 	    System.out.println(sb);
+// 	    sb.insert(4, ",");
+//         System.out.println(sb);
+//         sb.replace(0, 4, "Javaa");
+//         System.out.println(sb);
+//         sb.deleteCharAt(4);
+//         System.out.println(sb);
+//         // sb.delete(0, 4);
+//         // System.out.println(sb);
+//         sb.reverse();
+//         System.out.println(sb);
+//         System.out.println(sb.charAt(1));
+//         System.out.println(sb.length());
+//         sb.reverse();
+//         System.out.println(sb);
+//         System.out.println(sb.substring(0,4));
+//         System.out.println(sb.substring(9, 12));
+//         System.out.println(sb.substring(4));
+//         System.out.println(sb.substring(8));
+// 	}
+// }
+
+
+
+// Java is fun
+// Java, is fun
+// Javaa, is fun
+// Java, is fun
+// nuf si ,avaJ
+// u
+// 11
+// Java, is fun
+// Java
+// fun
+//, is fun 
+// fun
+
+
+
+
+//Colletions references:
+
+
+// import java.util.*;
+
+// public class DSFunctionsDemo {
+//     public static void main(String[] args) {
+
+//         // ----------------- ARRAYLIST FUNCTIONS -----------------
+//         System.out.println("=== ARRAYLIST ===");
+
+//         List<Integer> list = new ArrayList<>();
+
+//         list.add(10); // add element
+//         list.add(20);
+//         list.add(10); // duplicate allowed
+//         System.out.println("List after add: " + list);
+
+//         System.out.println("Element at index 1: " + list.get(1)); // get by index
+
+//         list.set(1, 25);  // set element at index
+//         System.out.println("After set: " + list);
+
+//         list.remove(Integer.valueOf(10)); // removes first occurrence of 10
+//         System.out.println("After remove: " + list);
+
+//         System.out.println("Contains 25? " + list.contains(25)); // search
+
+//         System.out.println("Size of list: " + list.size()); // size
+
+//         Collections.sort(list); // sort list
+//         System.out.println("After sort: " + list);
+
+
+//         // ----------------- HASHSET FUNCTIONS -----------------
+//         System.out.println("\n=== HASHSET ===");
+
+//         Set<Integer> set = new HashSet<>();
+
+//         set.add(10);
+//         set.add(20);
+//         set.add(10); // duplicate - ignored
+//         System.out.println("Set after add: " + set);
+
+//         set.remove(20); // remove element
+//         System.out.println("After remove: " + set);
+
+//         System.out.println("Contains 10? " + set.contains(10)); // search
+
+//         System.out.println("Size of set: " + set.size());
+
+//         set.clear(); // clear all
+//         System.out.println("After clear: " + set);
+
+
+//         // ----------------- HASHMAP FUNCTIONS -----------------
+//         System.out.println("\n=== HASHMAP ===");
+
+//         Map<String, Integer> map = new HashMap<>();
+
+//         map.put("apple", 3);  // add key-value
+//         map.put("banana", 5);
+//         map.put("apple", 10); // update same key value
+//         System.out.println("Map after put: " + map);
+
+//         System.out.println("Get apple: " + map.get("apple")); // access value by key
+
+//         System.out.println("Contains key 'banana'? " + map.containsKey("banana"));
+//         System.out.println("Contains value 5? " + map.containsValue(5));
+
+//         map.remove("banana"); // remove key-value pair
+//         System.out.println("After remove: " + map);
+
+//         System.out.println("All keys: " + map.keySet()); // view keys
+//         System.out.println("All values: " + map.values()); // view values
+
+//         map.clear(); // clear all
+//         System.out.println("After clear: " + map);
+//     }
+// }
+
+
+
+
+//Sliding Window:
+
+// public class SlidingWindow {
+//     static int maxSumSubArray(int[] a, int k) {
+//         int wSum = 0;
+//         int mSum = Integer.MIN_VALUE;
+
+//         for(int i = 0; i < k; i++) {
+//             wSum += a[i];
+//         }
+
+//         for(int i = k; i < a.length; i++) {
+//             wSum = wSum - a[i - k] + a[i];
+//             mSum = Math.max(mSum, wSum);
+//         }
+
+//         return mSum;
+//     }
+
+//     public static void main(String[] args) {
+//         int[] a = {2, 9, 31, -4, 21, 7};
+//         int k = 3;
+//         System.out.println(maxSumSubArray(a, k));
+//     }
+// }
+
+
+//Stack:
+
+// import java.util.*;
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    Stack <Integer> stack = new Stack<>();
+// 	    stack.push(20);
+// 	    stack.push(30);
+// 	    System.out.println(stack);
+// 	    stack.push(40);
+// 	    stack.push(50);
+// 	    stack.push(60);
+// 	    System.out.println(stack);
+// 	    stack.pop();
+// 	    System.out.println(stack);
+// 	    int var = stack.peek();
+// 	    System.out.println(var);
+// 	    System.out.println(stack.peek());
+// 	    System.out.println(stack.isEmpty());
+// 	    System.out.println(stack.size()); //size = top+1 (size=total length & top = index value)  
+// 	}
+// }
+
+
+
+//Stack implementation :
+
+// class Stack {
+//     int top;
+//     int[] arr;
+//     int capacity;
+
+//     // Constructor
+//     public Stack(int size) {
+//         capacity = size;
+//         arr = new int[size];
+//         top = -1; // stack is initially empty
+//     }
+
+//     // Push operation
+//     public void push(int x) {
+//         if (top == capacity - 1) {
+//             System.out.println("Stack Overflow!");
+//             return;
+//         }
+//         arr[++top] = x;
+//         System.out.println(x + " pushed");
+//     }
+
+//     // Pop operation
+//     public int pop() {
+//         if (top == -1) {
+//             System.out.println("Stack Underflow!");
+//             return -1;
+//         }
+//         return arr[top--];
+//     }
+
+//     // Peek operation
+//     public int peek() {
+//         if (top == -1) {
+//             System.out.println("Stack is Empty!");
+//             return -1;
+//         }
+//         return arr[top];
+//     }
+
+//     // Check if stack is empty
+//     public boolean isEmpty() {
+//         return top == -1;
+//     }
+
+//     // Size of stack
+//     public int size() {
+//         return top + 1;
+//     }
+// }
+
+// public class Main {
+//     public static void main(String[] args) {
+//         Stack s = new Stack(5);
+
+//         s.push(10);
+//         s.push(20);
+//         s.push(30);
+
+//         System.out.println("Top element: " + s.peek()); // 30
+//         System.out.println("Popped: " + s.pop()); // removes 30
+//         System.out.println("Popped: " + s.pop()); // removes 20
+
+//         System.out.println("Size: " + s.size()); // 1
+//     }
+// }
+
+
+
+//Queue:
+
+// import java.util.*;
+
+// public class QueueExample {
+//     public static void main(String[] args) {
+//         Queue<Integer> q = new LinkedList<>();
+
+//         q.add(10); // enqueue
+//         q.add(20);
+//         q.add(30);
+
+//         System.out.println(q); // [10, 20, 30]
+
+//         System.out.println(q.remove()); // dequeue -> 10
+//         System.out.println(q.peek());   // front -> 20
+//         System.out.println(q.isEmpty()); // false
+//         System.out.println(q.size());    // 2
+//     }
+// }
+
+
+
+//Queue Implementation:
+
+// class Queue {
+//     private int[] arr;
+//     private int front;
+//     private int rear;
+//     private int capacity;
+//     private int count;
+
+//     // Constructor
+//     public Queue(int size) {
+//         arr = new int[size];
+//         capacity = size;
+//         front = 0;
+//         rear = -1;
+//         count = 0;
+//     }
+
+//     // Enqueue → Insert at rear
+//     public void enqueue(int value) {
+//         if (isFull()) {
+//             System.out.println("Queue Overflow! Cannot insert " + value);
+//             return;
+//         }
+//         rear++;
+//         arr[rear] = value;
+//         count++;
+//         System.out.println(value + " inserted");
+//     }
+
+//     // Dequeue → Remove from front
+//     public int dequeue() {
+//         if (isEmpty()) {
+//             System.out.println("Queue Underflow! Nothing to remove");
+//             return -1;
+//         }
+//         int removed = arr[front];
+
+//         for (int i = 0; i < rear; i++) {
+//             arr[i] = arr[i + 1]; // shift elements left
+//         }
+
+//         rear--;
+//         count--;
+//         return removed;
+//     }
+
+//     // Peek → See front element
+//     public int peek() {
+//         if (isEmpty()) {
+//             System.out.println("Queue is empty!");
+//             return -1;
+//         }
+//         return arr[front];
+//     }
+
+//     // Check if Queue is empty
+//     public boolean isEmpty() {
+//         return count == 0;
+//     }
+
+//     // Check if Queue is full
+//     public boolean isFull() {
+//         return count == capacity;
+//     }
+
+//     // Size of queue
+//     public int size() {
+//         return count;
+//     }
+
+//     // Display queue
+//     public void display() {
+//         if (isEmpty()) {
+//             System.out.println("Queue is empty");
+//             return;
+//         }
+//         System.out.print("Queue: ");
+//         for (int i = 0; i <= rear; i++) {
+//             System.out.print(arr[i] + " ");
+//         }
+//         System.out.println();
+//     }
+// }
+
+// // Driver Class
+// public class Main {
+//     public static void main(String[] args) {
+//         Queue q = new Queue(5);
+
+//         q.enqueue(10);
+//         q.enqueue(20);
+//         q.enqueue(30);
+
+//         q.display();
+
+//         System.out.println("Dequeued: " + q.dequeue());
+//         q.display();
+
+//         System.out.println("Front element: " + q.peek());
+//         System.out.println("Queue size: " + q.size());
+//         System.out.println("Is queue empty? " + q.isEmpty());
+//         System.out.println("Is queue full? " + q.isFull());
+//     }
+// }

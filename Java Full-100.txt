@@ -1,0 +1,4117 @@
+/*class hello{
+    public static void main(String args[])
+    {
+        int container = 100;
+        String Rocky = "Salam Rocky Bhai";
+        String container2 = Rocky;
+        System.out.println(container);
+        System.out.print(container2);
+    }}*/
+
+
+/*class hello{
+    public static void main(String args[])
+    {
+        int a=100,b=200,c=700;
+        System.out.print(a+b+c);
+    }}*/
+
+    /*import java.util.Scanner;
+    class hello{
+        public static void main(String args[])
+        {
+            Scanner Rc = new Scanner(System.in);
+            int a = Rc.nextInt();
+            int b = Rc.nextInt();
+            int c = Rc.nextInt();
+            System.out.print(a+b+c);
+        }
+    }*/
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        String a = sc.nextLine();
+        System.out.print(a);
+    }
+}*/
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        String b = sc.nextLine();
+        String c = sc.nextLine();
+        int a =sc.nextInt();
+        System.out.println("My name is " + b);
+        System.out.println("My age is " + a);
+        System.out.println("My address is " + c);
+    }
+}
+*/
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int c = sc.nextInt();
+        int d = (a*b*c);
+        int e = (a+b+c);
+        int f = (d/e);
+        System.out.println(f);
+        }
+    }*/
+
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        String a = sc.nextLine();
+        String b = sc.nextLine();
+        float c = sc.nextInt();
+        float d = c/10;
+        System.out.println("My name is " + a);
+        System.out.println("My score is " + d + "/10");
+        System.out.println("My department is " + b);
+    }
+    }*/
+
+    /*  import java.util.Scanner;
+    class hello{
+        public static void main(String args[])
+        {
+            Scanner sc = new Scanner(System.in);
+            String a = sc.nextLine();
+            String b = sc.nextLine();
+            float c = sc.nextFloat();
+            System.out.println("My name is " + a);     
+            System.out.println("My score is " + c);
+            System.out.println("My department is " + b);
+        }
+        }*/
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        String a = sc.nextLine();
+        System.out.print(a.charAt(2));
+    }
+}*/
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        boolean rain = false;
+        if(rain)
+        {
+            System.out.println("Take an umbrella");
+        }
+        else{
+            System.out.println("No need to take an umbrella");
+        }
+    }
+}*/
+
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int n1 = sc.nextInt();
+        int n2 = sc.nextInt();
+          if(n1>n2)
+        {
+            System.out.println("n1 great");
+        }
+        else{
+            System.out.println("n2 great");
+        }
+
+        if(n1==n2)
+        {
+            System.out.println("equal");
+        }
+        else{
+            System.out.println("not equal");
+        }
+        System.out.println(4==4);
+        System.out.println(4>3);
+        System.out.println(4<3);
+    }
+}*/
+
+
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        //actual content of the object will not be compared in this code
+
+
+        String a = "hello";
+        String b = "hello";
+        System.out.println(a==b);
+        //compares the address of the object but new is not used so address will be same
+
+
+        String c = new String("apple");
+        String d = new String("apple");
+        System.out.println(c==d);
+        //compares the address of the object, as new is used, new objects are created with new address so address will not match
+    }
+}*/
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        String a = new String(sc.nextLine());
+        String b = new String(sc.nextLine());
+
+        String c = "orange";
+        String d = "orange";
+
+        System.out.println(a==b);             //to compare address
+        System.out.println(a.equals(b));      //to compare actual content
+
+        System.out.println(c==d);             //to compare address
+        System.out.println(c.equals(d));      //to compare actual content
+    }
+}*/
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        String RCB = new String(sc.nextLine());
+        if(RCB.equals("win"))
+        {
+            System.err.println("Esala");
+        }
+        else{
+            System.err.println("Ladies Ladies");
+        }
+    }
+}*/
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc =new Scanner(System.in);
+        String meghna = sc.nextLine();
+        if(meghna.equals("dead")){
+            System.out.println("Surya meets ramya");
+        }
+        else{
+            System.out.println("Suriya weds meghna");
+        }
+    }
+}*/
+
+
+
+/*import  java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        if(num%3==0 || num%5==0)   // || is or operator and && is and operator
+        {
+            System.out.println("Divisible by 3 or 5");
+        }
+        else{
+            System.out.println("Not Divisible");
+        }
+    }
+}*/
+
+
+
+/*import  java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        if(num%2==0 && num!=0)
+        {
+            System.out.println("Even");
+        }
+        else if(num==0){
+            System.out.println("Zero");
+        }
+        else{
+            System.out.println("Odd");
+        }
+    }
+}*/
+
+
+
+/*import  java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int sub1 = sc.nextInt();
+        int sub2 = sc.nextInt();
+        int sub3 = sc.nextInt();
+        int sub4 = sc.nextInt();
+        int sub5 = sc.nextInt();
+
+        int tot= sub1+sub2+sub3+sub4+sub5;
+        int Avg=tot/5;
+
+
+        if(Avg<35)
+        {
+            System.out.println("Special class");
+        }
+        else{
+            System.out.println("Good to go");
+        }
+    }
+}   */
+
+
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        String colour = sc.nextLine();
+        if(colour.equals("red")){
+            System.out.println("Stop");
+        }
+        else if(colour.equals("yellow")){
+            System.out.println("Get Ready");
+        }
+        else if(colour.equals("green")){
+            System.out.println("go");
+        }
+        }
+    }*/
+
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int salary = sc.nextInt();
+        int age = sc.nextInt();
+        if(salary>=20000 || age<=25)
+        {
+            int loan_amount = sc.nextInt();
+            if(loan_amount<=50000){
+                System.out.println("you are eligible");
+            }
+            else{
+                System.out.println("Max loan amount is 50000");
+            }
+        }
+        else{
+            System.out.println("You are not eligible for loan");
+        }
+    }
+}*/ 
+
+
+//Ternary Opreator:
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        String result = true? "yes":"no";
+        String res = 5>2? "yes":"no";
+        System.out.println(result);
+        System.out.println(res);
+    }
+}*/
+
+//Ternary Opreator
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        boolean rain = true;
+        String  result = rain? "Take an umberla" : "Enjoy sunlight";
+        System.out.println(result);
+    }
+}*/
+
+
+/*import java.util.Scanner;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        String result = a>=b? "a is greater":"b is greater";
+        System.out.println(result);
+    }
+}*/
+
+
+//FOR loop:
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[]){
+        for(int i=1;i<=10;i++){
+            System.out.println("Str");
+        }
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[]){
+        for(int i=1;i<=10;i++){
+            System.out.println(i);
+        }
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[]){
+        for(int i=5;i>=1;i--){
+            System.out.println(i);
+        }
+    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        for(int i=a;i<=b;i++){
+            System.out.println(i);
+        }
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int oddcount=0;
+        for( int i=1;i<=10;i++)
+        {
+            if(i%2!=0)
+            {
+                oddcount = oddcount+1;
+            }
+        }
+        System.out.println(oddcount);
+    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int even =0;
+        for(int i=1;i<=10;i++)
+        {
+            if(i%2==0)
+            {
+                even = even +1;
+            }
+        }
+        System.out.println(even);
+    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int count =0;
+        for(int i=1;i<=100;i++)
+        {
+            if(i%3==0 && i%5==0)
+            {
+                count = count+1;
+            }
+        }
+        System.out.println(count);
+    }
+}*/
+
+
+
+//ARRAY Creation:
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        String[] playlist = {"song1" , "song2" , "song3"};
+        System.out.println(playlist[1]);
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int[] num = {1,2,3,4,5};
+        System.out.println(num[0]+num[1]+num[2]+num[3]+num[4]);
+
+    }
+}*/
+
+
+//Array using input
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int [] num =new int[5];
+        Scanner sc = new Scanner(System.in);
+        num[0] = sc.nextInt();
+        num[1] = sc.nextInt();
+        num[2] = sc.nextInt();
+        num[3] = sc.nextInt();
+        num[4] = sc.nextInt();
+        System.out.println(num[0]+num[1]+num[2]+num[3]+num[4]);
+
+    }
+}*/
+
+
+//Day3
+//Array
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int [] num = new int[5];
+        for(int i=0;i<=4;i++){
+            num[i] = sc.nextInt();
+
+        }
+        //System.out.println(num[0]);
+        //System.out.println(num[1]);
+        //System.out.println(num[2]);
+        //System.out.println(num[3]);
+        //System.out.println(num[4]);
+        //System.out.println(num[0]+num[1]+num[2]+num[3]+num[4]);
+
+        for(int i=0;i<=4;i++)
+        {
+            System.out.println(num[i]);
+        }
+        System.out.println(num[0]+num[1]+num[2]+num[3]+num[4]);    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int [] num = new int[10];
+        for(int i=0;i<=9;i++)
+        {
+            num[i] = sc.nextInt();
+        }
+        for(int i=0;i<=9;i++)
+        {
+            System.out.println(num[i]);
+        }
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int [] num = new int[10];
+        //for(int i=1;i<11;i++)
+        {
+            //num[i] = sc.nextInt();
+            //System.out.println(i*2);
+
+        }
+
+        for(int i=1;i<11;i++)
+        {
+            System.out.println(i+"x2="+i*2);
+        }
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int size = sc.nextInt();
+        int [] arr = new int[size];
+        for(int i=0;i<size;i++){
+            arr[i] = sc.nextInt();
+        }
+        System.out.println(arr[(size-1)/2]);
+    }
+}*/
+
+
+
+
+//NESTED FOR:
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        for(int i=1;i<=1;i++){
+            for(int j=1;j<=2;j++){
+                System.out.println("STR");
+            }
+        }
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        for(int i=0;i<=1;i++){
+            for(int j=0;j<=2;j++){
+                System.out.println("STR");
+            }
+        }
+    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        for(int i=1;i<=5;i++)
+        {
+            for(int j=1;j<=2;j++)
+            {
+                System.out.println("STR");
+            }
+        }
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        List<String> strArray = Arrays.asList("a","b","c","d");
+
+        for(String i : strArray){
+            System.out.println("strArray:"+i);
+        }
+        for(int i=1;i<=3;i++)
+        {
+            for(int j=1;j<=1;j++)
+            {
+                System.out.println("***");
+            }
+        }
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        for(int i=1;i<=3;i++)
+        {
+            for(int j=1;j<=3;j++)
+            {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        for(int i=1;i<=3;i++)
+        {
+            for(int j=1;j<=i;j++)
+            {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        for(int i=1;i<=10;i++)
+        {
+            System.out.println(i);
+        }
+    }
+}*/
+
+
+
+//WHILE LOOP:
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int j=1;
+        while(j<=5)
+        {
+            System.out.println(j);
+            j++;
+        }
+    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        while(true)
+        {
+            System.out.println("STR"); 
+        }
+    }
+}*/
+
+
+
+//printed unlimited of times
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        while(true)  
+        {
+            System.out.println("STR"); 
+        }
+    }
+}*/
+
+
+
+//Generating a random num:
+
+/*import java.util.Random;
+class hello{
+    public static void main(String args[])
+    {
+        Random rand = new Random();  //just like scanner , used to import a random num
+        int num = rand.nextInt(11);  //11 is bound num, between 0 to 10 nums are generated, if bound is 10, b/w 0 to 9 nums are generated
+        System.out.println(num);
+    }
+}*/
+
+
+
+
+//Generating a random num until the generated random num is 5:
+
+/*import java.util.Random;
+class hello{
+    public static void main(String args[])
+    {
+        Random rand = new Random();
+        int num = 0;
+        while(num!=5)
+        {
+            num = rand.nextInt(11);
+            System.out.println(num);
+        }
+    }
+}*/
+
+
+
+//DO WHILE Loop:
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        do{
+            System.out.println("STR");
+        }while(false);   // while is false so it does not run while condition
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int count = 1;
+        do{
+            System.out.println("STR");
+            count = count +1;
+        }
+            while(count<=1);   // while is again false so it does not run while condition
+    }
+}*/
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int count = 0;
+        do{
+            System.out.println("STR");
+            count = count +1;
+        }while(count<=1);   // while is true so it runs the while conditc ion untill while condition is false
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{  
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = 0;
+        do{
+            a = sc.nextInt();
+            System.out.println(a);
+        }
+        while(a<10);
+    }
+}*/
+
+
+
+/*import java.util.*;
+class hello{
+    public static void main(String args[])
+    {
+        int count = 0;
+        do{
+            System.out.println("STR");
+            count = count +1;
+        }while(count<=1);   // while is again false so it does not run while condition
+    }
+}*/
+
+
+
+
+
+
+/*public class hotel {
+    int tea = 30;
+    int coffee = 45;
+    public static void main(String args[])
+    {
+        hotel ser1 = new hotel(); //object creation
+        System.out.println(ser1.coffee);
+
+        hotel ser2 = new hotel();
+        System.out.println(ser2.coffee);
+
+    }
+}*/
+
+/*public class hotel{
+    String name = "";
+    int price = 0;
+    public static void main(String args[])
+    {
+        hotel n1 = new hotel(); //object creation
+        n1.name = "bhyudgv";
+
+        hotel n2 = new hotel();
+        n2.price = 64165;
+
+        System.out.println(n1.name);
+        System.out.println(n2.price);
+    }
+}*/
+
+
+//For Each loop
+
+/*public static void main(String args[]){
+	int [] nums = {1,2,3,4};
+	for(int var:nums){
+		System.out.println(var);
+	}
+*/
+
+
+
+//FUNCTION
+
+
+/*public class hotel{
+    void iphone()  //function creation
+    {
+        System.out.println("iphone");    
+    }
+    void android()
+    {
+        System.out.println("Android");
+    }
+    public static void main(String args[])
+    {
+        hotel obj1 = new hotel();  // object creation  to call an function
+        obj1.iphone();
+        obj1.android();
+    }
+}*/
+
+
+/*public class hotel{
+    void iphone()  //function creation
+    {
+        System.out.println("iphone");    
+        android();   // function call through an function
+    }
+    void android()
+    {
+        System.out.println("Android");
+    }
+    public static void main(String args[])
+    {
+        hotel obj1 = new hotel();  // object creation  to call an function
+        obj1.iphone();
+        
+    }
+}*/
+
+
+
+/*public class hotel{
+     static void iphone()  //Static function creation
+    {
+        System.out.println("iphone");    
+    }
+    void android()
+    {
+        System.out.println("Android");
+    }
+    public static void main(String args[])
+    {
+        hotel obj1 = new hotel();  // object creation  to call an function
+        iphone();
+        obj1.android();
+    }
+}*/
+
+
+
+
+
+
+
+// function with parameter
+
+/*public class hotel{
+    void sum(int n1,int n2)  // function with parameter
+    {
+        System.out.println(n1+n2);
+        System.out.println(n1*n2);
+    }
+    void sub(int n1,int n2)
+    {
+        System.out.println(n1-n2);
+        System.out.println(n1/n2);
+    }
+   public static void main(String args[])
+   {
+       hotel obj1 = new hotel();  // object creation  to call an function
+       obj1.sum(10,20);
+       obj1.sub(20,10);
+   }
+}*/
+
+
+
+// RETURN FUNCTION
+
+/*public class hotel{
+    int sum(int a , int b)
+    {
+        int c=a+b;
+        return c ;
+    }
+    public static void main(String args[])
+    {
+        hotel obj1 = new hotel();
+        int sum =obj1.sum(10,20);
+        System.out.println(sum);
+    }
+}*/
+
+
+
+
+/*public class hotel{
+    String sum()
+    {
+        return  "STR" ;
+    }
+    public static void main(String args[])
+    {
+        hotel obj1 = new hotel();
+        String sum =obj1.sum();
+        System.out.println(sum);
+    }
+}*/
+
+
+
+/*import java.util.*;
+public class hotel{
+    String passorfail(int mark)
+    {
+        if(mark<35)
+        {
+            return "Fail";
+        }
+        else{
+            return "Pass";
+        }
+    }
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int mark = sc.nextInt();
+        hotel obj = new hotel();
+        String result = obj.passorfail(mark);
+        System.out.println(result);
+
+
+    }
+}*/
+
+
+//FOR EACH LOOP(enhanced for loop):
+
+/*public class hotel{
+    public static void main(String args[])
+    {
+        int arr [] = {10,11,12,13};  //same for string
+        for(int var:arr)
+        {
+            System.out.println(var);
+        }
+    }
+}*/
+
+
+
+
+//Class and Object
+
+/*public class hotel {
+    int cofee = 20;  //class function
+    int tea = 10;
+    public static void main(String args[]){   //main function
+        hotel server1 = new hotel() ;   //object ceration
+        hotel s = new hotel();          //object creation
+        System.out.println(s.tea);
+        System.out.println(server1.cofee);
+    }
+    
+}*/
+
+
+
+/*public class hotel{
+    String name = "";
+    String processer = "";
+    int price = 0;
+    int ram = 0;
+    public static void main(String args[])
+    {
+        hotel s1 = new hotel();
+        s1.name = "adhi";
+        s1.processer = "i11";
+        s1.price = 65000;
+        s1.ram = 128;
+
+        hotel s2 = new hotel();
+        s2.name = "dhi";
+        s2.processer = "i13";
+        s2.price = 56000;
+        s2.ram = 258;
+        System.out.println(s1.name);
+        System.out.println(s1.price);
+        System.out.println(s1.processer);
+        System.out.println(s2.name);
+        System.out.println(s2.ram);
+    }
+}*/
+
+
+
+
+
+
+//Function
+
+/*public class hotel{
+    void greeting()                              //function creation
+    {
+        System.out.println("Vannacum");
+    }
+    void summy()
+    {
+        System.out.println("sammy");
+    }
+    public static void main(String args[]){
+        hotel obj1 = new hotel();                //object creation
+        obj1.greeting();              //object has to be created because, main function is static function while class is a non static function, to call non static function from a static funtion object has to be created
+        obj1.summy();
+    }
+}*/
+ 
+
+
+
+/*public class hotel{
+    void greeting()
+    {
+        System.out.println("Vannacum");
+        summy();    //second function is called inside fst function
+    }
+    void summy()
+    {
+        System.out.println("sammy");
+    }
+    public static void main(String args[]){
+        hotel obj1 = new hotel();
+        obj1.greeting();
+        //obj1.summy();
+    }
+}*/
+
+
+
+
+/*public class hotel{
+    static void greeting()                //to access a non static function from static function, change the non static function into static one
+    {
+        System.out.println("Vannacum");    
+    }
+    static void summy()
+    {
+        System.out.println("sammy");
+    }
+    public static void main(String args[]){
+        greeting();               //as the class function is converted into static function, object creation is not necessary, just call the funtion
+        summy();                  //Thoughts become reality
+    }
+}*/
+
+
+/*public class hotel{
+    void addition()
+    {
+        int a = 10;
+        int b = 20;
+        System.out.print(a+b);
+    }
+    public static void main(String args[]){
+        hotel obj1 = new hotel();
+        obj1.addition();
+    }
+}*/
+
+
+/*public class hotel{
+    static void addition()
+    {
+        int a = 10;
+        int b = 20;
+        System.out.print(a+b);
+    }
+    public static void main(String args[]){
+        //hotel obj1 = new hotel();
+        addition();
+    }
+}*/
+
+
+
+/*public class hotel{
+    int apple = 5;
+    int price = 20;
+    void garden()
+    {
+     
+        System.out.print(apple*price);
+    }
+    public static void main(String args[]){
+        hotel obj1 = new hotel();
+        obj1.garden();
+    }
+}*/
+
+
+
+
+
+
+//Function with parameter
+
+/*public class hotel{
+    void soap(int price)
+    {
+        System.out.println("soap purchased");
+        System.out.println(price);
+    }
+    void chocolate(int num){
+        System.out.println(num);
+        System.out.println("Chocolate purchase");
+    }
+    public static void main(String args[]){
+        hotel obj1 = new hotel();
+        obj1.soap(35);
+        obj1.chocolate(5);
+
+    }
+}*/
+
+
+
+/*public class hotel{
+    static void sum(int n1,int n2){
+        System.out.println(n1+n2);
+        System.out.println(n1*n2);
+        System.out.println(n1/n2);
+        System.out.println(n1-n2);
+    }
+    public static void main(String args[])
+    {
+        sum(20,20);
+    }
+}*/
+
+
+
+
+
+
+//Return keyword
+
+/*public class hotel{
+    int value(int money){
+        int soap = 18;
+        int rem = money-soap;
+        return rem;
+    }
+    public static void main(String args[])
+    {
+        hotel obj1 = new hotel();
+        int remainder = obj1.value(20);
+        System.out.println(remainder);
+    }
+}*/
+
+
+/*public class hotel{
+    static int value(int money){
+        int soap = 18;
+        int rem = money-soap;
+        return rem;
+    }
+    public static void main(String args[])
+    {
+        
+        int remainder = value(20);
+        System.out.println(remainder);
+    }
+}*/
+
+
+
+/*public class hotel{
+    static int value(int n1,int n2){
+        int sum = n1+n2;
+        return sum;
+    }
+    public static void main(String args[])
+    {
+        int total = value(20,20);
+        System.out.println(total);
+    }
+}*/
+
+
+/*public class hotel{
+    static String getname(String nam)
+    {
+        String n1 = nam;
+        return nam;
+    }
+    public static void main(String args[])
+    {
+        String name = getname("STR");
+        System.out.println(name);
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+public class hotel{
+    void evenorodd(int num)
+    {
+        if(num==0)
+        {
+            System.out.println("zero"); 
+        }
+        else if(num%2==0)
+        {
+            System.out.println("Even");
+        }
+        else{
+            System.out.println("Odd");
+        }
+
+    }
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        hotel obj1 = new hotel();
+        obj1.evenorodd(a);
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+public class hotel{
+    int evenorodd(int num)
+    {
+        int nam = num;
+        return nam;
+
+    }
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        hotel obj1 = new hotel();
+        int rem = obj1.evenorodd(a);
+        System.out.print(rem);
+    }
+}*/
+
+
+
+/*import java.util.*;
+public class hotel{
+    void passorfail(int mark){
+        if(mark<35)
+        {
+            System.out.println("Fail");
+        }
+        else{
+            System.out.println("Pass");
+        }
+    }
+
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        hotel obj1 = new hotel();
+        obj1.passorfail(a);
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+public class hotel{
+    String passorfail(int mark){
+        if(mark<35)
+        {
+            return "failss";
+        }
+        else{
+            return "passs";
+        }
+    }
+
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        hotel obj1 = new hotel();
+        String value = obj1.passorfail(a);
+        System.out.println(value);
+    }
+}*/
+
+
+
+
+/*import java.util.*;
+public class hotel{
+    String evenorodd(int num)
+    {
+        if(num==0)
+        {
+            return "zero";
+        }
+        else if(num%2==0)
+        {
+            return "even";
+        }
+        else{
+            return "odd";
+        }
+
+    }
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        hotel obj1 = new hotel();
+        String value = obj1.evenorodd(a);
+        System.out.println(value);
+    }
+}*/
+
+
+
+//Method overloading or Function overloading:
+
+
+/*import java.util.*;
+public class hotel{
+    void sum(int a,int b){            //Function can have same name but not same parameter
+        System.out.println(a+b);
+    }
+    void sum(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main(String args[])
+    {
+        hotel obj = new hotel();
+        obj.sum(10,11);
+        obj.sum(10,11,12);
+    }
+}*/
+
+
+//For each loop or enhanced for loop:
+
+/*public class hotel{
+    public static void main(String args[])
+    {
+        int [] arr = {1,2,3,4};
+        for(int i=0;i<4;i++){
+            System.out.println(arr[i]);
+        }
+        for(int var:arr){        //Same output for both, same for string
+            System.out.println(var);
+        }
+    }
+}*/
+
+
+/*public class hotel{
+    public static void main(String args[])
+    {
+        String [] arr = {"str","str","str"};
+        for(String var:arr){        //Same for string aswell
+            System.out.println(var);
+        }
+    }
+}*/
+
+
+//Constructor:
+
+/*public class hotel{
+    int age;
+    String name;
+    hotel()                                           //constructor created
+    { 
+        System.out.println("hello");
+    }
+    public static void main(String args[]){           //Constructor will automatically initialise object created
+        hotel obj = new hotel();
+        System.out.println(obj.age);
+        System.out.println(obj.name);
+    }
+}*/
+
+
+
+
+
+//Parametric constructor:
+/*public class hotel{
+    int age;
+    String name;
+    hotel(){
+        System.out.println("Hello");
+    }
+    hotel(int a){
+        System.out.println(a);
+        System.out.println("Heloooooo");
+    }
+    public static void main(String args[]){
+        hotel obj = new hotel();          //parametric constructor
+        hotel obj1 = new hotel(10);
+    }
+}*/
+
+
+/*public class hotel{
+    int age;
+    String name;
+    hotel(int a,String b){
+        age=a;
+        name=b;
+
+    }
+    public static void main(String args[])
+    {
+        hotel obj = new hotel(45,"Rohit");       //Passing values through constructor
+        hotel obj1 = new hotel(264,"Rohit");
+        System.out.println(obj.age);
+        System.out.println(obj1.name);
+    }
+}*/
+
+
+
+
+//This keyword:
+
+
+/*public class hotel{
+    String myname;
+    void setname(String myname){
+        myname = myname;
+    }
+    public static void main(String args[])
+    {
+        hotel obj = new hotel();
+        obj.setname("STR");
+        System.out.println(obj.myname);     //null is printed as object is intialised using constructor but myname on setname is mistakken insted of the string myname, to solve this, this keyword is used
+    }
+}*/
+
+
+
+
+/*public class hotel{
+    String myname;
+    void setname(String myname){
+        this.myname = myname;             //as this keyword is used current object is refered correctly
+    }
+    public static void main(String args[])
+    {
+        hotel obj = new hotel();
+        obj.setname("STR");
+        System.out.println(obj.myname);    
+    }
+}*/
+
+
+
+ import java.util.*;
+ class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+public class hotel {
+
+
+	public static void main(String[] args) {
+		Dog obj = new Dog();
+		obj.eat();
+		obj.bark();
+		}
+
+}
+
+
+
+
+//Inheritance
+
+/*package Java_100;
+class dad{
+	int money = 100;
+}
+class Son extends dad{
+	
+}
+
+public class heloo {
+
+	public static void main(String[] args) {
+		Son obj = new Son();
+		System.out.println(obj.money);
+	}
+
+}*/
+
+//Single lvl Inhertitance
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Dog obj = new Dog();
+		obj.eat();
+		obj.bark();
+		}
+}*/
+
+
+//Multilvl Inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Dog{
+	void hisses() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hisses();
+		obj.bark();
+		}
+}*/
+
+
+//Hierarchial inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hiss();
+		}
+}*/
+
+
+
+
+//Hybrid Inheritance
+//single lvl + multi lvl + hierarachial
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("can hiss");
+		
+	}
+}
+class Lion extends Horse{
+	void roar() {
+		System.out.println("Can roar");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Lion obj = new Lion();
+		obj.roar();
+		obj.hiss();
+		obj.eat();
+		}
+}*/
+
+
+/*package Java_100;
+class Animal{
+	String name;
+	int age;
+	void makesound()
+	{
+		System.out.println("Animal makes sound");
+	}
+}
+class Dog extends Animal{
+	String breed;
+	void makesound()   //override
+	{
+		System.out.println("Dog barks");
+	}
+	void fetch()
+	{
+		System.out.println("Dog is fetching");
+	}
+}
+class Cat extends Animal{
+	String color;
+	void makesound() {   //override
+		System.out.println("Cat meows");
+	}
+	void climbs() {
+		System.out.println("Cat is climbing");
+	}
+}
+public class heloo{
+	public static void main(String args[])
+	{
+		Dog obj = new Dog();
+		obj.name = "Lion";
+		obj.age = 10;
+		obj.makesound();
+		obj.fetch();
+		
+		
+		
+		Cat obj1 = new Cat();
+		obj1.color = "Gray";
+		obj1.makesound();
+		obj1.climbs();
+		
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+class Vehicle{
+	String brand;
+	int year;
+	void startengine() {
+		System.out.println("Engine is started");
+	}
+}
+class car extends Vehicle{
+	String fueltype;
+	void startengine() {
+		System.out.println("Car engine is started");
+	}
+	void drive() {
+		System.out.println("Car is driving");
+	}
+}
+class truck extends Vehicle{
+	int localcapacity;
+	void startengine() {
+		System.out.println("truck engine is started");
+	}
+	void haul(){
+		System.out.println("Truck is hauling");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		truck obj = new truck();
+		obj.startengine();
+		obj.haul();
+		
+		car obj1 = new car();
+		obj1.startengine();
+		obj1.drive();
+		
+		Vehicle obj2 = new Vehicle();
+		obj2.startengine();
+	}
+}*/
+
+
+//Super Keyword:
+
+/*package Java_100;
+class Animal{
+	int age = 10;
+	Animal(String name){
+		System.out.println(name);
+	}
+	void makesound() {
+		System.out.println("moooooooo");
+	}
+}
+class Dog extends Animal{
+	Dog(){
+		super("Lion");
+		super.makesound();             //super keyword can be used to call function aswell
+		System.out.println("Doggggg");
+		System.out.println(super.age);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Dog obj = new Dog();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class Person{
+	String name;
+	Person(String name){
+		this.name = name;
+		System.out.println(name);
+	}
+	
+}
+class Employee extends Person{
+	int employeeid;
+	Employee(){
+		super("STR");
+	}
+	void details() {
+		System.out.println("Detailssss");
+	}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Employee obj = new Employee();
+		obj.details(); 
+	}
+}*/
+
+
+//Abstract class and Abstract method:
+
+
+/*package Java_100;
+abstract class Vehicle{
+	abstract void speed();
+	void brand() {
+		System.out.println("Triump");
+	}
+}
+class bike extends Vehicle{
+	void speed() {
+		System.out.println("56 km/hr");
+	}
+}
+class car extends Vehicle{
+	void speed() {
+		System.out.println("70km/hr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		car s = new car();
+		s.speed();
+		
+		bike s1 = new bike();
+		s1.speed();
+	}
+}*/
+
+
+//Access Modifier:
+//Public class - can be accessed from anywhere
+
+/*package Java_100;
+class Teacher{
+	public int salary = 75000;
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		System.out.println(t1.salary);
+	}
+}*/
+
+
+
+//Private class:
+
+/*package Java_100;
+class Teacher{
+	private int salary = 85000;   //private class can not be accessed from anywher, instead they can only be accessed within the same class
+	void display() {
+		System.out.println(salary);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		t1.display();
+	}
+}*/
+
+
+
+//private class b/w two different class in same package:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		teacher obj = new teacher();
+		System.out.println(obj.salary);
+		}
+}*/
+
+
+//default:
+
+
+/*package Java_100;
+import Java_001.hotel;
+public class heloo{
+	public static void main(String args[]) {
+		 hotel s1 = new hotel();
+		 System.out.println(s1.salary);
+	}
+}*/
+
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		Student h1 = new Student();
+		System.out.println(h1.salary);	
+	}
+}*/
+
+
+//Default class (access modifier):L
+
+/*package Java_100;
+public class heloo{
+	public int salary = 100;
+}*/
+
+
+
+//Protected class (Access modifier):
+
+/*package Java_100;
+public class heloo{   //have to create subclass to access protected class 
+	protected int salary = 1000;
+}*/
+
+
+
+
+
+
+//Static keyword: it is independent of object but depend on the class
+//if a static keyword is created the last given input will be there for the all the other field with other objects aswell
+
+
+
+
+/*package Java_100;
+class Student{
+	static int mark = 0;	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student obj = new Student();
+		obj.mark = 56;
+		
+		Student obj1 = new Student();
+		obj1.mark = 100;
+		System.out.println(obj1.mark);
+		System.out.println(obj.mark);
+	}
+}*/
+
+
+/*package Java_100;
+class Student{
+	static int mark = 0;
+	static void display() {
+		System.out.println("Helooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student.display();   //no need object for static function, can just be called with class name because static static function can be accessed without object in static main class
+	}
+}*/
+
+
+//Static block:
+
+/*package Java_100;
+public class heloo{
+	static {
+		System.out.println("Heloooo");
+	}
+	public static void main(String args[]) {
+		System.out.println("Heloo world");   //irrespective of the no of objects crested static block will be run once and it will run first as the main class is there
+		heloo h1 = new heloo();
+		heloo h2 = new heloo();
+	}
+}*/
+
+
+//Final keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		final int a = 20;
+		//a=20;  final keyword can not be overridden
+		System.out.println(a);
+	}
+}*/
+
+
+
+//Final method:
+
+/*package Java_100;
+class a{
+	final void display() {
+		System.out.println("helooooo class A");
+	}
+}
+class b extends a{
+	//void display() {
+		//System.out.println("heloooooo class bbbbb");
+	}  //final method can not be override
+public class heloo{
+	public static void main(String args[]){
+		a n = new a();
+		n.display(); 
+	}
+}*/
+
+
+
+
+//Final class:
+
+
+/*package Java_100;
+final class a{
+	void disp() {
+		System.out.println("Heloooo");
+	}
+}
+//class b extends a
+//can not extend a final class
+
+public class heloo{
+	public static void main(String args[]) {
+		a b = new a();
+		b.disp();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int socialsecuritynum;
+	String address;
+	
+}
+class Employee extends person{
+	
+}*/
+
+//que:
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int ssn;
+	void display() {
+		System.out.println(ssn);
+	}
+	String address;
+	person(String name,int age, int ssn, String address){
+		this.name = name;
+		this.age = age;
+		this.ssn = ssn;
+		this.address = address;
+	}
+	
+}
+class employee extends person{
+	employee(){
+		super("STR",10,115,"Mumbai");
+		
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		//person s1 = new person("STR");
+		employee s1 = new employee();
+		System.out.println(s1.name);
+		System.out.println(s1.age);
+		//System.out.println(s1.display);
+		s1.display();
+		System.out.println(s1.address);
+	}
+}*/
+
+
+//que:
+
+
+/*package Java_100;
+class counter{
+	static int count = 0;
+	int instancenumber = 0;
+	counter(){
+		count = count +1;
+		instancenumber = instancenumber +1;
+	}
+	void display() {
+		System.out.println(count);
+		System.out.println(instancenumber);
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		counter s1 = new counter();
+		s1.display();
+		counter s2 = new counter();
+		s1.display();
+		counter s3 = new counter();
+		s3.display();
+		
+	}
+}*/
+
+//Que: can not extend final class and final variable
+
+/*package Java_100;
+final class Constatntvalue{
+	final int PI = 3.14;
+	
+}
+class all extends Constatnvalue{
+	
+}*/
+//
+
+
+//que:
+
+/*package Java_100;
+abstract class animal{
+	abstract void makesound();
+}
+class dog extends animal{
+	void makesound() {
+		System.out.println("Hisesssss");
+	}
+}
+class cat extends animal{
+	void makesound() {
+		System.out.println("Roarrrrrrr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog();
+		cat c1 = new cat();
+		d1.makesound();
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+abstract class animal{
+	String name;
+	abstract void makesound();
+	animal(String name){
+		this.name = name;
+	}
+}
+class dog extends animal{
+	dog(String name){
+		super(name);
+	}
+		void makesound() {
+			System.out.println("Roarrrrrrr");
+		}
+		
+}
+class cat extends animal{
+	cat(String name){
+		super(name);
+	}
+	void makesound() {
+		System.out.println("Hisessssss");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog("Lion");
+		System.out.println(d1.name);
+		d1.makesound();
+		
+		cat c1 = new cat("Horse");
+		System.out.println(c1.name);
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+abstract class vehicle{
+	final void startengine() {
+		System.out.println("Engine started");
+	}
+	static String getvehicletype() {
+		return "Generic Vehicle";
+	}
+	abstract void drive();
+}
+class car extends vehicle{
+	void drive() {
+		System.out.println("Car driven");
+	}
+	
+}
+class bike extends vehicle{
+	void drive() {
+		System.out.println("bike driven");
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		car c1 = new car();
+		c1.drive();
+		String b=vehicle.getvehicletype();
+		System.out.println(b);
+		
+		bike b1 = new bike();
+		b1.drive();
+	}
+}*/
+
+
+//Interface:
+
+/*package Java_100;
+interface Animal{ 
+	int mark = 10;     
+	void sound();      //all method in interface are abstract method
+}
+class cat implements Animal{
+	public void sound() {
+		System.out.println("Meowww");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		cat c1 = new cat();
+		c1.sound();
+		System.out.println(c1.mark);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+interface playable{
+	void play();
+}
+class guitar implements playable{
+	public void play() {
+		System.out.println("Guitarrrrrr");
+	}
+}
+class piano implements playable{
+	public void play() {
+		System.out.println("pianoooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		guitar g1 = new guitar();
+		g1.play();
+		piano p1 = new piano();
+		p1.play();
+		
+	}
+}*/
+
+
+//Multiple inheritance using interface:
+
+/*package Java_100;
+interface printable{
+	void display();
+}
+interface showable{
+	void display();
+}
+class document implements printable, showable{
+	
+	public void display() {
+
+		System.out.println("override");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		document obj = new document();
+		obj.display();
+	}
+}*/
+
+
+//que:
+
+/*package Java_100;
+interface readable{
+	void read();
+}
+interface writeable{
+	void write();
+}
+interface storable{
+	void store();
+}
+class file implements readable,writeable,storable{
+	public void read() {
+		System.out.println("readddddd");
+	}
+	public void write() {
+		System.out.println("writeee");
+	}
+	public void store() {
+		System.out.println("storee");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		file obj = new file();
+		obj.read();
+		obj.write();
+		obj.store();
+	}
+}*/
+
+
+
+//Functional Interface:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A() {   //can not create a object for interface so adding body in the object itself.
+			public void disp() {
+				System.out.println("displayyyy");
+			}
+		};
+		obj.disp();
+	}
+}*/
+
+
+
+
+//Lambda expression:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = () ->   //lambda expression, cutting two line and adding an arrow
+			{
+				System.out.println("Voiddddd");
+			};
+		obj.disp();
+	}
+}*/
+
+
+
+//Exception handling:
+//input mismatch error:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//arithmatic exception:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = 10/0;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+
+//Multiple exception:
+
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+			int b = 10/0;
+		}
+		catch(InputMismatchException e) {
+			System.out.println(e);
+		}
+		catch(ArithmeticException e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//que: 
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a,b,c=0;
+		try {
+			a =sc.nextInt();
+			b= sc.nextInt();
+			c = a/b;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		if(c!=0) {
+			System.out.println("The final result is:" + c);
+		}
+	System.out.println("program ended");
+	}
+}*/
+
+
+
+//Finally keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10/0;
+			
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+		finally {              //finally block will run irrespective of error
+			System.out.println("Finalllyyyyyy");
+		}
+	}
+}*/
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		int err = 0;
+		try {
+			int a = 10/0;
+			err = 0;
+		}
+		catch(Exception e) {
+			err = 1;
+		}
+		finally{
+			if(err==1){
+				System.out.println("error found");
+			}
+			else {
+				System.out.println("No error");
+			}
+		}
+	}
+}*/
+
+//Throw exception:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10;
+			throw new Exception("program");
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<1) {
+				throw new ArithmeticException ("Age should be more than one");
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+//Custom exception handling:
+
+
+/*package Java_100;
+import java.util.Scanner;
+class NotValidException extends Exception{
+	public NotValidException(String s) {
+		super(s);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<18) {
+				throw new NotValidException("Your age should be above 18");
+			}
+		}
+			catch(NotValidException e) {
+				System.out.println(e);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		System.out.println("Correct age");
+		}
+	}*/
+
+
+
+//que
+
+/*package Java_100;
+class DivisionExample{
+	void dividenum(int num,int den) {
+		 try {
+			 int res = num/den;
+			 System.out.println(res);
+		 }
+		 catch(ArithmeticException e) {
+			 System.out.println("Can not divide by zero");
+		 }
+	}
+	public class heloo{
+		public static void main(String args[]) {
+			DivisionExample obj = new DivisionExample();
+			obj.dividenum(10,10);	
+		}
+	}
+}*/
+
+
+//que
+
+
+/*package Java_100;
+
+import java.util.Scanner;
+
+class InvalidAgeException extends Exception{
+	public InvalidAgeException(String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAgeException ("Age is invalid");
+			}
+			else {
+				System.out.println("Valid age");
+			}
+		}
+			catch (Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		
+		AgeValidator a1 = new AgeValidator();
+		a1.checkAge(age);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+import java.util.Scanner;
+class InvalidAge extends Exception{
+	public InvalidAge (String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAge("Age should be more than 0 and less than 150");
+			}
+			else {
+				System.out.println("Your age is valid");
+			}
+		}
+			catch(Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		AgeValidator obj = new AgeValidator();
+		obj.checkAge(age);
+	}
+}*/
+
+
+
+//throws keyword : error should be handled by user if not compile time error will occur
+
+
+/*package Java_100;
+import java.util.Scanner;
+class calc{
+	void div() throws Exception{
+		int a = 10/0;
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		calc c = new calc();
+		
+		try{
+			c.div();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+//File Handling:
+
+
+/*package Java_100;
+import java.io.FileWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("Heloooo.txt",true);
+		fw.append("Biatchhh");
+		fw.close();
+		System.out.println("Success");
+		}
+		catch (Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Buffer Writer: To write more lines
+
+/*package Java_100;
+import java.io.FileWriter;
+import java.io.BufferedWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("output.txt");
+		BufferedWriter bw = new BufferedWriter (fw);
+		bw.write("Helooooo");
+		bw.newLine(); k,
+		bw.write("STR");
+		bw.close();
+		System.out.println("Success");
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+	}
+}*/
+
+//Reading a line:  toprint each char
+
+/*package Java_100;
+import java.io.FileReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			FileReader fw = new FileReader("output.txt");
+			int c = fw.read();
+			
+			while(c!=-1) {
+				System.out.print((char)c);
+				c=fw.read();
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//To print each line:
+
+/*package Java_100;
+import java.io.FileReader;
+import java.io.BufferedReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileReader fr = new FileReader("output.txt");
+		BufferedReader br = new BufferedReader(fr);
+		String line = br.readLine();
+		while(line!=null) {
+		System.out.println(line);
+		line=br.readLine();
+		}
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Threads : to run multiple function at same time
+
+/*package Java_100;
+class A extends Thread{
+	public void run() {
+		for (int i=0;i<=5;i++) {
+			System.out.println("STR");
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=5;i++) {
+			System.out.println("TR");
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		 a1.start();
+		 b1.start();
+	}
+}*/
+
+
+
+//Threads with sleep and priority:
+
+
+/*package Java_100;
+class A extends Thread{
+	public void run(){
+		for(int i=0;i<=50;i++) {
+			System.out.println("STR");
+			try {
+				Thread.sleep(10);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			System.out.println("TR");
+			try {
+				Thread.sleep(2);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		
+		a1.setPriority(2);
+		b1.setPriority(10);
+		
+		a1.start();
+		b1.start();
+	}
+}*/
+
+
+//Join method:
+
+/*package Java_100;
+class A extends Thread{
+	int j=0;
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			j=i;
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		a1.start();
+		try {
+			a1.join();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println(a1.j);
+	}
+}*/
+
+
+//creating Thread using runnable:
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Heyyyyyyyyyyy");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A();
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Helooooooooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Runnable obj = new A();   //A can also be written as Runnable, as A denotes Runnable.
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+
+
+
+
+/*import java.util.HashMap;
+class Main{
+    public static void main(String args[]){
+        HashMap<String,Integer>empid = new HashMap<String, Integer>();
+        empid.put("carl",123);
+        empid.put("mark",321);
+        empid.put("jack",432);
+        empid.put("mack",234);
+        System.out.println(empid);
+        System.out.println(empid.get("mark"));
+        System.out.println(empid.containsKey("carl"));
+        empid.replace("carl",777);
+        System.out.println(empid);
+        empid.put("mark",111);
+        System.out.println(empid);
+        empid.putIfAbsent("steve",999);
+        System.out.println(empid);
+        empid.remove("steve");
+        System.out.println(empid);
+    }
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+REVVVVVVVVVV:
+
+
+
+
+
+
+/*package Java_REV;
+public class revv{
+	public static void main(String args[]) {
+		        int container = 100;
+		        String Rocky = "Salam Rocky Bhai";
+		        String container2 = Rocky;
+		        System.out.println(container);
+		        System.out.println(container2);
+		        System.out.println("STR");
+	}
+}*/
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		System.out.println("num="+a);
+	}
+}*/
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+	Scanner sc = new Scanner (System.in);
+	String b = sc.nextLine();
+	int a= sc.nextInt();
+	System.out.println(a);
+	System.out.println(b);
+	}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String a = sc.nextLine();
+		System.out.println(a.charAt(1));
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		boolean rain = false;
+		if(rain) {
+			System.out.println("Rain");
+		}
+		else {
+			System.out.println("No Rain");
+		}
+		
+	}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		System.out.println(10>4);
+		System.out.println(10<4);
+		System.out.println(10==4);
+		System.out.println(a==b);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String a = sc.nextLine();
+		String b = sc.nextLine();
+		
+		String c = "apple";
+		String d = "apple";
+		
+		System.out.println(a==b);  //checks address
+		System.out.println(c.equals(d));  //checks content
+		
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		
+	        Scanner sc = new Scanner(System.in);
+	        String a = new String(sc.nextLine());
+	        String b = new String(sc.nextLine());
+
+	        String c = "orange";
+	        String d = "orange";
+
+	        System.out.println(a==b);             //to compare address
+	        System.out.println(a.equals(b));      //to compare actual content
+
+	        System.out.println(c==d);             //to compare address
+	        System.out.println(c.equals(d));      //to compare actual content
+	}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String rcb = sc.nextLine();
+		if(rcb.equals("win")) {
+			System.out.println("cup");
+		}
+		else {
+			System.out.println("no win");
+		}
+	        
+	}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		if(a%3==0   ||   a%5==0) {
+			System.out.println("Divisible by 3 or 5");
+		}
+		else {
+			System.out.println("Other num");
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		if(a%2==0 && a!=0) {
+			System.out.println("even");
+		}
+		else if(a==0) {
+			System.out.println("zero");
+		}
+		else {
+			System.out.println("odd");
+		}
+	}
+}*/
+
+
+
+//ternary:
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		String res = a>=b? "yes":"no";
+		System.out.println(res);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=10;i>=1;i--) {
+			System.out.println(i);
+		}	
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		for(int i=a;i<=b;i++) {
+			System.out.println(i);
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int odd=0;
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		for(int i=a;i<=b;i++) {
+			if(i%2!=0) {
+				odd = odd +1;
+			}
+			System.out.println(odd);
+		}
+		//System.out.println(odd);
+	}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a = sc.nextInt();
+		int b = sc.nextInt();
+		int count = 0;
+		for(int i=a;i<=b;i++) {
+			if(i%3==0  && i%5==0) {
+				count = count +1;
+			}
+		}
+		System.out.println(count);	
+	}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String[] play = {"s1","s2","s3"};
+		System.out.print(play[0]+play[1]+play[2]);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int [] arr = {1,2,3,4,5};
+		System.out.println(arr[0]);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int tot =0;
+		int [] arr = new int[5];
+		for(int i=0;i<=4;i++) {
+			arr[i] = sc.nextInt();
+		}
+		for(int i=0;i<=4;i++) {
+			tot = tot+ arr[i];
+		}
+		System.out.println(tot);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int[] arr = new int[10];
+		for(int i=1;i<=10;i++) {
+			System.out.println("2 x "+i+" = "+i*2);
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int size = sc.nextInt();
+		int[] arr = new int[size];
+		for(int i=0;i<size;i++) {
+			arr[i] = sc.nextInt();
+		}
+		System.out.println(arr[(size-1)/2]);
+	}
+}*/
+
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=0;i<2;i++) {
+			for(int j=0;j<2;j++) {
+				System.out.println("STR");
+			}
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=1;i<=1;i++) {
+			for(int j=1;j<=3;j++) {
+				System.out.println("***");
+			}
+		}
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=1;i<=3;i++) {
+			for(int j=1;j<=3;j++) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=1;i<=3;i++) {
+			for(int j=1;j<=i;j++) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=1;i<=3;i++) {
+			for(int j=1;j<=i;j++) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=3;i>=1;i--) {
+			for(int j=i;j>=1;j--) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		for(int i=1;i<=10;i++) {
+			System.out.println(i);
+		}
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int j=0;
+		while(true) {
+			System.out.println("STR");
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		Random rand = new Random();
+		int num = rand.nextInt(10);
+		System.out.println(num);
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		Random rand = new Random();
+		int num = 0;
+		while(num!=5) {
+			num = rand.nextInt(15);
+			System.out.println(num);
+		}
+		
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		Random rand = new Random();
+		int num = 0;
+		while(num!=5) {
+			num=rand.nextInt(15);
+			System.out.println(num);
+		}
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		do {
+			System.out.println("STR");
+		}
+		while(false);
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int num = 1;
+		do {
+			System.out.println("STR");
+			num = num +1;
+		}
+		while(num<=5);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a=0;
+		do {
+			a=sc.nextInt();
+			System.out.println(a);
+		}
+		while(a==10);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	int tea = 10;
+	int coffee = 20;
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		revv obj2 = new revv();
+		System.out.println(obj.tea);
+		System.out.println(obj2.coffee);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	int num = 0;
+	String name = "";
+	String model = "";
+	public static void main(String args[]) {
+		Scanner sc= new Scanner (System.in);
+		revv obj = new revv();
+		obj.name = "vdwh";
+		obj.model = "sih";
+		obj.num = 100;
+		System.out.println(obj.name);
+		System.out.println(obj.model);
+		System.out.println(obj.num);
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static void hello() {
+		System.out.println("Helooooo");
+		news();
+	}
+	static void news() {
+		System.out.println("Newsssss");
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		hello();
+		//obj.news();
+		
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static void add() {
+		int a= 10;		
+		int b=20;
+		System.out.println(a+b);
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		add();
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	int a = 10;
+	int b=20;
+	void add() {
+		System.out.println(a*b);
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		obj.add();
+		
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	void soap(int a) {
+		System.out.println(a);
+		System.out.println("Purcahsed");
+	}
+	void powder(String b) {
+		System.out.println(b);
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		obj.soap(10);
+		obj.powder("Helooo");
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	void sum(int a,int b) {
+		System.out.println(a+b);
+		System.out.println(a-b);
+		System.out.println(a*b);
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		obj.sum(10,20);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static int sum(int a) {
+		int rem = a-5;
+		return rem;
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		int remainder = sum(10);
+		System.out.println(remainder);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	String name(String a) {
+		String b = a;
+		return b;
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		String c = obj.name("STR");
+		System.out.println(c);
+		
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	void eveorodd(int a) {
+		if(a==0) {
+			System.out.println("Zero");
+		}
+		else if(a%2==0) {
+			System.out.println("even");
+		}
+		else {
+			System.out.println("odd");
+		}
+	}
+	
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		obj.eveorodd(10);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	void parameter(int a) {
+		System.out.println("purchased");
+		System.out.println(a);
+	}
+	public static void main(String args[]) {
+		revv obj = new revv();
+		obj.parameter(10);
+		}
+}*/
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	int parameter(int a) {
+		int c = a- 10;
+		return c;
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		int container = obj.parameter(50);
+		System.out.println(container);
+	}
+}*/
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static int pata(int a, int b) {
+		int c = a-b;
+		return c;
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int res = pata(50,25);
+		System.out.println(res);
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static void eveorodd(int a) {
+		if(a==0) {
+			System.out.println("Zero");
+		}
+		else if(a%2==0) {
+			System.out.println("even");
+		}
+		else {
+			System.out.println("odd");
+		}
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		revv obj = new revv();
+		eveorodd(101);
+	}
+}*/
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static String passorfail(int mark) {
+		if(mark<35) {
+			return "Fails";
+		}
+		else {
+			return "pass";
+		}
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String a = passorfail(35);
+		System.out.println(a);
+	}
+}*/
+
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static String evenorodd(int a) {
+		if(a==0) {
+			return "Zero";
+		}
+		else if(a%2==0) {
+			return "Even";
+		}
+		else {
+			return "Odd";
+		}
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String a = evenorodd(0);
+		System.out.println(a);
+	}
+}*/
+
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	static void addition(int a,int b) {
+		System.out.println(a+b);
+	}
+	static void addition (int a, int b,int c) {
+		System.out.print(a+b+c);
+	}
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		addition(10,20);
+		addition(10,20,30);
+	}
+}*/
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String [] playlist = {"s1","s2","s3"};
+		System.out.println(playlist[02]);
+	}
+}*/
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int [] num = {1,2,3,4,5,6,7,8,9,10};
+		System.out.println(num[9]);
+	}
+}*/
+
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int [] num = new int[5];
+		for(int i=0;i<5;i++) {
+			num[i] = sc.nextInt();
+		}
+		for(int i=0;i<5;i++) {
+			System.out.println(num[i]);
+		}
+		System.out.println(num[0]+num[1]+num[2]+num[3]+num[4]);
+	}
+}*/
+
+
+
+
+
+
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int [] arr = {1,2,3,4,5};
+		for(int i=0;i<5;i++) {
+			System.out.println(arr[i]);
+		}
+		for(int a : arr) {
+			System.out.println(a);
+		}
+	}
+}*/
+
+
+
+ 
+/*package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		String [] arr = {"S1","S2","S3","S4"};
+		for( String a: arr) {
+			System.out.println(a);
+		}
+		
+		
+	}
+}*/
+
+
+
+ /*package Java_REV;
+ import java.util.*;
+ public class  revv{
+	 static int[] sum (int[] a,int b) {
+		 return new int[] {8,7,6};
+	 }
+
+	 public static void main(String args[]) {
+		 Scanner sc = new Scanner(System.in);
+		 int[] arr = {1,2,3,4,5};
+		 //System.out.println(arr.length);
+		 int [] arrr = sum(arr,6);
+		 System.out.println(arrr[2]);
+	 }*/
+
+
+
+package Java_REV;
+import java.util.*;
+public class revv{
+	public static void main(String args[]) {
+		 HashMap<String,Integer> empIds = new HashMap<String,Integer>();
+		 empIds.put("tom", 10);
+		 empIds.put("sam", 20);
+		 empIds.put("ham", 30);
+		 System.out.println(empIds);
+		 System.out.println(empIds.get("tom"));
+		 System.out.println(empIds.get("sam"));
+		 System.out.println(empIds.containsKey("tom"));
+		 empIds.putIfAbsent("nam", 40);
+		 System.out.println(empIds);
+		 empIds.put("ham", 70);
+		 System.out.println(empIds);
+		 empIds.remove("ham");
+		 System.out.println(empIds);
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

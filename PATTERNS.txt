@@ -1,0 +1,855 @@
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    for(int i=0;i<5;i++){
+// 	        for(int j=0;j<5;j++){
+// 	            System.out.print("* ");
+// 	        }
+// 	        System.out.println();
+// 	    }
+// 	}
+// }
+
+
+
+// * * * * * 
+// * * * * * 
+// * * * * * 
+// * * * * * 
+// * * * * * 
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=0;i<5;i++){
+//             for(int j=0;j<=i;j++){
+//                 System.out.print("* ");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// *
+// * * 
+// * * * 
+// * * * * 
+// * * * * * 
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=1;i<6;i++){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print(j);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// 1
+// 12
+// 123
+// 1234
+// 12345
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=1;i<6;i++){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print(i);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// 1
+// 22
+// 333
+// 4444
+// 55555
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=0;i<5;i++){
+//             for(int j=i;j<5;j++){
+//                 System.out.print("* ");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// * * * * * 
+// * * * *
+// * * * 
+// * * 
+// *
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=5;i>=1;i--){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print(j);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// 12345
+// 1234
+// 123
+// 12
+// 1
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=1;i<=5;i++){
+//             for(int j=i;j<=5;j++){
+//                 System.out.print(i);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// 11111
+// 2222
+// 333
+// 44
+// 5
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=0;i<5;i++){
+//             for(int j=0;j<5;j++){
+//                 if( i==0|| j==0 || j==4 || i==4 || i==j){
+//                     System.out.print("*");
+//                 }
+//                 else{
+//                     System.out.print(" ");
+//                 }
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// *****
+// **  *
+// * * *
+// *  **
+// *****
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         int n=5;
+//         for(int i=1;i<=n;i++){
+//             for(int j=1;j<=n-i;j++){
+//                 System.out.print(" ");
+//             }
+//             for(int k=1;k<=2*i-1;k++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+//     *
+//    ***
+//   *****
+//  *******
+// *********
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         int n= 5;
+//         for(int i=n;i>=1;i--){
+//             for(int j=1;j<=n-i;j++){
+//                 System.out.print(" ");
+//             }
+//             for(int k=1;k<=2*i-1;k++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+// *********
+//  *******
+//   *****
+//    ***
+//     *
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         int n=5;
+//         for(int i=1;i<=n;i++){
+//             for(int j=1;j<=n-i;j++){
+//                 System.out.print(" ");
+//             }
+//             for(int k=1;k<=2*i-1;k++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+        
+//         for(int i=n;i>=1;i--){
+//             for(int j=1;j<=n-i;j++){
+//                 System.out.print(" ");
+//             }
+//             for(int k=1;k<=2*i-1;k++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+//     *    
+//    ***   
+//   *****  
+//  ******* 
+// *********
+//  ******* 
+//   *****  
+//    ***   
+//     *    
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         int n=5;
+//         for(int i=0;i<5;i++){
+//             for(int j=0;j<=i;j++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+//         for(int i=0;i<n-1;i++){
+//             for(int j=i;j<n-1;j++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// *
+// **
+// ***
+// ****
+// *****
+// ****
+// ***
+// **
+// *
+
+
+
+
+
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    for(int i=0;i<5;i++){
+// 	        for(int j=0;j<=i;j++){
+// 	            if((i+j)%2==0){
+// 	                System.out.print("1");
+// 	            }
+// 	            else{
+// 	                System.out.print("0");
+// 	            }
+// 	        }
+// 	        System.out.println();
+// 	    }
+// 	}
+// }
+
+
+// 1
+// 0 1
+// 1 0 1
+// 0 1 0 1
+// 1 0 1 0 1
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=1;i<5;i++){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print(j);
+//             }
+//             for(int k=1;k<=2*(4-i);k++){
+//                 System.out.print(" ");
+//             }
+//             for(int j=i;j>=1;j--){
+//                 System.out.print(j);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+// 1      1
+// 12    21
+// 123  321
+// 12344321
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         int n=1;
+//         for(int i=1;i<6;i++){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print(n + " ");
+//                 n++;
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+// 1
+// 2 3 
+// 4 5 6 
+// 7 8 9 10
+// 11 12 13 14 15
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+        
+//         for(int i=1;i<6;i++){
+//             char ch = 'A';
+//             for(int j=1;j<=i;j++){
+//                 System.out.print(ch + " ");
+//                 ch++;
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+// A 
+// A B 
+// A B C 
+// A B C D 
+// A B C D E
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+        
+//         for(int i=0;i<5;i++){
+//             char c = 'A';
+//             for(int j=i;j<5;j++){
+//                 System.out.print(c + " ");
+//                 c++;
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+// A B C D E 
+// A B C D 
+// A B C 
+// A B 
+// A
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         char ch = 'A';
+//         for(int i=0;i<5;i++){
+//             for(int j=0;j<=i;j++){
+//                 System.out.print(ch + " ");
+//             }
+//             ch++;
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+// A 
+// B B 
+// C C C 
+// D D D D 
+// E E E E E 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    int n=4;
+	    
+// 	    for(int i=1;i<=n;i++){
+// 	        char ch = 'A';
+// 	        for(int j=1;j<=n-i;j++){
+// 	            System.out.print(" ");
+// 	        }
+// 	         int midpt = i;
+// 	        for(int k=1;k<=2*i-1;k++){
+// 	            System.out.print(ch);
+// 	            if(k<i){
+// 	                ch++;
+// 	            }
+// 	            else{
+// 	                ch--;
+// 	            }
+// 	        }
+// 	        System.out.println();
+// 	    }
+// 	}
+// }
+
+
+
+
+//    A
+//   ABA
+//  ABCBA
+// ABCDCBA
+
+
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+        
+//         for(int i=0;i<5;i++){
+//             char ch = (char)('E' - i);
+//             for(int j=0;j<=i;j++){
+//                 System.out.print(ch + " ");
+//                 ch++;
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+
+// E
+// D E
+// C D E
+// B C D E
+// A B C D E
+
+
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         int n = 5;
+//         for(int i=1;i<=n;i++){
+//             for(int j=0;j<=n-i;j++){
+//                 System.out.print("*");
+//             }
+//             for(int k=2;k<=2*i-1;k++){
+//                 System.out.print(" ");
+//             }
+//             for(int l=0;l<=n-i;l++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+        
+        
+        
+//         for(int i=n;i>=1;i--){
+//             for(int j=0;j<=n-i;j++){
+//                 System.out.print("*");
+//             }
+//             for(int k=2;k<=2*i-1;k++){
+//                 System.out.print(" ");
+//             }
+//             for(int l=0;l<=n-i;l++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+        
+//     }
+// }
+
+
+
+// **********
+// ****  ****
+// ***    ***
+// **      **
+// *        *
+// *        *
+// **      **
+// ***    ***
+// ****  ****
+// **********
+
+
+
+
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=1;i<=5;i++){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print("*");
+//             }
+//             for(int k=1;k<=(5*2)-(i*2);k++){
+//                 System.out.print(" ");
+//             }
+//             for(int l=1;l<=i;l++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+        
+        
+        
+        
+//         for(int i=4;i>=1;i--){
+//             for(int j=1;j<=i;j++){
+//                 System.out.print("*");
+//             }
+//             for(int k=1;k<=(5*2)-(i*2);k++){
+//                 System.out.print(" ");
+//             }
+//             for(int l=1;l<=i;l++){
+//                 System.out.print("*");
+//             }
+//             System.out.println();
+//         }
+      
+//     }
+    
+// }
+
+
+
+// *        *
+// **      **
+// ***    ***
+// ****  ****
+// **********
+// ****  ****
+// ***    ***
+// **      **
+// *        *
+
+
+
+
+
+
+
+
+// public class Main{
+//     public static void main(String args[]){
+//         for(int i=0;i<4;i++){
+//             for(int j=0;j<4;j++){
+//                 if(i==0||j==0||j==3||i==3){
+//                     System.out.print("*");
+//                 }
+//                 else{
+//                     System.out.print(" ");
+//                 }
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+// ****
+// *  *
+// *  *
+// ****
+
+
+
+
+
+
+
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    int n=4;
+// 	    int size = 2*n-1;
+// 	    int arr[][] = new int[size][size];
+	    
+// 	    int start = 0;
+// 	    int end = size-1;
+// 	    int num = n;
+	    
+// 	    while(num>0){
+// 	        for(int i=start;i<=end;i++){
+// 	            for(int j=start; j<=end;j++){
+// 	                arr[i][j] = num;
+// 	            }
+// 	        }
+// 	            start++;
+// 	            end--;
+// 	            num--;
+	        
+// 	    }
+	    
+// 	    for(int i=0;i<size;i++){
+// 	        for(int j=0;j<size;j++){
+// 	            System.out.print(arr[i][j]);
+// 	        }
+// 	        System.out.println();
+// 	    }
+	    
+// 	} 
+// }
+
+
+
+
+
+
+
+
+// 4444444
+// 4333334
+// 4322234
+// 4321234
+// 4322234
+// 4333334
+// 4444444
+
+
+
+
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int n= 4;
+//         int size = n*2-1;
+//         int arr[][] = new int[size][size];
+        
+        
+//         int start = 0;
+//         int end = size-1;
+//         int num = n;
+        
+        
+//         while(num>0){
+//             for(int i=start;i<=end;i++){
+//                 arr[start][i] = num;
+//                 arr[end][i] = num;
+//                 arr[i][start] = num;
+//                 arr[i][end] = num;
+//             }
+//             start++;
+//             end--;
+//             num--;
+            
+//         }
+        
+        
+//         for(int i=0;i<size;i++){
+//             for(int j=0;j<size;j++){
+//                 System.out.print(arr[i][j]);
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+
+
+// 4444444
+// 4333334
+// 4322234
+// 4321234
+// 4322234
+// 4333334
+// 4444444
+
+
+
+
+
+
+https://www.iscalepro.com/post/infosys-coding-questions/?utm_source=chatgpt.com
+
+https://internshala.com/blog/infosys-power-programmer-coding-questions-and-answers/?utm_source=chatgpt.com

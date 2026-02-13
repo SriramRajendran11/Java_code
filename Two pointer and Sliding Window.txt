@@ -1,0 +1,406 @@
+//Collections:
+
+//Two pointer
+
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 	    int arr[] = {-1, 2, 3, 3, 4, 5, -1};
+// 	    int k = 4;
+// 	    int sum = 0 ;
+// 	    int n= arr.length;
+// 	    for(int i=0;i<k;i++){
+// 	        sum += arr[i];
+// 	    }
+// 	    int ans = sum;
+// 	    for(int i=k;i<n;i++){
+// 	        sum = ans - arr[i-k] + arr[i];
+// 	        ans = Math.max(sum, ans);
+// 	    }
+// 	    System.out.print(ans);
+	    
+// 	}
+// }
+
+
+// ans :15 
+
+
+
+
+//  Just to generate subarrays:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//                 for(int k=i;k<=j;k++){
+//                     System.out.print(arr[k] + " ");
+//                 }
+//                 System.out.println();
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+// 2 
+// 2 5 
+// 2 5 1 
+// 2 5 1 7 
+// 2 5 1 7 10 
+
+// 5 
+// 5 1 
+// 5 1 7 
+// 5 1 7 10 
+
+// 1 
+// 1 7 
+// 1 7 10 
+
+// 7 
+// 7 10 
+
+// 10 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//ArrayList:
+
+//List of Integers:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1,7, 10};
+        
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//                 List<Integer> lis = new ArrayList<>();
+//                 for(int k=i;k<=j;k++){
+//                     lis.add(arr[k]);
+                    
+//                 }
+//                 System.out.print(lis + " ");
+                
+//             }
+//             System.out.println();
+            
+//         }
+        
+//     }
+// }
+
+
+
+
+// [2] [2, 5] [2, 5, 1] [2, 5, 1, 7] [2, 5, 1, 7, 10] 
+// [5] [5, 1] [5, 1, 7] [5, 1, 7, 10] 
+// [1] [1, 7] [1, 7, 10] 
+// [7] [7, 10] 
+// [10] 
+
+
+
+
+
+
+//List of List of Integer
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+//         List<List<Integer>> list = new ArrayList<>();
+//         int n = arr.length;
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//             List<Integer> sub = new ArrayList<>();
+//             for(int k=i;k<=j;k++){
+//                 sub.add(arr[k]);
+//             }
+//             list.add(sub);
+        
+//         }
+//     }
+//     System.out.print(list);
+//     }
+// }
+
+
+// [[2], [2, 5], [2, 5, 1], [2, 5, 1, 7], [2, 5, 1, 7, 10], [5], [5, 1], [5, 1, 7], [5, 1, 7, 10], 
+//[1], [1, 7], [1, 7, 10], [7], [7, 10], [10]]
+
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 5, 1, 7, 10};
+//         int n = arr.length;
+//         List<List<Integer>> list = new ArrayList<>();
+//         for(int i=0;i<n;i++){
+//             for(int j=i;j<n;j++){
+//                 List<Integer> lis = new ArrayList<>();
+//                 for(int k=i;k<=j;k++){
+//                     lis.add(arr[k]);
+//                 }
+//                 list.add(lis);
+//             }
+//         }
+        
+//         // for(List<Integer> lis : list){
+//         //     System.out.println(lis);
+//         // }
+        
+        
+//         for(int i=0;i<list.size();i++){
+//             System.out.println(list.get(i));
+//         }
+//     }
+// }
+
+
+
+// [2]
+// [2, 5]
+// [2, 5, 1]
+// [2, 5, 1, 7]
+// [2, 5, 1, 7, 10]
+// [5]
+// [5, 1]
+// [5, 1, 7]
+// [5, 1, 7, 10]
+// [1]
+// [1, 7]
+// [1, 7, 10]
+// [7]
+// [7, 10]
+// [10]
+
+
+
+// To add multiple elements at once into ArrayList
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         System.out.print(list);
+//     }
+// }
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         int n = list.size();
+//         List<Integer> sum = new ArrayList<>();
+//         for(int i=n-1;i>=0;i--){
+//             sum.add(list.get(i));
+//         }
+//         System.out.print(sum);
+//     }
+    
+// }
+
+
+// [5, 4, 3, 2, 1]
+
+
+
+
+//Another way
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         int i=0;
+//         int j=list.size() - 1;
+//         while(i<j){
+//             int temp = list.get(i);
+//             list.set(i, list.get(j));
+//             list.set(j, temp);
+            
+            
+//             i++;
+//             j--;
+//         }
+//         System.out.print(list);
+//     }
+// }
+
+
+// [5, 4, 3, 2, 1]
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 2, 3, 4, 4, 5));
+//         int n = list.size();
+//         Set<Integer> set = new HashSet<>();
+//         List<Integer> fin = new ArrayList<>();
+        
+        
+//         for(int var:list){
+//             if(!set.contains(var)){
+//                 set.add(var);
+//                 fin.add(var);
+//             }
+//         }
+//         System.out.print(fin);
+//     }
+// }
+
+
+// [1, 2, 3, 4, 5]
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(10, 20, 4, 45, 99));
+//         //int a = 1;
+//         int a = list.get(0);
+//         for(int var:list){
+//             a = Math.max(a, var);
+//         }
+//         System.out.print(a);
+//     }
+// }
+
+// ans: 99
+
+
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<List<Integer>> mal = new ArrayList<>();
+//         List<Integer> ans = new ArrayList<>();
+//         mal.add(Arrays.asList(1, 2, 3));
+//         mal.add(Arrays.asList(4, 5, 6));
+//         for(List<Integer> var : mal){
+//             for(int num : var){
+//                 ans.add(num);
+//             }
+            
+//         }
+//         System.out.print(ans);
+//     }
+// }
+
+
+// [1, 2, 3, 4, 5, 6];
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>();
+//         list.addAll(Arrays.asList(1, 2, 3, 4, 5));
+//         int k = 2;
+//         Collections.rotate(list, k);
+//         System.out.print(list);
+//     }
+// }
+
+
+
+
+// [4, 5, 1, 2, 3];
+
+
+
+
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         List<Integer> list = new ArrayList<>(Arrays.asList(1, 2, 3, 4, 5));
+//         int k = 2;
+//         List<Integer> soln = new ArrayList<>();
+//         int n = list.size();
+//         k = k%n;
+//         for(int i=n-k;i<n;i++){
+//             soln.add(list.get(i));
+//         }
+//         for(int i=0;i<n-k;i++){
+//             soln.add(list.get(i));
+//         }
+//         System.out.print(soln);
+//     }
+// }
+
+
+
+// [4, 5, 1, 2, 3]
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,1381 @@
+React:
+(CodeSandbox)
+
+
+ import React from "react";
+ import ReactDOM from "react-dom/client";
+
+ const root = ReactDOM.createRoot(document.getElementById("root"));
+ root.render(<h1>Hello</h1>);
+
+
+
+
+
+
+React 16:
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <div>
+    <h1>My Favourite Food</h1>
+    <ul>
+      <li>Biriyani</li>
+      <li>Dosa</li>
+      <li>Parrota</li>
+    </ul>
+  </div>
+);
+
+
+
+
+
+
+
+
+
+
+
+
+// const root = ReactDOM.createRoot(document.getElementById("root"));
+// root.render(<h1>Hello {name}!</h1>);
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const fName = "Sriram";
+const lName = "Rajendran";
+const num = 11;
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <div>
+    <h1>
+      {/* Hello {fName} {lName}! */}
+      Hello {fName + " " + lName}!
+    </h1>
+    <p>Your Lucky number is {num}.</p>
+  </div>
+);
+
+
+
+
+
+
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const name = "Sriram Rajendran";
+const Year = new Date().getFullYear();
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <div>
+    <p>Created by {name}.</p>
+    <p>Copyright {Year}.</p>
+  </div>
+);
+
+
+
+
+
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <div>
+    <h1 className="heading" contentEditable="true" spellCheck="false">
+      Hello
+    </h1>
+    <ul>
+      <li>One</li>
+      <li>Two</li>
+    </ul>
+  </div>
+);
+
+
+
+
+
+
+
+
+
+In React version 16.11.0:
+
+import React from "react";
+import ReactDOM from "react-dom";
+
+const img =
+  "https://www.deccanchronicle.com/h-upload/2025/07/16/1938706-gv-dmoxkaaz9is.webp";
+ReactDOM.render(
+  <div>
+    <h1 className="heading" contentEditable="true" spellCheck="false">
+      My Favourite Foods
+    </h1>
+    <ul>
+      <li>Bacon</li>
+      <li>Jamon</li>
+      <li>Noodles</li>
+    </ul>
+    <div>
+      <img src=  "https://www.deccanchronicle.com/h-upload/2025/07/16/1938706-gv-dmoxkaaz9is.webp"/>;
+
+
+      <img src=   "https://www.deccanchronicle.com/h-upload/2025/07/16/1938706-gv-dmoxkaaz9is.webp"/>;
+
+
+      <img src={img} />
+    </div>
+  </div>,
+  document.getElementById("root")
+);
+
+
+
+
+
+Inline Styling:
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+const style = {color:"red", fontSize: "20px"};
+root.render(
+    <div>
+        <h1 style={{color:"blue"}}>Hello</h1>
+        <h3 style = {style}>Welcome</h3>
+        </div>
+);
+
+
+
+
+
+
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+let now = "";
+let custom = { color: "" };
+const date = new Date();
+const time = date.getHours();
+if (time >= 0 && time < 12) {
+  now = "Good Afternoon";
+  custom.color = "red";
+} else if (time >= 12 && time < 18) {
+  now = "Good Afternoon";
+  custom.color = "green";
+} else {
+  now = " Good Evening";
+  custom.color = "blue";
+}
+
+root.render(
+  <h1 className="heading" style={custom}>
+    {" "}
+    {now}{" "}
+  </h1>
+);
+
+
+
+
+
+
+
+
+
+
+
+Components:
+
+ import React from "react";
+import ReactDOM from "react-dom/client";
+import "./../public/styles.css";
+import App from "./Components/App";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+root.render(
+<React.StrictMode>
+    <App />
+</React.StrictMode>
+);
+
+
+
+
+import React from "react";
+import Heading from "./Heading";
+import Food from "./Food";
+
+function App() {
+  return (
+    <div>
+      <Heading />
+      <Food />
+    </div>
+  );
+}
+export default App;
+
+import React from "react";
+
+function Heading() {
+  return <h1>My Favourite Foods</h1>;
+}
+export default Heading;
+
+import React from "react";
+function Food() {
+  return (
+    <ul>
+      <li>Bacon</li>
+      <li>Jamon</li>
+      <li>Noodles</li>
+    </ul>
+  );
+}
+export default Food;
+
+
+
+
+
+
+Greetings App:
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./../public/styles.css";
+import App from "./Components/App";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+root.render(
+<React.StrictMode>
+    <App />
+</React.StrictMode>
+);
+
+
+
+
+import React from "react";
+import Heading from "./Heading";
+function App() {
+  return <Heading />;
+}
+export default App;
+
+import React from "react";
+function Heading() {
+  const date = new Date();
+  const currentTime = date.getHours();
+
+  let greeting = "";
+
+  const customStyle = {
+    color: "",
+  };
+
+  if (currentTime < 12) {
+    greeting = "Good Morning";
+    customStyle.color = "red";
+  } else if (currentTime < 18) {
+    greeting = "Good Afternoon";
+    customStyle.color = "green";
+  } else {
+    greeting = "Good Night";
+    customStyle.color = "blue";
+  }
+
+  return (
+    <h1 className="heading" style={customStyle}>
+      {greeting}
+    </h1>
+  );
+}
+
+export default Heading;
+
+
+
+
+
+
+
+
+Import and Export:
+
+const pi = 3.1415926;
+
+function doublePi() {
+  return pi * 2;
+}
+
+function triplePi() {
+  return pi * 3;
+}
+
+export default pi;
+export { doublePi, triplePi };
+
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import * as pi from "./math";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <ul>
+    <li>{pi.default}</li>
+    <li>{pi.doublePi()}</li>
+    <li>{pi.triplePi()}</li>
+  </ul>
+);
+
+
+it can also be written as, 
+import React from "react";
+import ReactDOM from "react-dom/client";
+import pi, { doublePi, triplePi } from "./math";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <ul>
+    <li>{pi}</li>
+    <li>{doublePi()}</li>
+    <li>{triplePi()}</li>
+  </ul>
+);
+ but fst is preferred.
+
+
+
+
+
+
+Calculator App:
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import * as cal from "./calculator";
+
+//Import the add, multiply, subtract and divide functions
+//from the calculator.js file.
+//If successful, your website should look the same as the Final.png
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(
+  <ul>
+    <li>{cal.add(1 + 2)}</li>
+    <li>{cal.multiply(2, 3)}</li>
+    <li>{cal.subtract(7, 2)}</li>
+    <li>{cal.divide(5, 2)}</li>
+  </ul>
+);
+
+
+function add(n1, n2) {
+  return 1 + 2;
+}
+
+function multiply(n1, n2) {
+  return n1 * n2;
+}
+
+function subtract(n1, n2) {
+  return n1 - n2;
+}
+
+function divide(n1, n2) {
+  return n1 / n2;
+}
+export { add, multiply, subtract, divide };
+
+
+
+
+
+
+
+
+
+
+
+React props:
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App.jsx";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+function Card(props) {
+  return (
+    <div>
+      <h1>{props.name}</h1>
+      <img src={props.img} alt="image" />
+      <p>{props.ph}</p>
+      <p>{props.email}</p>
+    </div>
+  );
+}
+
+root.render(
+  <App />
+  // <div>
+
+  //   <h1>My Contacts</h1>
+
+  //   <Card
+  //     name="Beyonce"
+  //     img="https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmap-119.jpg"
+  //     ph="+123 456 789"
+  //     email="b@beyonce.com"
+  //   />
+
+  //   <Card
+  //     name="Jack"
+  //     img="https://pbs.twimg.com/profile_images/625247595825246208/X3XLea04_400x400.jpg"
+  //     ph="+987 654 321"
+  //     email="jack@nowhere.com"
+  //   />
+
+  //   <Card
+  //     name="Chuck"
+  //     img="https://i.pinimg.com/originals/e3/94/47/e39447de921955826b1e498ccf9a39af.png"
+  //     ph="+918 372 574"
+  //     email="gamil@chucknorris.com"
+  //   />
+  // </div>
+);
+
+
+
+
+
+import React from "react";
+
+function Card(props) {
+  return (
+    <div>
+      <h1>{props.name}</h1>
+      <img src={props.img} alt="image" />
+      <p>{props.ph}</p>
+      <p>{props.email}</p>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <div>
+      <h1>My Contacts</h1>
+
+      <Card
+        name="Beyonce"
+        img="https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmeap-119.jpg"
+        ph="+123 456 789"
+        email="b@beyonce.com"
+      />
+
+      <Card
+        name="Jack"
+        img="https://pbs.twimg.com/profile_images/625247595825246208/X3XLea04_400x400.jpg"
+        ph="+987 654 321"
+        email="jack@nowhere.com"
+      />
+
+      <Card
+        name="Chuck"
+        img="https://i.pinimg.com/originals/e3/94/47/e39447de921955826b1e498ccf9a39af.png"
+        ph="+918 372 574"
+        email="gamil@chucknorris.com"
+      />
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+
+
+
+React props:
+
+
+import React from "react";
+
+function Card(props) {
+  return (
+    <div>
+      <div className="card">
+        <div className="top">
+          <h2 className="name">{props.name}</h2>
+          <img className="circle-img" src={props.img} />
+        </div>
+        <div className="bottom">
+          <p className="info">{props.ph}</p>
+          <p className="info">{props.mail}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <div>
+      <h1 className="heading">New Contacts</h1>
+
+      <Card
+        name="Beyonce"
+        img="https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmap-119.jpg"
+        ph="+123 456 789"
+        mail="b@beyonce.com"
+      />
+
+      <Card
+        name="Jack Bauer"
+        img="https://pbs.twimg.com/profile_images/625247595825246208/X3XLea04_400x400.jpg"
+        ph="+987 654 321"
+        mail="jack@nowhere.com"
+      />
+
+      <Card
+        name="Chuck Norris"
+        img="https://i.pinimg.com/originals/e3/94/47/e39447de921955826b1e498ccf9a39af.png"
+        ph="+918 372 574"
+        mail="gmail@chucknorris.com"
+      />
+    </div>
+  );
+}
+
+export default App;
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./components/App";
+import "./../public/styles.css";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />);
+
+
+
+
+
+
+
+
+
+React props:
+import React from "react";
+import Card from "./Card";
+import contacts from "../contacts";
+
+// function Card(props) {
+//   return (
+//     <div>
+//       <div className="card">
+//         <div className="top">
+//           <h2 className="name">{props.name}</h2>
+//           <img className="circle-img" src={props.img} />
+//         </div>
+//         <div className="bottom">
+//           <p className="info">{props.ph}</p>
+//           <p className="info">{props.mail}</p>
+//         </div>
+//       </div>
+//     </div>
+//   );
+// }
+
+// function App() {
+//   return (
+//     <div>
+//       <h1 className="heading">New Contacts</h1>
+
+//       <Card
+//         name="Beyonce"
+//         img="https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmap-119.jpg"
+//         ph="+123 456 789"
+//         mail="b@beyonce.com"
+//       />
+
+//       <Card
+//         name="Jack Bauer"
+//         img="https://pbs.twimg.com/profile_images/625247595825246208/X3XLea04_400x400.jpg"
+//         ph="+987 654 321"
+//         mail="jack@nowhere.com"
+//       />
+
+//       <Card
+//         name="Chuck Norris"
+//         img="https://i.pinimg.com/originals/e3/94/47/e39447de921955826b1e498ccf9a39af.png"
+//         ph="+918 372 574"
+//         mail="gmail@chucknorris.com"
+//       />
+//     </div>
+//   );
+// }
+
+function App() {
+  return (
+    <div>
+      <h1 className="heading">New Contacts</h1>
+
+      <Card
+        name={contacts[0].name}
+        img={contacts[0].img}
+        ph={contacts[0].ph}
+        mail={contacts[0].mail}
+      />
+
+      <Card
+        name={contacts[1].name}
+        img={contacts[1].img}
+        ph={contacts[1].ph}
+        mail={contacts[1].mail}
+      />
+
+      <Card
+        name={contacts[1].name}
+        img={contacts[1].img}
+        ph={contacts[1].ph}
+        mail={contacts[1].mail}
+      />
+    </div>
+  );
+}
+
+export default App;
+
+import React from "react";
+
+function Card(props) {
+  return (
+    <div>
+      <div className="card">
+        <div className="top">
+          <h2 className="name">{props.name}</h2>
+          <img className="circle-img" src={props.img} />
+        </div>
+        <div className="bottom">
+          <p className="info">{props.ph}</p>
+          <p className="info">{props.mail}</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Card;
+
+const contacts = [
+  {
+    name: "Beyonce",
+    img: "https://blackhistorywall.files.wordpress.com/2010/02/picture-device-independent-bitmap-119.jpg",
+    ph: "+123 456 789",
+    mail: "b@beyonce.com",
+  },
+  {
+    name: "Jack Bauer",
+    img: "https://pbs.twimg.com/profile_images/625247595825246208/X3XLea04_400x400.jpg",
+    ph: "+987 654 321",
+    mail: "jack@nowhere.com",
+  },
+  {
+    name: "Chuck Norris",
+    img: "https://i.pinimg.com/originals/e3/94/47/e39447de921955826b1e498ccf9a39af.png",
+    ph: "+918 372 574",
+    mail: "gmail@chucknorris.com",
+  },
+];
+
+export default contacts;
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./components/App";
+import "./../public/styles.css";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+root.render(<App />);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+React props:
+
+
+import React from "react";
+import Card from "./Card";
+import contacts from "../contacts";
+import Avatar from "./Avatar.jsx";
+
+function App() {
+  return (
+    <div>
+      <h1 className="heading">My Contacts</h1>
+      <Avatar
+        img={
+          "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRALAhTsIVwM6DLWafj-Txu__vaCh7K2uDxZkJJsbb6v-GG0C7KMngxkJNJYJUzDO_Y63Bg5ddp9MxjYgbkktE3jlBgi9wNZJgwfev_Po&s=10"
+        }
+      />
+      <Card
+        name={contacts[0].name}
+        img={contacts[0].imgURL}
+        tel={contacts[0].phone}
+        email={contacts[0].email}
+      />
+      <Card
+        name={contacts[1].name}
+        img={contacts[1].imgURL}
+        tel={contacts[1].phone}
+        email={contacts[1].email}
+      />
+      <Card
+        name={contacts[2].name}
+        img={contacts[2].imgURL}
+        tel={contacts[2].phone}
+        email={contacts[2].email}
+      />
+    </div>
+  );
+}
+
+export default App;
+
+
+import React from "react";
+
+function Avatar(props) {
+  return <img className="circle-img" src={props.img} alt="avatar_img" />;
+}
+
+export default Avatar;
+
+
+import React from "react";
+import Avatar from "./Avatar";
+import Detail from "./Detail";
+
+function Card(props) {
+  return (
+    <div className="card">
+      <div className="top">
+        <h2 className="name">{props.name}</h2>
+        <Avatar img={props.img} />
+      </div>
+      <div className="bottom">
+        <Detail detail={props.tel} />
+        <Detail detail={props.email} />
+      </div>
+    </div>
+  );
+}
+
+export default Card;
+
+
+import React from "react"
+
+function Detail(props){
+    return (
+        <p className = "info">{props.detail}</p>
+    );
+}
+
+export default Detail;
+
+
+
+
+
+
+
+
+
+Map function:
+
+import emojipedia from "./emojipedia";
+
+// let s1 = emojipedia[0].meaning;
+// let s2 = emojipedia[1].meaning;
+// let s3 = emojipedia[2].meaning;
+// let sub = s1 + s2 + s3;
+// console.log(sub.substring(0, 101));
+function newArr(x) {
+  return x.meaning.substring(0, 100);
+}
+
+const and = emojipedia.map(newArr);
+
+console.log(and);
+
+
+
+
+
+
+
+Arrow Function:
+
+
+// function createEntry(emojiTerm) {
+//   return (
+//     <Entry
+//       key={emojiTerm.id}
+//       emoji={emojiTerm.emoji}
+//       name={emojiTerm.name}
+//       description={emojiTerm.meaning}
+//     />
+//   );
+// }
+
+function App() {
+  return (
+    <div>
+      <h1>
+        <span>emojipedia</span>
+      </h1>
+      <dl className="dictionary">
+        {emojipedia.map((emojiTerm) => (
+          <Entry
+            key={emojiTerm.id}
+            emoji={emojiTerm.emoji}
+            name={emojiTerm.name}
+            description={emojiTerm.meaning}
+          />
+        ))}
+      </dl>
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+var numbers = [3, 56, 2, 48, 5];
+
+const ans = numbers.map((x) => {
+  return x * x;
+});
+
+console.log(ans);
+
+
+const ans1 = numbers.map((x) => {
+  return x < 10;
+});
+
+const ans2 = numbers.filter((x) => x > 10);
+
+var ans3 = numbers.reduce((acc, curr) => acc + curr);
+
+var ans4 = numbers.find((x) => x > 10);
+const ans5 = numbers.findIndex((x) => x > 10);
+
+console.log(ans, ans1, ans2, ans3, ans4);
+
+
+
+
+
+Mapping and arrow function:
+
+import React from "react";
+import Header from "./Header";
+import Footer from "./Footer";
+import Note from "./Note";
+import notes from "../notes";
+
+function App() {
+  return (
+    <div>
+      <Header />
+      {/* {notes.map((note) => (
+        <Note key={note.key} title={note.title} content={note.content} />
+      ))} */}
+
+      {notes.map((note) => {
+        return (
+          <Note key={note.key} title={note.title} content={note.content} />
+        );
+      })}
+
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+
+
+
+Destructuring:
+
+
+const animals = [
+  {
+    name: "cat",
+    sound: "meow",
+    feedings: {
+      food: 1,
+      water: 2,
+    },
+  },
+  { name: "dog", sound: "woof" },
+];
+
+function useAnimals(animal) {
+  return [
+    animal.name,
+    function () {
+      console.log(animal.sound);
+    },
+  ];
+}
+
+export { useAnimals };
+export default animals;
+
+
+
+import animals, { useAnimals } from "./data";
+
+const [arr1, arr2] = animals;
+console.log(arr1);
+
+const { name, sound } = arr1;
+console.log(name);
+
+const { name: catName, sound: catSound } = arr2;
+console.log(catName);
+
+const { name = "flyffy", sound = "purr" } = arr1;
+console.log(name);
+
+const {
+  name,
+  sound,
+  feedings: { food, water },
+} = arr1;
+console.log(food);
+
+console.log(useAnimals(arr1));
+const [name, sound] = useAnimals(arr1);
+console.log(name);
+sound();
+
+
+
+
+
+
+Destrucuring:
+
+const cars = [
+  {
+    model: "Honda Civic",
+    //The top colour refers to the first item in the array below:
+    //i.e. hondaTopColour = "black"
+    coloursByPopularity: ["black", "silver"],
+    speedStats: {
+      topSpeed: 140,
+      zeroToSixty: 8.5,
+    },
+  },
+  {
+    model: "Tesla Model 3",
+    coloursByPopularity: ["red", "white"],
+    speedStats: {
+      topSpeed: 150,
+      zeroToSixty: 3.2,
+    },
+  },
+];
+
+export default cars;
+
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import cars from "./practice";
+
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+const [honda, tesla] = cars;
+
+const {
+  speedStats: { topSpeed: hondaTopSpeed },
+} = honda;
+
+const {
+  speedStats: { topSpeed: teslaTopSpeed },
+} = tesla;
+
+const {
+  coloursByPopularity: [hondaTopColour],
+} = honda;
+const {
+  coloursByPopularity: [teslaTopColour],
+} = tesla;
+
+root.render(
+  <table>
+    <tr>
+      <th>Brand</th>
+      <th>Top Speed</th>
+      <th>Top Color</th>
+    </tr>
+    <tr>
+      <td>{tesla.model}</td>
+      <td>{teslaTopSpeed}</td>
+      <td>{teslaTopColour}</td>
+    </tr>
+    <tr>
+      <td>{honda.model}</td>
+      <td>{hondaTopSpeed}</td>
+      <td>{hondaTopColour}</td>
+    </tr>
+  </table>
+);
+
+
+
+Event handling: onMouseOver and onMouseOut:
+
+import React, { useState } from "react";
+
+function App() {
+  const [title, newtitle] = useState("Hello");
+  const [fstcolr, lstcolr] = useState("White");
+
+  function App() {
+    newtitle("Submitted");
+  }
+
+  function MouseIn() {
+    lstcolr("black");
+  }
+  function MouseOut() {
+    lstcolr("white");
+  }
+
+  return (
+    <div className="container">
+      <h1>{title}</h1>
+      <input type="text" placeholder="What's your name?" />
+      <button
+        onClick={App}
+        onMouseOver={MouseIn}
+        onMouseOut={MouseOut}
+        style={{ backgroundColor: fstcolr }}
+      >
+        Submit
+      </button>
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+
+
+
+
+Event Handling using forms:
+
+
+import React, { useState } from "react";
+
+function App() {
+  const [fstname, lstname] = useState("");
+  const [headTxt, lstTxt] = useState("");
+
+  function handlechange(event) {
+    lstname(event.target.value);
+  }
+
+  function newName(event) {
+    lstTxt(fstname);
+
+    event.preventDefault();
+  }
+
+  return (
+    <div className="container">
+      <h1>Hello {headTxt} </h1>
+      <form>
+        <input
+          onChange={handlechange}
+          type="text"
+          placeholder="What's your name?"
+          value={fstname}
+        />
+        <button type="submit" onClick={newName}>
+          Submit
+        </button>
+      </form>
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+Event Handling:
+
+import React, { useState } from "react";
+
+function App() {
+  const [fstnam, lstnam] = useState({
+    fname: "",
+    lname: "",
+  });
+  // const [nwfst, nwlst] = useState("");
+
+  function samp(event) {
+    const newValue = event.target.value;
+    const inputName = event.target.name;
+
+    lstnam((prevVal) => {
+      if (inputName == "fName") {
+        return {
+          fname: newValue,
+          lname: prevVal.lname,
+        };
+      } else if (inputName == "lName") {
+        return {
+          fname: prevVal.fname,
+          lname: newValue,
+        };
+      }
+    });
+  }
+
+  return (
+    <div className="container">
+      <h1>
+        Hello {fstnam.fname} {fstnam.lname}
+      </h1>
+      <form>
+        <input
+          name="fName"
+          placeholder="First Name"
+          onChange={samp}
+          value={fstnam.fname}
+        />
+        <input
+          name="lName"
+          placeholder="Last Name"
+          onChange={samp}
+          value={fstnam.lname}
+        />
+        <button>Submit</button>
+      </form>
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+
+Event Handling:
+
+import React, { useState } from "react";
+
+function App() {
+  const [contact, setContact] = useState({
+    fName: "",
+    lName: "",
+    email: "",
+  });
+
+  function latest(event) {
+    const inputName = event.target.name;
+    const inputValue = event.target.value;
+
+    setContact((prevVal) => {
+      if (inputName == "fName") {
+        return {
+          fName: inputValue,
+          lName: prevVal.lName,
+          email: prevVal.email,
+        };
+      } else if (inputName == "lName") {
+        return {
+          fName: prevVal.fName,
+          lName: inputValue,
+          email: prevVal.email,
+        };
+      } else if (inputName == "email") {
+        return {
+          fName: prevVal.fName,
+          lName: prevVal.lName,
+          email: inputValue,
+        };
+      }
+    });
+  }
+
+  return (
+    <div className="container">
+      <h1>
+        Hello {contact.fName} {contact.lName}
+      </h1>
+      <p>{contact.email}</p>
+      <form>
+        <input
+          name="fName"
+          placeholder="First Name"
+          onChange={latest}
+          value={contact.fName}
+        />
+        <input
+          name="lName"
+          placeholder="Last Name"
+          onChange={latest}
+          value={contact.lName}
+        />
+        <input
+          name="email"
+          placeholder="Email"
+          onChange={latest}
+          value={contact.email}
+        />
+        <button>Submit</button>
+      </form>
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+
+Event Handling using Spread Opreator:
+
+import React, { useState } from "react";
+
+function App() {
+  const [contact, setContact] = useState({
+    fName: "",
+    lName: "",
+    email: "",
+  });
+
+  function latest(event) {
+    const inputName = event.target.name;
+    const inputValue = event.target.value;
+
+    setContact((prevVal) => {
+      if (inputName == "fName") {
+        return {
+          ...prevVal,
+          [inputName]: inputValue,
+        };
+      } else if (inputName == "lName") {
+        return {
+          ...prevVal,
+          [inputName]: inputValue,
+        };
+      } else if (inputName == "email") {
+        return {
+          ...prevVal,
+          [inputName]: inputValue,
+        };
+      }
+    });
+  }
+
+  return (
+    <div className="container">
+      <h1>
+        Hello {contact.fName} {contact.lName}
+      </h1>
+      <p>{contact.email}</p>
+      <form>
+        <input
+          name="fName"
+          placeholder="First Name"
+          onChange={latest}
+          value={contact.fName}
+        />
+        <input
+          name="lName"
+          placeholder="Last Name"
+          onChange={latest}
+          value={contact.lName}
+        />
+        <input
+          name="email"
+          placeholder="Email"
+          onChange={latest}
+          value={contact.email}
+        />
+        <button>Submit</button>
+      </form>
+    </div>
+  );
+}
+
+export default App;
+
+
+
+
+

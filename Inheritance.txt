@@ -1,0 +1,4219 @@
+//Inheritance
+
+/*package Java_100;
+class dad{
+	int money = 100;
+}
+class Son extends dad{
+	
+}
+
+public class heloo {
+
+	public static void main(String[] args) {
+		Son obj = new Son();
+		System.out.println(obj.money);
+	}
+
+}*/
+
+//Single lvl Inhertitance
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Dog obj = new Dog();
+		obj.eat();
+		obj.bark();
+		}
+}*/
+
+
+//Multilvl Inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Dog{
+	void hisses() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hisses();
+		obj.bark();
+		}
+}*/
+
+
+//Hierarchial inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hiss();
+		}
+}*/
+
+
+
+
+//Hybrid Inheritance
+//single lvl + multi lvl + hierarachial
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("can hiss");
+		
+	}
+}
+class Lion extends Horse{
+	void roar() {
+		System.out.println("Can roar");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Lion obj = new Lion();
+		obj.roar();
+		obj.hiss();
+		obj.eat();
+		}
+}*/
+
+
+/*package Java_100;
+class Animal{
+	String name;
+	int age;
+	void makesound()
+	{
+		System.out.println("Animal makes sound");
+	}
+}
+class Dog extends Animal{
+	String breed;
+	void makesound()   //override
+	{
+		System.out.println("Dog barks");
+	}
+	void fetch()
+	{
+		System.out.println("Dog is fetching");
+	}
+}
+class Cat extends Animal{
+	String color;
+	void makesound() {   //override
+		System.out.println("Cat meows");
+	}
+	void climbs() {
+		System.out.println("Cat is climbing");
+	}
+}
+public class heloo{
+	public static void main(String args[])
+	{
+		Dog obj = new Dog();
+		obj.name = "Lion";
+		obj.age = 10;
+		obj.makesound();
+		obj.fetch();
+		
+		
+		
+		Cat obj1 = new Cat();
+		obj1.color = "Gray";
+		obj1.makesound();
+		obj1.climbs();
+		
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+class Vehicle{
+	String brand;
+	int year;
+	void startengine() {
+		System.out.println("Engine is started");
+	}
+}
+class car extends Vehicle{
+	String fueltype;
+	void startengine() {
+		System.out.println("Car engine is started");
+	}
+	void drive() {
+		System.out.println("Car is driving");
+	}
+}
+class truck extends Vehicle{
+	int localcapacity;
+	void startengine() {
+		System.out.println("truck engine is started");
+	}
+	void haul(){
+		System.out.println("Truck is hauling");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		truck obj = new truck();
+		obj.startengine();
+		obj.haul();
+		
+		car obj1 = new car();
+		obj1.startengine();
+		obj1.drive();
+		
+		Vehicle obj2 = new Vehicle();
+		obj2.startengine();
+	}
+}*/
+
+
+//Super Keyword:
+
+/*package Java_100;
+class Animal{
+	int age = 10;
+	Animal(String name){
+		System.out.println(name);
+	}
+	void makesound() {
+		System.out.println("moooooooo");
+	}
+}
+class Dog extends Animal{
+	Dog(){
+		super("Lion");
+		super.makesound();             //super keyword can be used to call function aswell
+		System.out.println("Doggggg");
+		System.out.println(super.age);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Dog obj = new Dog();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class Person{
+	String name;
+	Person(String name){
+		this.name = name;
+		System.out.println(name);
+	}
+	
+}
+class Employee extends Person{
+	int employeeid;
+	Employee(){
+		super("STR");
+	}
+	void details() {
+		System.out.println("Detailssss");
+	}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Employee obj = new Employee();
+		obj.details(); 
+	}
+}*/
+
+
+//Abstract class and Abstract method:
+
+
+/*package Java_100;
+abstract class Vehicle{
+	abstract void speed();
+	void brand() {
+		System.out.println("Triump");
+	}
+}
+class bike extends Vehicle{
+	void speed() {
+		System.out.println("56 km/hr");
+	}
+}
+class car extends Vehicle{
+	void speed() {
+		System.out.println("70km/hr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		car s = new car();
+		s.speed();
+		
+		bike s1 = new bike();
+		s1.speed();
+	}
+}*/
+
+
+//Access Modifier:
+//Public class - can be accessed from anywhere
+
+/*package Java_100;
+class Teacher{
+	public int salary = 75000;
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		System.out.println(t1.salary);
+	}
+}*/
+
+
+
+//Private class:
+
+/*package Java_100;
+class Teacher{
+	private int salary = 85000;   //private class can not be accessed from anywher, instead they can only be accessed within the same class
+	void display() {
+		System.out.println(salary);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		t1.display();
+	}
+}*/
+
+
+
+//private class b/w two different class in same package:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		teacher obj = new teacher();
+		System.out.println(obj.salary);
+		}
+}*/
+
+
+//default:
+
+
+/*package Java_100;
+import Java_001.hotel;
+public class heloo{
+	public static void main(String args[]) {
+		 hotel s1 = new hotel();
+		 System.out.println(s1.salary);
+	}
+}*/
+
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		Student h1 = new Student();
+		System.out.println(h1.salary);	
+	}
+}*/
+
+
+//Default class (access modifier):L
+
+/*package Java_100;
+public class heloo{
+	public int salary = 100;
+}*/
+
+
+
+//Protected class (Access modifier):
+
+/*package Java_100;
+public class heloo{   //have to create subclass to access protected class 
+	protected int salary = 1000;
+}*/
+
+
+
+//Static keyword: it is independent of object but depend on the class
+//if a static keyword is created the last given input will be there for the all the other field with other objects aswell
+
+/*package Java_100;
+class Student{
+	static int mark = 0;	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student obj = new Student();
+		obj.mark = 56;
+		
+		Student obj1 = new Student();
+		obj1.mark = 100;
+		System.out.println(obj1.mark);
+		System.out.println(obj.mark);
+	}
+}*/
+
+
+/*package Java_100;
+class Student{
+	static int mark = 0;
+	static void display() {
+		System.out.println("Helooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student.display();   //no need object for static function, can just be called with class name because static static function can be accessed without object in static main class
+	}
+}*/
+
+
+//Static block:
+
+/*package Java_100;
+public class heloo{
+	static {
+		System.out.println("Heloooo");
+	}
+	public static void main(String args[]) {
+		System.out.println("Heloo world");   //irrespective of the no of objects crested static block will be run once and it will run first as the mainclass is there
+		heloo h1 = new heloo();
+		heloo h2 = new heloo();
+	}
+}*/
+
+
+//Final keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		final int a = 20;
+		//a=20;  final keyword can not be overridden
+		System.out.println(a);
+	}
+}*/
+
+
+
+//Final method:
+
+/*package Java_100;
+class a{
+	final void display() {
+		System.out.println("helooooo class A");
+	}
+}
+class b extends a{
+	//void display() {
+		//System.out.println("heloooooo class bbbbb");
+	}  //final method can not be override
+public class heloo{
+	public static void main(String args[]){
+		a n = new a();
+		n.display(); 
+	}
+}*/
+
+
+
+
+//Final class:
+
+
+/*package Java_100;
+final class a{
+	void disp() {
+		System.out.println("Heloooo");
+	}
+}
+//class b extends a
+//can not extend a final class
+
+public class heloo{
+	public static void main(String args[]) {
+		a b = new a();
+		b.disp();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int socialsecuritynum;
+	String address;
+	
+}
+class Employee extends person{
+	
+}*/
+
+//que:
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int ssn;
+	void display() {
+		System.out.println(ssn);
+	}
+	String address;
+	person(String name,int age, int ssn, String address){
+		this.name = name;
+		this.age = age;
+		this.ssn = ssn;
+		this.address = address;
+	}
+	
+}
+class employee extends person{
+	employee(){
+		super("STR",10,115,"Mumbai");
+		
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		//person s1 = new person("STR");
+		employee s1 = new employee();
+		System.out.println(s1.name);
+		System.out.println(s1.age);
+		//System.out.println(s1.display);
+		s1.display();
+		System.out.println(s1.address);
+	}
+}*/
+
+
+//que:
+
+
+/*package Java_100;
+class counter{
+	static int count = 0;
+	int instancenumber = 0;
+	counter(){
+		count = count +1;
+		instancenumber = instancenumber +1;
+	}
+	void display() {
+		System.out.println(count);
+		System.out.println(instancenumber);
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		counter s1 = new counter();
+		s1.display();
+		counter s2 = new counter();
+		s1.display();
+		counter s3 = new counter();
+		s3.display();
+		
+	}
+}*/
+
+//Que: can not extend final class and final variable
+
+/*package Java_100;
+final class Constatntvalue{
+	final int PI = 3.14;
+	
+}
+class all extends Constatnvalue{
+	
+}*/
+//
+
+
+//que:
+
+/*package Java_100;
+abstract class animal{
+	abstract void makesound();
+}
+class dog extends animal{
+	void makesound() {
+		System.out.println("Hisesssss");
+	}
+}
+class cat extends animal{
+	void makesound() {
+		System.out.println("Roarrrrrrr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog();
+		cat c1 = new cat();
+		d1.makesound();
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+abstract class animal{
+	String name;
+	abstract void makesound();
+	animal(String name){
+		this.name = name;
+	}
+}
+class dog extends animal{
+	dog(String name){
+		super(name);
+	}
+		void makesound() {
+			System.out.println("Roarrrrrrr");
+		}
+		
+}
+class cat extends animal{
+	cat(String name){
+		super(name);
+	}
+	void makesound() {
+		System.out.println("Hisessssss");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog("Lion");
+		System.out.println(d1.name);
+		d1.makesound();
+		
+		cat c1 = new cat("Horse");
+		System.out.println(c1.name);
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+abstract class vehicle{
+	final void startengine() {
+		System.out.println("Engine started");
+	}
+	static String getvehicletype() {
+		return "Generic Vehicle";
+	}
+	abstract void drive();
+}
+class car extends vehicle{
+	void drive() {
+		System.out.println("Car driven");
+	}
+	
+}
+class bike extends vehicle{
+	void drive() {
+		System.out.println("bike driven");
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		car c1 = new car();
+		c1.drive();
+		String b=vehicle.getvehicletype();
+		System.out.println(b);
+		
+		bike b1 = new bike();
+		b1.drive();
+	}
+}*/
+
+
+//Interface:
+
+/*package Java_100;
+interface Animal{ 
+	int mark = 10;     
+	void sound();      //all method in interface are abstract method
+}
+class cat implements Animal{
+	public void sound() {
+		System.out.println("Meowww");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		cat c1 = new cat();
+		c1.sound();
+		System.out.println(c1.mark);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+interface playable{
+	void play();
+}
+class guitar implements playable{
+	public void play() {
+		System.out.println("Guitarrrrrr");
+	}
+}
+class piano implements playable{
+	public void play() {
+		System.out.println("pianoooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		guitar g1 = new guitar();
+		g1.play();
+		piano p1 = new piano();
+		p1.play();
+		
+	}
+}*/
+
+
+//Multiple inheritance using interface:
+
+/*package Java_100;
+interface printable{
+	void display();
+}
+interface showable{
+	void display();
+}
+class document implements printable, showable{
+	
+	public void display() {
+
+		System.out.println("override");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		document obj = new document();
+		obj.display();
+	}
+}*/
+
+
+//que:
+
+/*package Java_100;
+interface readable{
+	void read();
+}
+interface writeable{
+	void write();
+}
+interface storable{
+	void store();
+}
+class file implements readable,writeable,storable{
+	public void read() {
+		System.out.println("readddddd");
+	}
+	public void write() {
+		System.out.println("writeee");
+	}
+	public void store() {
+		System.out.println("storee");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		file obj = new file();
+		obj.read();
+		obj.write();
+		obj.store();
+	}
+}*/
+
+
+
+//Functional Interface:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A() {   //can not create a object for interface so adding body in the object itself.
+			public void disp() {
+				System.out.println("displayyyy");
+			}
+		};
+		obj.disp();
+	}
+}*/
+
+
+
+
+//Lambda expression:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = () ->   //lambda expression, cutting two line and adding an arrow
+			{
+				System.out.println("Voiddddd");
+			};
+		obj.disp();
+	}
+}*/
+
+
+
+//Exception handling:
+//input mismatch error:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//arithmatic exception:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = 10/0;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+
+//Multiple exception:
+
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+			int b = 10/0;
+		}
+		catch(InputMismatchException e) {
+			System.out.println(e);
+		}
+		catch(ArithmeticException e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//que: 
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a,b,c=0;
+		try {
+			a =sc.nextInt();
+			b= sc.nextInt();
+			c = a/b;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		if(c!=0) {
+			System.out.println("The final result is:" + c);
+		}
+	System.out.println("program ended");
+	}
+}*/
+
+
+
+//Finally keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10/0;
+			
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+		finally {              //finally block will run irrespective of error
+			System.out.println("Finalllyyyyyy");
+		}
+	}
+}*/
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		int err = 0;
+		try {
+			int a = 10/0;
+			err = 0;
+		}
+		catch(Exception e) {
+			err = 1;
+		}
+		finally{
+			if(err==1){
+				System.out.println("error found");
+			}
+			else {
+				System.out.println("No error");
+			}
+		}
+	}
+}*/
+
+//Throw exception:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10;
+			throw new Exception("program");
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<1) {
+				throw new ArithmeticException ("Age should be more than one");
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+//Custom exception handling:
+
+
+/*package Java_100;
+import java.util.Scanner;
+class NotValidException extends Exception{
+	public NotValidException(String s) {
+		super(s);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<18) {
+				throw new NotValidException("Your age should be above 18");
+			}
+		}
+			catch(NotValidException e) {
+				System.out.println(e);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		System.out.println("Correct age");
+		}
+	}*/
+
+
+
+//que
+
+/*package Java_100;
+class DivisionExample{
+	void dividenum(int num,int den) {
+		 try {
+			 int res = num/den;
+			 System.out.println(res);
+		 }
+		 catch(ArithmeticException e) {
+			 System.out.println("Can not divide by zero");
+		 }
+	}
+	public class heloo{
+		public static void main(String args[]) {
+			DivisionExample obj = new DivisionExample();
+			obj.dividenum(10,10);	
+		}
+	}
+}*/
+
+
+//que
+
+
+/*package Java_100;
+
+import java.util.Scanner;
+
+class InvalidAgeException extends Exception{
+	public InvalidAgeException(String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAgeException ("Age is invalid");
+			}
+			else {
+				System.out.println("Valid age");
+			}
+		}
+			catch (Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		
+		AgeValidator a1 = new AgeValidator();
+		a1.checkAge(age);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+import java.util.Scanner;
+class InvalidAge extends Exception{
+	public InvalidAge (String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAge("Age should be more than 0 and less than 150");
+			}
+			else {
+				System.out.println("Your age is valid");
+			}
+		}
+			catch(Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		AgeValidator obj = new AgeValidator();
+		obj.checkAge(age);
+	}
+}*/
+
+
+
+//throws keyword : error should be handled by user if not compile time error will occur
+
+
+/*package Java_100;
+import java.util.Scanner;
+class calc{
+	void div() throws Exception{
+		int a = 10/0;
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		calc c = new calc();
+		
+		try{
+			c.div();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+//File Handling:
+
+
+/*package Java_100;
+import java.io.FileWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("Heloooo.txt",true);
+		fw.append("Biatchhh");
+		fw.close();
+		System.out.println("Success");
+		}
+		catch (Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Buffer Writer: To write more lines
+
+/*package Java_100;
+import java.io.FileWriter;
+import java.io.BufferedWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("output.txt");
+		BufferedWriter bw = new BufferedWriter (fw);
+		bw.write("Helooooo");
+		bw.newLine();
+		bw.write("STR");
+		bw.close();
+		System.out.println("Success");
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+	}
+}*/
+
+//Reading a line:  toprint each char
+
+/*package Java_100;
+import java.io.FileReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			FileReader fw = new FileReader("output.txt");
+			int c = fw.read();
+			
+			while(c!=-1) {
+				System.out.print((char)c);
+				c=fw.read();
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//To print each line:
+
+/*package Java_100;
+import java.io.FileReader;
+import java.io.BufferedReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileReader fr = new FileReader("output.txt");
+		BufferedReader br = new BufferedReader(fr);
+		String line = br.readLine();
+		while(line!=null) {
+		System.out.println(line);
+		line=br.readLine();
+		}
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Threads : to aun multiple function at same time
+
+/*package Java_100;
+class A extends Thread{
+	public void run() {
+		for (int i=0;i<=5;i++) {
+			System.out.println("STR");
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=5;i++) {
+			System.out.println("TR");
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		 a1.start();
+		 b1.start();
+	}
+}*/
+
+
+
+//Threads with sleep and priority:
+
+
+/*package Java_100;
+class A extends Thread{
+	public void run(){
+		for(int i=0;i<=50;i++) {
+			System.out.println("STR");
+			try {
+				Thread.sleep(10);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			System.out.println("TR");
+			try {
+				Thread.sleep(2);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		
+		a1.setPriority(2);
+		b1.setPriority(10);
+		
+		a1.start();
+		b1.start();
+	}
+}*/
+
+
+//Join method:
+
+/*package Java_100;
+class A extends Thread{
+	int j=0;
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			j=i;
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		a1.start();
+		try {
+			a1.join();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println(a1.j);
+	}
+}*/
+
+
+//creating Thread using runnable:
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Heyyyyyyyyyyy");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A();
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Helooooooooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Runnable obj = new A();   //A can also be written as Runnable, as A denotes Runnable.
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+
+
+
+
+
+//Inheritance
+
+/*package Java_100;
+class dad{
+	int money = 100;
+}
+class Son extends dad{
+	
+}
+
+public class heloo {
+
+	public static void main(String[] args) {
+		Son obj = new Son();
+		System.out.println(obj.money);
+	}
+
+}*/
+
+//Single lvl Inhertitance
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Dog obj = new Dog();
+		obj.eat();
+		obj.bark();
+		}
+}*/
+
+
+//Multilvl Inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Dog{
+	void hisses() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hisses();
+		obj.bark();
+		}
+}*/
+
+
+//Hierarchial inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hiss();
+		}
+}*/
+
+
+
+
+//Hybrid Inheritance
+//single lvl + multi lvl + hierarachial
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("can hiss");
+		
+	}
+}
+class Lion extends Horse{
+	void roar() {
+		System.out.println("Can roar");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Lion obj = new Lion();
+		obj.roar();
+		obj.hiss();
+		obj.eat();
+		}
+}*/
+
+
+/*package Java_100;
+class Animal{
+	String name;
+	int age;
+	void makesound()
+	{
+		System.out.println("Animal makes sound");
+	}
+}
+class Dog extends Animal{
+	String breed;
+	void makesound()   //override
+	{
+		System.out.println("Dog barks");
+	}
+	void fetch()
+	{
+		System.out.println("Dog is fetching");
+	}
+}
+class Cat extends Animal{
+	String color;
+	void makesound() {   //override
+		System.out.println("Cat meows");
+	}
+	void climbs() {
+		System.out.println("Cat is climbing");
+	}
+}
+public class heloo{
+	public static void main(String args[])
+	{
+		Dog obj = new Dog();
+		obj.name = "Lion";
+		obj.age = 10;
+		obj.makesound();
+		obj.fetch();
+		
+		
+		
+		Cat obj1 = new Cat();
+		obj1.color = "Gray";
+		obj1.makesound();
+		obj1.climbs();
+		
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+class Vehicle{
+	String brand;
+	int year;
+	void startengine() {
+		System.out.println("Engine is started");
+	}
+}
+class car extends Vehicle{
+	String fueltype;
+	void startengine() {
+		System.out.println("Car engine is started");
+	}
+	void drive() {
+		System.out.println("Car is driving");
+	}
+}
+class truck extends Vehicle{
+	int localcapacity;
+	void startengine() {
+		System.out.println("truck engine is started");
+	}
+	void haul(){
+		System.out.println("Truck is hauling");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		truck obj = new truck();
+		obj.startengine();
+		obj.haul();
+		
+		car obj1 = new car();
+		obj1.startengine();
+		obj1.drive();
+		
+		Vehicle obj2 = new Vehicle();
+		obj2.startengine();
+	}
+}*/
+
+
+//Super Keyword:
+
+/*package Java_100;
+class Animal{
+	int age = 10;
+	Animal(String name){
+		System.out.println(name);
+	}
+	void makesound() {
+		System.out.println("moooooooo");
+	}
+}
+class Dog extends Animal{
+	Dog(){
+		super("Lion");
+		super.makesound();             //super keyword can be used to call function aswell
+		System.out.println("Doggggg");
+		System.out.println(super.age);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Dog obj = new Dog();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class Person{
+	String name;
+	Person(String name){
+		this.name = name;
+		System.out.println(name);
+	}
+	
+}
+class Employee extends Person{
+	int employeeid;
+	Employee(){
+		super("STR");
+	}
+	void details() {
+		System.out.println("Detailssss");
+	}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Employee obj = new Employee();
+		obj.details(); 
+	}
+}*/
+
+
+//Abstract class and Abstract method:
+
+
+/*package Java_100;
+abstract class Vehicle{
+	abstract void speed();
+	void brand() {
+		System.out.println("Triump");
+	}
+}
+class bike extends Vehicle{
+	void speed() {
+		System.out.println("56 km/hr");
+	}
+}
+class car extends Vehicle{
+	void speed() {
+		System.out.println("70km/hr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		car s = new car();
+		s.speed();
+		
+		bike s1 = new bike();
+		s1.speed();
+	}
+}*/
+
+
+//Access Modifier:
+//Public class - can be accessed from anywhere
+
+/*package Java_100;
+class Teacher{
+	public int salary = 75000;
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		System.out.println(t1.salary);
+	}
+}*/
+
+
+
+//Private class:
+
+/*package Java_100;
+class Teacher{
+	private int salary = 85000;   //private class can not be accessed from anywher, instead they can only be accessed within the same class
+	void display() {
+		System.out.println(salary);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		t1.display();
+	}
+}*/
+
+
+
+//private class b/w two different class in same package:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		teacher obj = new teacher();
+		System.out.println(obj.salary);
+		}
+}*/
+
+
+//default:
+
+
+/*package Java_100;
+import Java_001.hotel;
+public class heloo{
+	public static void main(String args[]) {
+		 hotel s1 = new hotel();
+		 System.out.println(s1.salary);
+	}
+}*/
+
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		Student h1 = new Student();
+		System.out.println(h1.salary);	
+	}
+}*/
+
+
+//Default class (access modifier):L
+
+/*package Java_100;
+public class heloo{
+	public int salary = 100;
+}*/
+
+
+
+//Protected class (Access modifier):
+
+/*package Java_100;
+public class heloo{   //have to create subclass to access protected class 
+	protected int salary = 1000;
+}*/
+
+
+
+//Static keyword: it is independent of object but depend on the class
+//if a static keyword is created the last given input will be there for the all the other field with other objects aswell
+
+/*package Java_100;
+class Student{
+	static int mark = 0;	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student obj = new Student();
+		obj.mark = 56;
+		
+		Student obj1 = new Student();
+		obj1.mark = 100;
+		System.out.println(obj1.mark);
+		System.out.println(obj.mark);
+	}
+}*/
+
+
+/*package Java_100;
+class Student{
+	static int mark = 0;
+	static void display() {
+		System.out.println("Helooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student.display();   //no need object for static function, can just be called with class name because static static function can be accessed without object in static main class
+	}
+}*/
+
+
+//Static block:
+
+/*package Java_100;
+public class heloo{
+	static {
+		System.out.println("Heloooo");
+	}
+	public static void main(String args[]) {
+		System.out.println("Heloo world");   //irrespective of the no of objects crested static block will be run once and it will run first as the mainclass is there
+		heloo h1 = new heloo();
+		heloo h2 = new heloo();
+	}
+}*/
+
+
+//Final keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		final int a = 20;
+		//a=20;  final keyword can not be overridden
+		System.out.println(a);
+	}
+}*/
+
+
+
+//Final method:
+
+/*package Java_100;
+class a{
+	final void display() {
+		System.out.println("helooooo class A");
+	}
+}
+class b extends a{
+	//void display() {
+		//System.out.println("heloooooo class bbbbb");
+	}  //final method can not be override
+public class heloo{
+	public static void main(String args[]){
+		a n = new a();
+		n.display(); 
+	}
+}*/
+
+
+
+
+//Final class:
+
+
+/*package Java_100;
+final class a{
+	void disp() {
+		System.out.println("Heloooo");
+	}
+}
+//class b extends a
+//can not extend a final class
+
+public class heloo{
+	public static void main(String args[]) {
+		a b = new a();
+		b.disp();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int socialsecuritynum;
+	String address;
+	
+}
+class Employee extends person{
+	
+}*/
+
+//que:
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int ssn;
+	void display() {
+		System.out.println(ssn);
+	}
+	String address;
+	person(String name,int age, int ssn, String address){
+		this.name = name;
+		this.age = age;
+		this.ssn = ssn;
+		this.address = address;
+	}
+	
+}
+class employee extends person{
+	employee(){
+		super("STR",10,115,"Mumbai");
+		
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		//person s1 = new person("STR");
+		employee s1 = new employee();
+		System.out.println(s1.name);
+		System.out.println(s1.age);
+		//System.out.println(s1.display);
+		s1.display();
+		System.out.println(s1.address);
+	}
+}*/
+
+
+//que:
+
+
+/*package Java_100;
+class counter{
+	static int count = 0;
+	int instancenumber = 0;
+	counter(){
+		count = count +1;
+		instancenumber = instancenumber +1;
+	}
+	void display() {
+		System.out.println(count);
+		System.out.println(instancenumber);
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		counter s1 = new counter();
+		s1.display();
+		counter s2 = new counter();
+		s1.display();
+		counter s3 = new counter();
+		s3.display();
+		
+	}
+}*/
+
+//Que: can not extend final class and final variable
+
+/*package Java_100;
+final class Constatntvalue{
+	final int PI = 3.14;
+	
+}
+class all extends Constatnvalue{
+	
+}*/
+//
+
+
+//que:
+
+/*package Java_100;
+abstract class animal{
+	abstract void makesound();
+}
+class dog extends animal{
+	void makesound() {
+		System.out.println("Hisesssss");
+	}
+}
+class cat extends animal{
+	void makesound() {
+		System.out.println("Roarrrrrrr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog();
+		cat c1 = new cat();
+		d1.makesound();
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+abstract class animal{
+	String name;
+	abstract void makesound();
+	animal(String name){
+		this.name = name;
+	}
+}
+class dog extends animal{
+	dog(String name){
+		super(name);
+	}
+		void makesound() {
+			System.out.println("Roarrrrrrr");
+		}
+		
+}
+class cat extends animal{
+	cat(String name){
+		super(name);
+	}
+	void makesound() {
+		System.out.println("Hisessssss");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog("Lion");
+		System.out.println(d1.name);
+		d1.makesound();
+		
+		cat c1 = new cat("Horse");
+		System.out.println(c1.name);
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+abstract class vehicle{
+	final void startengine() {
+		System.out.println("Engine started");
+	}
+	static String getvehicletype() {
+		return "Generic Vehicle";
+	}
+	abstract void drive();
+}
+class car extends vehicle{
+	void drive() {
+		System.out.println("Car driven");
+	}
+	
+}
+class bike extends vehicle{
+	void drive() {
+		System.out.println("bike driven");
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		car c1 = new car();
+		c1.drive();
+		String b=vehicle.getvehicletype();
+		System.out.println(b);
+		
+		bike b1 = new bike();
+		b1.drive();
+	}
+}*/
+
+
+//Interface:
+
+/*package Java_100;
+interface Animal{ 
+	int mark = 10;     
+	void sound();      //all method in interface are abstract method
+}
+class cat implements Animal{
+	public void sound() {
+		System.out.println("Meowww");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		cat c1 = new cat();
+		c1.sound();
+		System.out.println(c1.mark);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+interface playable{
+	void play();
+}
+class guitar implements playable{
+	public void play() {
+		System.out.println("Guitarrrrrr");
+	}
+}
+class piano implements playable{
+	public void play() {
+		System.out.println("pianoooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		guitar g1 = new guitar();
+		g1.play();
+		piano p1 = new piano();
+		p1.play();
+		
+	}
+}*/
+
+
+//Multiple inheritance using interface:
+
+/*package Java_100;
+interface printable{
+	void display();
+}
+interface showable{
+	void display();
+}
+class document implements printable, showable{
+	
+	public void display() {
+
+		System.out.println("override");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		document obj = new document();
+		obj.display();
+	}
+}*/
+
+
+//que:
+
+/*package Java_100;
+interface readable{
+	void read();
+}
+interface writeable{
+	void write();
+}
+interface storable{
+	void store();
+}
+class file implements readable,writeable,storable{
+	public void read() {
+		System.out.println("readddddd");
+	}
+	public void write() {
+		System.out.println("writeee");
+	}
+	public void store() {
+		System.out.println("storee");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		file obj = new file();
+		obj.read();
+		obj.write();
+		obj.store();
+	}
+}*/
+
+
+
+//Functional Interface:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A() {   //can not create a object for interface so adding body in the object itself.
+			public void disp() {
+				System.out.println("displayyyy");
+			}
+		};
+		obj.disp();
+	}
+}*/
+
+
+
+
+//Lambda expression:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = () ->   //lambda expression, cutting two line and adding an arrow
+			{
+				System.out.println("Voiddddd");
+			};
+		obj.disp();
+	}
+}*/
+
+
+
+//Exception handling:
+//input mismatch error:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//arithmatic exception:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = 10/0;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+
+//Multiple exception:
+
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+			int b = 10/0;
+		}
+		catch(InputMismatchException e) {
+			System.out.println(e);
+		}
+		catch(ArithmeticException e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//que: 
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a,b,c=0;
+		try {
+			a =sc.nextInt();
+			b= sc.nextInt();
+			c = a/b;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		if(c!=0) {
+			System.out.println("The final result is:" + c);
+		}
+	System.out.println("program ended");
+	}
+}*/
+
+
+
+//Finally keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10/0;
+			
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+		finally {              //finally block will run irrespective of error
+			System.out.println("Finalllyyyyyy");
+		}
+	}
+}*/
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		int err = 0;
+		try {
+			int a = 10/0;
+			err = 0;
+		}
+		catch(Exception e) {
+			err = 1;
+		}
+		finally{
+			if(err==1){
+				System.out.println("error found");
+			}
+			else {
+				System.out.println("No error");
+			}
+		}
+	}
+}*/
+
+//Throw exception:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10;
+			throw new Exception("program");
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<1) {
+				throw new ArithmeticException ("Age should be more than one");
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+//Custom exception handling:
+
+
+/*package Java_100;
+import java.util.Scanner;
+class NotValidException extends Exception{
+	public NotValidException(String s) {
+		super(s);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<18) {
+				throw new NotValidException("Your age should be above 18");
+			}
+		}
+			catch(NotValidException e) {
+				System.out.println(e);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		System.out.println("Correct age");
+		}
+	}*/
+
+
+
+//que
+
+/*package Java_100;
+class DivisionExample{
+	void dividenum(int num,int den) {
+		 try {
+			 int res = num/den;
+			 System.out.println(res);
+		 }
+		 catch(ArithmeticException e) {
+			 System.out.println("Can not divide by zero");
+		 }
+	}
+	public class heloo{
+		public static void main(String args[]) {
+			DivisionExample obj = new DivisionExample();
+			obj.dividenum(10,10);	
+		}
+	}
+}*/
+
+
+//que
+
+
+/*package Java_100;
+
+import java.util.Scanner;
+
+class InvalidAgeException extends Exception{
+	public InvalidAgeException(String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAgeException ("Age is invalid");
+			}
+			else {
+				System.out.println("Valid age");
+			}
+		}
+			catch (Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		
+		AgeValidator a1 = new AgeValidator();
+		a1.checkAge(age);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+import java.util.Scanner;
+class InvalidAge extends Exception{
+	public InvalidAge (String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAge("Age should be more than 0 and less than 150");
+			}
+			else {
+				System.out.println("Your age is valid");
+			}
+		}
+			catch(Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		AgeValidator obj = new AgeValidator();
+		obj.checkAge(age);
+	}
+}*/
+
+
+
+//throws keyword : error should be handled by user if not compile time error will occur
+
+
+/*package Java_100;
+import java.util.Scanner;
+class calc{
+	void div() throws Exception{
+		int a = 10/0;
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		calc c = new calc();
+		
+		try{
+			c.div();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+//File Handling:
+
+
+/*package Java_100;
+import java.io.FileWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("Heloooo.txt",true);
+		fw.append("Biatchhh");
+		fw.close();
+		System.out.println("Success");
+		}
+		catch (Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Buffer Writer: To write more lines
+
+/*package Java_100;
+import java.io.FileWriter;
+import java.io.BufferedWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("output.txt");
+		BufferedWriter bw = new BufferedWriter (fw);
+		bw.write("Helooooo");
+		bw.newLine();
+		bw.write("STR");
+		bw.close();
+		System.out.println("Success");
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+	}
+}*/
+
+//Reading a line:  toprint each char
+
+/*package Java_100;
+import java.io.FileReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			FileReader fw = new FileReader("output.txt");
+			int c = fw.read();
+			
+			while(c!=-1) {
+				System.out.print((char)c);
+				c=fw.read();
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//To print each line:
+
+/*package Java_100;
+import java.io.FileReader;
+import java.io.BufferedReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileReader fr = new FileReader("output.txt");
+		BufferedReader br = new BufferedReader(fr);
+		String line = br.readLine();
+		while(line!=null) {
+		System.out.println(line);
+		line=br.readLine();
+		}
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Threads : to aun multiple function at same time
+
+/*package Java_100;
+class A extends Thread{
+	public void run() {
+		for (int i=0;i<=5;i++) {
+			System.out.println("STR");
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=5;i++) {
+			System.out.println("TR");
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		 a1.start();
+		 b1.start();
+	}
+}*/
+
+
+
+//Threads with sleep and priority:
+
+
+/*package Java_100;
+class A extends Thread{
+	public void run(){
+		for(int i=0;i<=50;i++) {
+			System.out.println("STR");
+			try {
+				Thread.sleep(10);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			System.out.println("TR");
+			try {
+				Thread.sleep(2);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		
+		a1.setPriority(2);
+		b1.setPriority(10);
+		
+		a1.start();
+		b1.start();
+	}
+}*/
+
+
+//Join method:
+
+/*package Java_100;
+class A extends Thread{
+	int j=0;
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			j=i;
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		a1.start();
+		try {
+			a1.join();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println(a1.j);
+	}
+}*/
+
+
+//creating Thread using runnable:
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Heyyyyyyyyyyy");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A();
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Helooooooooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Runnable obj = new A();   //A can also be written as Runnable, as A denotes Runnable.
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Inheritance
+
+/*package Java_100;
+class dad{
+	int money = 100;
+}
+class Son extends dad{
+	
+}
+
+public class heloo {
+
+	public static void main(String[] args) {
+		Son obj = new Son();
+		System.out.println(obj.money);
+	}
+
+}*/
+
+//Single lvl Inhertitance
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Dog obj = new Dog();
+		obj.eat();
+		obj.bark();
+		}
+}*/
+
+
+//Multilvl Inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Dog{
+	void hisses() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hisses();
+		obj.bark();
+		}
+}*/
+
+
+//Hierarchial inheritance
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("Can hiss");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Horse obj = new Horse();
+		obj.eat();
+		obj.hiss();
+		}
+}*/
+
+
+
+
+//Hybrid Inheritance
+//single lvl + multi lvl + hierarachial
+
+/*package Java_100;
+class Animal{
+	void eat() {
+		System.out.println("Can eat");
+	}
+}
+class Dog extends Animal{
+	void bark()
+	{
+		System.out.println("Can bark");
+	}
+}
+class Horse extends Animal{
+	void hiss() {
+		System.out.println("can hiss");
+		
+	}
+}
+class Lion extends Horse{
+	void roar() {
+		System.out.println("Can roar");
+	}
+}
+public class heloo {
+
+	public static void main(String[] args) {
+		Lion obj = new Lion();
+		obj.roar();
+		obj.hiss();
+		obj.eat();
+		}
+}*/
+
+
+/*package Java_100;
+class Animal{
+	String name;
+	int age;
+	void makesound()
+	{
+		System.out.println("Animal makes sound");
+	}
+}
+class Dog extends Animal{
+	String breed;
+	void makesound()   //override
+	{
+		System.out.println("Dog barks");
+	}
+	void fetch()
+	{
+		System.out.println("Dog is fetching");
+	}
+}
+class Cat extends Animal{
+	String color;
+	void makesound() {   //override
+		System.out.println("Cat meows");
+	}
+	void climbs() {
+		System.out.println("Cat is climbing");
+	}
+}
+public class heloo{
+	public static void main(String args[])
+	{
+		Dog obj = new Dog();
+		obj.name = "Lion";
+		obj.age = 10;
+		obj.makesound();
+		obj.fetch();
+		
+		
+		
+		Cat obj1 = new Cat();
+		obj1.color = "Gray";
+		obj1.makesound();
+		obj1.climbs();
+		
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+class Vehicle{
+	String brand;
+	int year;
+	void startengine() {
+		System.out.println("Engine is started");
+	}
+}
+class car extends Vehicle{
+	String fueltype;
+	void startengine() {
+		System.out.println("Car engine is started");
+	}
+	void drive() {
+		System.out.println("Car is driving");
+	}
+}
+class truck extends Vehicle{
+	int localcapacity;
+	void startengine() {
+		System.out.println("truck engine is started");
+	}
+	void haul(){
+		System.out.println("Truck is hauling");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		truck obj = new truck();
+		obj.startengine();
+		obj.haul();
+		
+		car obj1 = new car();
+		obj1.startengine();
+		obj1.drive();
+		
+		Vehicle obj2 = new Vehicle();
+		obj2.startengine();
+	}
+}*/
+
+
+//Super Keyword:
+
+/*package Java_100;
+class Animal{
+	int age = 10;
+	Animal(String name){
+		System.out.println(name);
+	}
+	void makesound() {
+		System.out.println("moooooooo");
+	}
+}
+class Dog extends Animal{
+	Dog(){
+		super("Lion");
+		super.makesound();             //super keyword can be used to call function aswell
+		System.out.println("Doggggg");
+		System.out.println(super.age);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Dog obj = new Dog();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class Person{
+	String name;
+	Person(String name){
+		this.name = name;
+		System.out.println(name);
+	}
+	
+}
+class Employee extends Person{
+	int employeeid;
+	Employee(){
+		super("STR");
+	}
+	void details() {
+		System.out.println("Detailssss");
+	}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Employee obj = new Employee();
+		obj.details(); 
+	}
+}*/
+
+
+//Abstract class and Abstract method:
+
+
+/*package Java_100;
+abstract class Vehicle{
+	abstract void speed();
+	void brand() {
+		System.out.println("Triump");
+	}
+}
+class bike extends Vehicle{
+	void speed() {
+		System.out.println("56 km/hr");
+	}
+}
+class car extends Vehicle{
+	void speed() {
+		System.out.println("70km/hr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		car s = new car();
+		s.speed();
+		
+		bike s1 = new bike();
+		s1.speed();
+	}
+}*/
+
+
+//Access Modifier:
+//Public class - can be accessed from anywhere
+
+/*package Java_100;
+class Teacher{
+	public int salary = 75000;
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		System.out.println(t1.salary);
+	}
+}*/
+
+
+
+//Private class:
+
+/*package Java_100;
+class Teacher{
+	private int salary = 85000;   //private class can not be accessed from anywher, instead they can only be accessed within the same class
+	void display() {
+		System.out.println(salary);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Teacher t1 = new Teacher();
+		t1.display();
+	}
+}*/
+
+
+
+//private class b/w two different class in same package:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		teacher obj = new teacher();
+		System.out.println(obj.salary);
+		}
+}*/
+
+
+//default:
+
+
+/*package Java_100;
+import Java_001.hotel;
+public class heloo{
+	public static void main(String args[]) {
+		 hotel s1 = new hotel();
+		 System.out.println(s1.salary);
+	}
+}*/
+
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		Student h1 = new Student();
+		System.out.println(h1.salary);	
+	}
+}*/
+
+
+//Default class (access modifier):L
+
+/*package Java_100;
+public class heloo{
+	public int salary = 100;
+}*/
+
+
+
+//Protected class (Access modifier):
+
+/*package Java_100;
+public class heloo{   //have to create subclass to access protected class 
+	protected int salary = 1000;
+}*/
+
+
+
+//Static keyword: it is independent of object but depend on the class
+//if a static keyword is created the last given input will be there for the all the other field with other objects aswell
+
+/*package Java_100;
+class Student{
+	static int mark = 0;	
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student obj = new Student();
+		obj.mark = 56;
+		
+		Student obj1 = new Student();
+		obj1.mark = 100;
+		System.out.println(obj1.mark);
+		System.out.println(obj.mark);
+	}
+}*/
+
+
+/*package Java_100;
+class Student{
+	static int mark = 0;
+	static void display() {
+		System.out.println("Helooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Student.display();   //no need object for static function, can just be called with class name because static static function can be accessed without object in static main class
+	}
+}*/
+
+
+//Static block:
+
+/*package Java_100;
+public class heloo{
+	static {
+		System.out.println("Heloooo");
+	}
+	public static void main(String args[]) {
+		System.out.println("Heloo world");   //irrespective of the no of objects crested static block will be run once and it will run first as the mainclass is there
+		heloo h1 = new heloo();
+		heloo h2 = new heloo();
+	}
+}*/
+
+
+//Final keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		final int a = 20;
+		//a=20;  final keyword can not be overridden
+		System.out.println(a);
+	}
+}*/
+
+
+
+//Final method:
+
+/*package Java_100;
+class a{
+	final void display() {
+		System.out.println("helooooo class A");
+	}
+}
+class b extends a{
+	//void display() {
+		//System.out.println("heloooooo class bbbbb");
+	}  //final method can not be override
+public class heloo{
+	public static void main(String args[]){
+		a n = new a();
+		n.display(); 
+	}
+}*/
+
+
+
+
+//Final class:
+
+
+/*package Java_100;
+final class a{
+	void disp() {
+		System.out.println("Heloooo");
+	}
+}
+//class b extends a
+//can not extend a final class
+
+public class heloo{
+	public static void main(String args[]) {
+		a b = new a();
+		b.disp();
+	}
+}*/
+
+
+
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int socialsecuritynum;
+	String address;
+	
+}
+class Employee extends person{
+	
+}*/
+
+//que:
+
+/*package Java_100;
+class person{
+	public String name;
+	protected int age;
+	private int ssn;
+	void display() {
+		System.out.println(ssn);
+	}
+	String address;
+	person(String name,int age, int ssn, String address){
+		this.name = name;
+		this.age = age;
+		this.ssn = ssn;
+		this.address = address;
+	}
+	
+}
+class employee extends person{
+	employee(){
+		super("STR",10,115,"Mumbai");
+		
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		//person s1 = new person("STR");
+		employee s1 = new employee();
+		System.out.println(s1.name);
+		System.out.println(s1.age);
+		//System.out.println(s1.display);
+		s1.display();
+		System.out.println(s1.address);
+	}
+}*/
+
+
+//que:
+
+
+/*package Java_100;
+class counter{
+	static int count = 0;
+	int instancenumber = 0;
+	counter(){
+		count = count +1;
+		instancenumber = instancenumber +1;
+	}
+	void display() {
+		System.out.println(count);
+		System.out.println(instancenumber);
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		counter s1 = new counter();
+		s1.display();
+		counter s2 = new counter();
+		s1.display();
+		counter s3 = new counter();
+		s3.display();
+		
+	}
+}*/
+
+//Que: can not extend final class and final variable
+
+/*package Java_100;
+final class Constatntvalue{
+	final int PI = 3.14;
+	
+}
+class all extends Constatnvalue{
+	
+}*/
+//
+
+
+//que:
+
+/*package Java_100;
+abstract class animal{
+	abstract void makesound();
+}
+class dog extends animal{
+	void makesound() {
+		System.out.println("Hisesssss");
+	}
+}
+class cat extends animal{
+	void makesound() {
+		System.out.println("Roarrrrrrr");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog();
+		cat c1 = new cat();
+		d1.makesound();
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+/*package Java_100;
+abstract class animal{
+	String name;
+	abstract void makesound();
+	animal(String name){
+		this.name = name;
+	}
+}
+class dog extends animal{
+	dog(String name){
+		super(name);
+	}
+		void makesound() {
+			System.out.println("Roarrrrrrr");
+		}
+		
+}
+class cat extends animal{
+	cat(String name){
+		super(name);
+	}
+	void makesound() {
+		System.out.println("Hisessssss");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		dog d1 = new dog("Lion");
+		System.out.println(d1.name);
+		d1.makesound();
+		
+		cat c1 = new cat("Horse");
+		System.out.println(c1.name);
+		c1.makesound();
+		
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+abstract class vehicle{
+	final void startengine() {
+		System.out.println("Engine started");
+	}
+	static String getvehicletype() {
+		return "Generic Vehicle";
+	}
+	abstract void drive();
+}
+class car extends vehicle{
+	void drive() {
+		System.out.println("Car driven");
+	}
+	
+}
+class bike extends vehicle{
+	void drive() {
+		System.out.println("bike driven");
+	}
+	
+}
+public class heloo{
+	public static void main(String args[]) {
+		car c1 = new car();
+		c1.drive();
+		String b=vehicle.getvehicletype();
+		System.out.println(b);
+		
+		bike b1 = new bike();
+		b1.drive();
+	}
+}*/
+
+
+//Interface:
+
+/*package Java_100;
+interface Animal{ 
+	int mark = 10;     
+	void sound();      //all method in interface are abstract method
+}
+class cat implements Animal{
+	public void sound() {
+		System.out.println("Meowww");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		cat c1 = new cat();
+		c1.sound();
+		System.out.println(c1.mark);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+interface playable{
+	void play();
+}
+class guitar implements playable{
+	public void play() {
+		System.out.println("Guitarrrrrr");
+	}
+}
+class piano implements playable{
+	public void play() {
+		System.out.println("pianoooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		guitar g1 = new guitar();
+		g1.play();
+		piano p1 = new piano();
+		p1.play();
+		
+	}
+}*/
+
+
+//Multiple inheritance using interface:
+
+/*package Java_100;
+interface printable{
+	void display();
+}
+interface showable{
+	void display();
+}
+class document implements printable, showable{
+	
+	public void display() {
+
+		System.out.println("override");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		document obj = new document();
+		obj.display();
+	}
+}*/
+
+
+//que:
+
+/*package Java_100;
+interface readable{
+	void read();
+}
+interface writeable{
+	void write();
+}
+interface storable{
+	void store();
+}
+class file implements readable,writeable,storable{
+	public void read() {
+		System.out.println("readddddd");
+	}
+	public void write() {
+		System.out.println("writeee");
+	}
+	public void store() {
+		System.out.println("storee");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		file obj = new file();
+		obj.read();
+		obj.write();
+		obj.store();
+	}
+}*/
+
+
+
+//Functional Interface:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A() {   //can not create a object for interface so adding body in the object itself.
+			public void disp() {
+				System.out.println("displayyyy");
+			}
+		};
+		obj.disp();
+	}
+}*/
+
+
+
+
+//Lambda expression:
+
+/*package Java_100;
+interface A{
+	void disp();
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = () ->   //lambda expression, cutting two line and adding an arrow
+			{
+				System.out.println("Voiddddd");
+			};
+		obj.disp();
+	}
+}*/
+
+
+
+//Exception handling:
+//input mismatch error:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//arithmatic exception:
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = 10/0;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+
+//Multiple exception:
+
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int a = sc.nextInt();
+			int b = 10/0;
+		}
+		catch(InputMismatchException e) {
+			System.out.println(e);
+		}
+		catch(ArithmeticException e) {
+			System.out.println(e);
+		}
+		System.out.println("program ended");
+	}
+}*/
+
+
+//que: 
+
+/*package Java_100;
+import java.util.InputMismatchException;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int a,b,c=0;
+		try {
+			a =sc.nextInt();
+			b= sc.nextInt();
+			c = a/b;
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		if(c!=0) {
+			System.out.println("The final result is:" + c);
+		}
+	System.out.println("program ended");
+	}
+}*/
+
+
+
+//Finally keyword:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10/0;
+			
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+		finally {              //finally block will run irrespective of error
+			System.out.println("Finalllyyyyyy");
+		}
+	}
+}*/
+
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		int err = 0;
+		try {
+			int a = 10/0;
+			err = 0;
+		}
+		catch(Exception e) {
+			err = 1;
+		}
+		finally{
+			if(err==1){
+				System.out.println("error found");
+			}
+			else {
+				System.out.println("No error");
+			}
+		}
+	}
+}*/
+
+//Throw exception:
+
+/*package Java_100;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			int a = 10;
+			throw new Exception("program");
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+/*package Java_100;
+import java.util.Scanner;
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<1) {
+				throw new ArithmeticException ("Age should be more than one");
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println("Program ended");
+	}
+}*/
+
+
+
+//Custom exception handling:
+
+
+/*package Java_100;
+import java.util.Scanner;
+class NotValidException extends Exception{
+	public NotValidException(String s) {
+		super(s);
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		try {
+			int age = sc.nextInt();
+			if(age<18) {
+				throw new NotValidException("Your age should be above 18");
+			}
+		}
+			catch(NotValidException e) {
+				System.out.println(e);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		System.out.println("Correct age");
+		}
+	}*/
+
+
+
+//que
+
+/*package Java_100;
+class DivisionExample{
+	void dividenum(int num,int den) {
+		 try {
+			 int res = num/den;
+			 System.out.println(res);
+		 }
+		 catch(ArithmeticException e) {
+			 System.out.println("Can not divide by zero");
+		 }
+	}
+	public class heloo{
+		public static void main(String args[]) {
+			DivisionExample obj = new DivisionExample();
+			obj.dividenum(10,10);	
+		}
+	}
+}*/
+
+
+//que
+
+
+/*package Java_100;
+
+import java.util.Scanner;
+
+class InvalidAgeException extends Exception{
+	public InvalidAgeException(String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAgeException ("Age is invalid");
+			}
+			else {
+				System.out.println("Valid age");
+			}
+		}
+			catch (Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		
+		AgeValidator a1 = new AgeValidator();
+		a1.checkAge(age);
+	}
+}*/
+
+
+
+//que:
+
+/*package Java_100;
+import java.util.Scanner;
+class InvalidAge extends Exception{
+	public InvalidAge (String s) {
+		super(s);
+	}
+}
+class AgeValidator{
+	void checkAge(int age) {
+		try {
+			if(age<0 || age>150) {
+				throw new InvalidAge("Age should be more than 0 and less than 150");
+			}
+			else {
+				System.out.println("Your age is valid");
+			}
+		}
+			catch(Exception e){
+				System.out.println(e);
+			}
+		}
+	}
+
+public class heloo{
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		int age = sc.nextInt();
+		AgeValidator obj = new AgeValidator();
+		obj.checkAge(age);
+	}
+}*/
+
+
+
+//throws keyword : error should be handled by user if not compile time error will occur
+
+
+/*package Java_100;
+import java.util.Scanner;
+class calc{
+	void div() throws Exception{
+		int a = 10/0;
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		calc c = new calc();
+		
+		try{
+			c.div();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+//File Handling:
+
+
+/*package Java_100;
+import java.io.FileWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("Heloooo.txt",true);
+		fw.append("Biatchhh");
+		fw.close();
+		System.out.println("Success");
+		}
+		catch (Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Buffer Writer: To write more lines
+
+/*package Java_100;
+import java.io.FileWriter;
+import java.io.BufferedWriter;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileWriter fw = new FileWriter("output.txt");
+		BufferedWriter bw = new BufferedWriter (fw);
+		bw.write("Helooooo");
+		bw.newLine();
+		bw.write("STR");
+		bw.close();
+		System.out.println("Success");
+		}
+		catch(Exception e){
+			System.out.println(e);
+		}
+	}
+}*/
+
+//Reading a line:  toprint each char
+
+/*package Java_100;
+import java.io.FileReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+			FileReader fw = new FileReader("output.txt");
+			int c = fw.read();
+			
+			while(c!=-1) {
+				System.out.print((char)c);
+				c=fw.read();
+			}
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//To print each line:
+
+/*package Java_100;
+import java.io.FileReader;
+import java.io.BufferedReader;
+public class heloo{
+	public static void main(String args[]) {
+		try {
+		FileReader fr = new FileReader("output.txt");
+		BufferedReader br = new BufferedReader(fr);
+		String line = br.readLine();
+		while(line!=null) {
+		System.out.println(line);
+		line=br.readLine();
+		}
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+	}
+}*/
+
+
+//Threads : to aun multiple function at same time
+
+/*package Java_100;
+class A extends Thread{
+	public void run() {
+		for (int i=0;i<=5;i++) {
+			System.out.println("STR");
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=5;i++) {
+			System.out.println("TR");
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		 a1.start();
+		 b1.start();
+	}
+}*/
+
+
+
+//Threads with sleep and priority:
+
+
+/*package Java_100;
+class A extends Thread{
+	public void run(){
+		for(int i=0;i<=50;i++) {
+			System.out.println("STR");
+			try {
+				Thread.sleep(10);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+class B extends Thread{
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			System.out.println("TR");
+			try {
+				Thread.sleep(2);
+			}
+			catch(Exception e) {
+				System.out.println(e);
+			}
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		B b1 = new B();
+		
+		a1.setPriority(2);
+		b1.setPriority(10);
+		
+		a1.start();
+		b1.start();
+	}
+}*/
+
+
+//Join method:
+
+/*package Java_100;
+class A extends Thread{
+	int j=0;
+	public void run() {
+		for(int i=0;i<=50;i++) {
+			j=i;
+		}
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A a1 = new A();
+		a1.start();
+		try {
+			a1.join();
+		}
+		catch(Exception e) {
+			System.out.println(e);
+		}
+		System.out.println(a1.j);
+	}
+}*/
+
+
+//creating Thread using runnable:
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Heyyyyyyyyyyy");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		A obj = new A();
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+/*package Java_100;
+class A implements Runnable{
+	public void run() {
+		System.out.println("Helooooooooooo");
+	}
+}
+public class heloo{
+	public static void main(String args[]) {
+		Runnable obj = new A();   //A can also be written as Runnable, as A denotes Runnable.
+		Thread t1 = new Thread(obj);
+		t1.start();
+	}
+}*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

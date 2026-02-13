@@ -1,0 +1,354 @@
+
+// console.log("Jello");
+// alert("Hello");
+// alert('World!');
+
+
+// typeof(123);
+// typeof('hello');
+
+//console.log(prompt("Name"));
+
+
+// var name = prompt("Name?");
+// alert("Welcome " + name + " ,to the site");
+
+// var gameLevel = 1;
+// gameLevel = 2;
+// gameLevel = 3;
+// alert("Your game level is, " + gameLevel);
+
+
+// var tweet = prompt("Write a twitte");
+// var length = tweet.length;
+// alert("you have written tweet with "  + length + " characters, you still can write, " + (500 - length) + " characters." );
+
+
+// var name = "Silambarasan";
+// var cut = name.slice(0,5);
+// var cut = name.slice(0,1);
+// console.log(cut);
+
+// var tweet = prompt("Write a tweet");
+// var cut = tweet.slice(0,120);
+// var len = cut.length;
+// alert("your 120 word tweetis, " + cut);
+
+// var name = "apple";
+// alert(name.toUpperCase());
+
+// var name = "ASSHole";
+// alert(name.toLowerCase());
+
+
+// var name = prompt("What is your name");
+// alert("Name should not be like this, " + name + " ,Your name shoul be like, " + name.toUpperCase());
+
+
+// function buyMilk(){
+//     console.log("buy");
+//     console.log("milk");
+// }
+// buyMilk();
+
+
+
+
+// function milk(bottles){
+//     alert("Go to store");
+//     alert("buy " + bottles + " bottles of milk");
+//     alert("come back home");
+// }
+// milk(10);
+
+
+// function silk(bottles){
+//     alert("Go to store");
+//     alert("buy " + bottles + " bottles of milk");
+//     alert("come back home");
+// }
+// silk('Ten');
+
+
+
+//console.log(Math.floor(10/1.5));
+
+
+// function bottles(num){
+//     alert('go to store');
+//     alert("buy " + Math.floor(num / 1.5) + " bottles of milk");
+// }
+// bottles(10);
+
+
+
+// function value(num){
+//     return num/5;
+// }
+// console.log(value(15));
+
+
+// function milk(num){
+//     alert("buy " + Math.floor(num/2) + " bottles of milk");
+//     return num % 2
+// }
+// console.log("Remaning amount is " +  milk(9));
+
+//*99px
+// function milk(num , pay){
+//     console.log("Remaning chnage is " + calcbottle(num, pay) + " rupees");
+    
+// }
+// function calcbottle(num, pay){
+//     console.log("buy " + change(num, pay) + " bottles of milk" );
+//     return num % pay;
+// }
+// function change(num , pay){
+//     return Math.floor(num / pay);
+// }
+// milk(9, 2);
+
+
+// var ran = Math.floor(Math.random() * 100 + 1);
+// console.log(ran);
+
+
+// var a = prompt();  //100
+// if(a === 100){
+//     alert("Good");
+// }
+// else{
+//     alert("Bad"); // ans Bad, checks datatype(===)
+// }
+
+
+// var a = prompt();  //100
+// if(a == 100){
+//     alert("Good"); //ans good, does not check data type(==)
+// }
+// else{
+//     alert("Bad");
+// }
+
+
+// var year = prompt("What year is this?");
+
+// if(year%4==0){
+//     if(year%100==0){
+//         if(year%400==0){
+//             alert("Leap year");
+//         }
+//         else{
+//             alert("Not a leap year");
+//         }
+        
+//     }
+//     else{
+//         alert("Leap year");
+        
+//     }
+// }
+// else{
+//     alert("Not a leap year");
+// }
+
+// var guest = ["n1", "m2"];
+// console.log(guest);
+// console.log(guest[0]);
+// console.log(guest.includes("m20"));
+
+
+// var arr = [];
+// arr.push(19);
+// arr.push("ar");
+// console.log(arr);
+
+
+// var arr = [];
+// arr.push(19);
+// arr.push("ar");
+// console.log(arr);
+// arr.pop();
+// console.log(arr);
+
+
+// var i = 99;
+// while(i>1){
+//     console.log(i);
+//     i--;
+// }
+
+// var i = 1;
+// while(i<5){
+//     console.log(i);
+//     i++;
+// }
+
+
+// var arr = [];
+// arr.push(0,1);
+// function fibo(num){
+//     for(var i=2;i<num;i++){
+//         arr.push(arr[i-1] + arr[i-2]);
+        
+//     }
+//     return arr;
+// }
+// console.log(fibo(10));
+
+
+
+
+
+//Object:
+// var servant={
+//      name : "Rocky",
+//      experience : 25,
+//      age : 26,
+//      Works : ["Killer", "Brutal Killer"]
+    
+    
+// };
+
+
+//Constructor Function:
+// function BellBoy(name, age, exp, lang, work){
+//     this.name = name;
+//     this.age = age;
+//     this.exp = exp;
+//     this.lang = lang;
+//     this.work = work;
+    
+// }
+
+// var bellBoy = new BellBoy("Rocky", 26, 25, "Tamil", ["Killer", "serial Killer"]);
+
+
+//Method: function with Object
+
+// var belloy = {
+//     name : "Rocky",
+//     age : 26,
+//     exp : 25,
+//     work : ["Kille", "Serial Killer"],
+//     lang : "Eng",
+//     movesuitcase: function(){
+//     alert("Pick up suitcase");
+//         move();
+//     }
+// }
+	
+
+
+
+
+
+
+
+JQuery:
+
+$("h1").addClass("heading subheading");
+
+$("h1").text("Byee");
+$("button").html("<em>Don't Click Me</em>");
+
+$("a").attr("href", "https://www.bing.com");
+
+$("h1").click(function(){
+    $("h1").css("color", "purple");
+})
+$("button").click(function(){
+    $("h1").css("color", "black");
+})
+$("input").keypress(function(event){
+    console.log(event.key);
+})
+
+$("body").keypress(function(event){
+    $("h1").text(event.key);
+})
+
+$("h1").on("mouseover",function(){
+    $("h1").css("color", "red");
+})
+
+$("button").on("click",function(){
+    $("h1").slideUp().slideDown().animate({opacity:0.5});
+})
+
+$("h1").css("color", "yellow");
+
+$("h1").before("<button>NewButton</button>);
+
+$("h1").after("<button>NewButton</button>");
+
+
+$("h1").prepend("<button>NewButton</button>");
+
+$("h1").append("<button>NewButton</button>");
+
+
+
+
+
+
+
+
+DOM:
+
+
+document.querySelector("h1").style.color = "blue";
+
+
+// var btn = document.querySelector("button");
+// btn.addEventListener("click", onClick);
+// function onClick(){-
+//     alert("got clicked");
+// }
+
+
+// document.querySelector("button").addEventListener("click", onClick);
+//     function onClick() {
+//         alert("I got clicked");
+//     }
+
+
+// var button = document.querySelectorAll("button");
+
+// button.forEach(function(button){
+//     button.addEventListener("click", onClick)
+// });
+
+// function onClick(){
+//     alert("I got clicked");
+// }
+
+
+
+// document.addEventListener("keypress", fun);
+// function fun(event){
+//     console.log(event);
+//     console.log(event.key);
+//     alert("You pressed " + event.key);
+// }
+
+setTimeout(function(){
+    document.querySelector("h1").style.color = "gray";
+}, 300);
+
+
+
+// setTimeout(function(){
+//     document.querySelector("h1").style.color = "violet";
+// }, 600);
+
+var sound = new Audio("kick-bass.mp3");
+document.querySelector("button").addEventListener("click", function(){
+    sound.play();
+});
+
+document.addEventListener("keypress", function(event){
+    console.log(event); 
+    console.log(event.key);
+    sound.play();
+});

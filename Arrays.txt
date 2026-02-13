@@ -1,0 +1,1319 @@
+
+//Swaping two nums without temp:
+
+// import java.util.*;
+// public class Main
+// {
+// 	public static void main(String[] args) {
+// 		Scanner sc = new Scanner(System.in);
+// 		int a = sc.nextInt();   //15
+// 		int b = sc.nextInt();   //10
+// 		a = a + b;   //Same works with power, a = a^b, b=a^b, a=a^b;
+// 		b = a -b;
+// 		a = a - b;
+// 		System.out.print(a + " " + b);
+// 	}
+// }
+
+
+
+//Decimal to Binary conversion : (13 in binary is 1101)
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int a = sc.nextInt();
+//         String binary = "";   //binary is string so concatention happens not addition
+//         while(a > 0){
+//             int rem = a % 2;
+//             binary = rem + binary;  //rem is printed fst the binary, as binaryof an digit is from left to right
+//             a = a /2;
+//         }
+//         System.out.print(binary);
+//         //System.out.println(Integer.toBinaryString(a));  //unsing inbuilt function
+//     }
+// }
+
+
+
+
+//Decimal to octal
+
+// Step	    Division	Quotient	Remainder
+// 1	    100 ÷ 8	      12    	   4
+// 2	    12 ÷ 8        1	           4
+// 3	    1 ÷ 8      	  0	           1
+
+//100 (decimal) = 144 (octal)
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int a = sc.nextInt();
+//         String binary = "";
+//         while(a>0){
+//             int rem = a % 8;
+//             binary = rem + binary;
+//             a = a / 8;
+//         }
+//         System.out.print(binary);
+//     }
+// }
+
+
+
+//Decimal to HexaDecimal:
+
+
+
+// | Step | Divide by 16 | Quotient | Remainder | Hex Digit |
+// | ---- | ------------ | -------- | --------- | --------- |
+// | 1    | 254 ÷ 16     | 15       | 14        | E         |
+// | 2    | 15 ÷ 16      | 0        | 15        | F         |
+
+//254 (decimal) = FE (hexadecimal)
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int a = sc.nextInt();
+//         String hexa = "";
+//         char[] arr = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B','C', 'D', 'E', 'F'};
+//         while(a>0){
+//             int rem = a % 16;
+//             hexa = arr[rem] + hexa;
+//             a = a / 16;
+//         }
+//         System.out.print(hexa);
+//     }
+// }
+
+
+
+
+//Spiral Traversal of matrix:
+
+// 1 2 3
+// 4 5 6
+// 7 8 9
+
+// 1 2 3 6 9 8 7 4 5
+//Works only for 3 * 3;
+
+
+// import java.util.*;
+// public class Main {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int r = 4;
+//         int c = 4;
+//         int matrix[][] = new int[r][c];
+//         for(int i = 0; i < r; i++) {
+//             for(int j = 0; j < c; j++) {
+//                 matrix[i][j] = sc.nextInt();
+//             }
+//         }
+//         for(int i = 0; i < r; i++) {
+//             for(int j = 0; j < c; j++) {
+//                 System.out.print(matrix[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         sc.close();
+//         spiral(matrix, r, c);
+//     }
+//         private static void spiral(int[][] a, int r, int c){
+//             int top = 0;
+//             int bottom = r -1;
+//             int left = 0;
+//             int right = c - 1;
+            
+//             for(int i=left;i<=right;i++){
+//                 System.out.print(a[top][i] +" ");
+//             }
+//             top++;
+//             for(int i=top;i<=bottom;i++){
+//                 System.out.print(a[i][right] + " ");
+//             }
+//             right--;
+//             for(int i=right;i>=left;i--){
+//                 System.out.print(a[bottom][i] + " ");
+//             }
+//             bottom--;
+//             for(int i=left;i<=right;i++){
+//                 System.out.print(a[bottom][i] + " ");
+//             }
+//         }
+//     }
+
+
+
+
+//Works for 4*4 aswell:
+
+// import java.util.*;
+// public class Main {
+//     public static void main(String[] args) {
+//         Scanner sc = new Scanner(System.in);
+//         int r = 3, c = 3;
+        
+//         int matrix[][] = new int[r][c];
+//         for(int i = 0; i < r; i++) {
+//             for(int j = 0; j < c; j++) {
+//                 matrix[i][j] = sc.nextInt();
+//             }
+//         }
+        
+//         System.out.println("Spiral Traversal:");
+//         spiral(matrix, r, c);
+//         sc.close();
+//     }
+//     private static void spiral(int[][] a, int r, int c){
+//         int top = 0, bottom = r - 1;
+//         int left = 0, right = c - 1;
+//         while(top <= bottom && left <= right) {
+//             for(int i = left; i <= right; i++) {
+//                 System.out.print(a[top][i] + " ");
+//             }
+//             top++;
+            
+//             for(int i = top; i <= bottom; i++) {
+//                 System.out.print(a[i][right] + " ");
+//             }
+//             right--;
+//             if(top <= bottom) {
+//                 for(int i = right; i >= left; i--) {
+//                     System.out.print(a[bottom][i] + " ");
+//                 }
+//                 bottom--;
+//             }
+//             if(left <= right) {
+//                 for(int i = bottom; i >= top; i--) {
+//                     System.out.print(a[i][left] + " ");
+//                 }
+//                 left++;
+//             }
+//         }
+//     }
+// }
+
+
+
+
+// Rotate a Matrix by 90 degrees:
+
+// 1 2 3
+// 4 5 6
+// 7 8 9
+
+// Rotated Matrix:
+// 7 4 1
+// 8 5 2
+// 9 6 3
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int r = 3;
+//         int c = 3;
+//         int matrix[][] = new int[r][c];
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix[i][j] = sc.nextInt();
+                
+//             }
+//         }
+        
+//         rotate(matrix, r);
+        
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         sc.close();
+//     }
+//         private static void rotate(int[][] arr, int n){
+//             for(int i=0;i<n;i++){
+//                 for(int j=i;j<n;j++){   //j has to start from i not 0
+//                     int temp = arr[i][j];
+//                     arr[i][j] = arr[j][i];
+//                     arr[j][i] = temp;
+//                 }
+//             }
+//             for(int i=0;i<n;i++){
+//                 int left = 0;
+//                 int right = n-1;
+//                 while(left < right){
+//                     int temp = arr[i][left];
+//                     arr[i][left] = arr[i][right];
+//                     arr[i][right] = temp;
+//                     left++;
+//                     right--;
+//                 }
+//             }
+            
+//         }
+// }
+
+
+
+
+
+
+//Swapping two arrays without temp:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr1[] = {1, 2, 3};
+//         int arr2[] = {4, 5, 6};
+//         for(int i=0;i<arr1.length;i++){
+//             arr1[i] = arr1[i] + arr2[i];
+//             arr2[i] = arr1[i] - arr2[i];
+//             arr1[i] = arr1[i] - arr2[i];
+//         }
+//         System.out.println(Arrays.toString(arr1));
+//         System.out.println(Arrays.toString(arr2));
+//     }
+// }
+
+
+
+
+
+
+//Swapping two strings without temp:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "Hello";
+//         String b = "World";
+//         a = a + b;
+//         b = a.substring(0, a.length() -b.length() );
+//         a = a.substring(b.length());
+//     }
+// }
+
+
+
+
+
+
+//Uppercase to Lowercase without builtIn function:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "HeLLO";
+//         String b = "WorLD";
+//         a = a + " " + b;
+//         char arr[] = a.toCharArray();
+//         for(int i=0;i<arr.length;i++){
+//             if(arr[i] >= 'A' && arr[i] <= 'Z'){
+//                 arr[i] = (char)(arr[i] + 32);
+//             }
+//         }
+//         System.out.print(arr);
+//     }
+// }
+
+
+
+//Lowercase to Uppercase without built In function:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "HeLLo";
+//         String b = "WoRLD";
+//         a = a + " " + b;
+//         char arr[] = a.toCharArray();
+//         for(int i=0;i<arr.length;i++){
+//             if(arr[i] >= 'a' && arr[i] <= 'z'){
+//                 arr[i] = (char)(arr[i] - 32);
+//             }
+//         }
+//         System.out.print(arr);
+//     }
+// }
+
+
+
+
+
+
+
+//Delete all Consonants from give string:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "Hello";
+//         String b = "World";
+//         a = a + " " + b;
+//         String vowels = "";
+//         for(int i=0;i<a.length();i++){
+//             char n = a.charAt(i);
+//             if(n =='a' || n == 'e' || n =='i' || n=='o' || n == 'u' || 
+//             n=='A' || n == 'E'  || n == 'I' || n == 'O' || n == 'U'){
+//                 vowels = vowels + n;
+//             }
+//         }
+//         System.out.print(vowels);
+//     }
+// }
+
+
+
+
+
+
+//Delete all Vowels from give string:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "Hello";
+//         String b = "World";
+//         a = a + " " + b;
+//         String consonants = "";
+//         for(int i=0;i<a.length();i++){
+//             char n = a.charAt(i);
+//             if(n != 'a' && n != 'e' && n != 'i' && n != 'o' && n != 'u' && 
+//             n != 'A' && n != 'E'  && n != 'I' && n != 'O' && n != 'U'){
+//                 consonants = consonants + n;
+//             }
+//         }
+//         System.out.print(consonants);
+//     }
+// }
+
+
+
+
+
+
+
+//Counting diff types of characters:
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int characters = 0;
+//         int numbers = 0;
+//         int space = 0;
+//         int specials = 0;
+//         String a = "Hello 0921 @ world";
+//         for(int i=0;i<a.length();i++){
+//             char n = a.charAt(i);
+//             if((n >= 'A' && n <= 'Z') || (n >= 'a' &&  n<= 'z')){
+//                 characters++;                
+//             }
+//             else if(n >= '0' && n <= '9'){
+//                 numbers++;
+//             }
+//             else if(n == ' '){
+//                 space++;     
+//             }
+//             else{
+//                 specials++;
+//             }
+//         }
+//         System.out.println(characters);
+//         System.out.println(numbers);
+//         System.out.println(space);
+//         System.out.println(specials);
+//     }
+// }
+
+
+
+
+
+
+
+// sort the characters of a string:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String b = "bcyxa";
+//         char a[] = b.toCharArray();
+//         for(int i=0;i<a.length;i++){
+//             for(int j=i+1;j<a.length;j++){
+//                 if(a[i] > a[j]){
+//                     char temp = a[i];
+//                     a[i] = a[j];
+//                     a[j] = temp;
+//                 }
+//             }
+//         }
+//         String out = new String(a);
+//         System.out.print(out);
+//     }
+// }
+
+
+
+
+
+
+//Addition of matrix:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int r = 3;
+//         int c = 3;
+//         int matrix1[][] = new int[r][c];
+//         int matrix2[][] = new int[r][c];
+//         int matrix_out[][] = new int[r][c];
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix1[i][j] = sc.nextInt();
+//             }
+//         }
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix2[i][j] = sc.nextInt();
+//             }
+//         }
+        
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix1[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         System.out.println();
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix2[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         System.out.println();
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix_out[i][j] = matrix1[i][j] + matrix2[i][j];
+//             }
+//         }
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix_out[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+
+
+
+//Subtraction of matrix:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int r = 3;
+//         int c = 3;
+//         int matrix1[][] = new int[r][c];
+//         int matrix2[][] = new int[r][c];
+//         int matrix_out[][] = new int[r][c];
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix1[i][j] = sc.nextInt();
+//             }
+//         }
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix2[i][j] = sc.nextInt();
+//             }
+//         }
+        
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix1[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         System.out.println();
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix2[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         System.out.println();
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix_out[i][j] = matrix1[i][j] - matrix2[i][j];
+//             }
+//         }
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix_out[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+
+
+
+//Multiplication of two matrix:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         System.out.println("Total no of rows?");
+//         int r = sc.nextInt();
+//         System.out.println("Total no of columns?");
+//         int c = sc.nextInt();
+//         int fst_matrix [][] = new int[r][c];
+//         int sec_matrix [][] = new int[r][c];
+//         int fin_matrix [][] = new int[r][c];
+//         System.out.print("First Matrix Elements:");
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 fst_matrix[i][j] = sc.nextInt();
+//             }
+//         }
+//         System.out.print("Second Matrix Elements");
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 sec_matrix[i][j] = sc.nextInt();
+//             }
+//         }
+//         System.out.println("First Matrix:");
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(fst_matrix[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         System.out.println();
+//         System.out.println("Secong Matrix: ");
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(sec_matrix[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         System.out.println();
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 fin_matrix[i][j] = fst_matrix[i][j] * sec_matrix[i][j];
+//             }
+//         }
+//         System.out.println();
+//         System.out.println("Final Matrix:");
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(fin_matrix[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//     }
+// }
+
+
+
+
+
+
+
+
+//Sum of diagonal Element of an Matrix:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int r = 3;
+//         int c = 3;
+//         int sum = 0;
+//         int matrix[][] = new int[r][c];
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 matrix[i][j] = sc.nextInt();
+//             }
+//         }
+//         for(int i=0;i<r;i++){
+//             for(int j=0;j<c;j++){
+//                 System.out.print(matrix[i][j] + " ");
+//             }
+//             System.out.println();
+//         }
+//         for(int i=0;i<r;i++){
+//             sum = sum  + matrix[i][i];
+//         }
+//         System.out.print(sum);
+        
+//     }
+// }
+
+
+
+
+
+
+
+
+
+//Reversing an Array:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {1, 2, 3, 4, 5};
+//         int left = 0;
+//         int right = arr.length - 1;
+//         while(left < right){
+//             // int temp = arr[left];
+//             // arr[left] = arr[right];
+//             // arr[right] = temp;
+//             arr[left] = arr[left] + arr[right];
+//             arr[right] = arr[left] - arr[right];
+//             arr[left] = arr[left] - arr[right];
+//             left++;
+//             right--;
+//         }
+//         System.out.print(Arrays.toString(arr));
+        
+//     }
+// }
+
+
+
+
+
+//String Palindrome check:
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "madam";
+//         char arr[] = a.toCharArray();
+//         boolean not_palindrome = false;
+//         int left = 0;
+//         int right = arr.length - 1;
+//         while(left < right){
+//             if(a.charAt(left) != a.charAt(right)){
+//                 not_palindrome = true;
+//             }
+//             left++;
+//             right--;
+//         }
+//         if(not_palindrome){
+//             System.out.print("Not Palindrome");
+//         }
+//         else{
+//             System.out.print("Palindrome");
+//         }
+//     }
+// }
+
+
+
+
+
+//Array Rotation - Left Rotation using new array:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int arr[] = {1, 2, 3, 4, 5};
+//         int n = arr.length;
+//         int rotate = 2;
+//         int arr1[] = new int[arr.length];
+//         rotate = rotate % n;
+//         int k = 0;
+//         for(int i=rotate;i<arr.length;i++){
+//             arr1[k] = arr[i];
+//             k++;
+//         }
+//         for(int i=0;i<rotate;i++){
+//             arr1[k] = arr[i];
+//             k++;
+//         }
+//         System.out.print(Arrays.toString(arr1));
+//     }
+// }
+
+
+
+
+// Array Rotation - Right Rotation using new array : 
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int arr[] = {1, 2, 3, 4, 5};
+//         int arr1[] = new int[arr.length];
+//         int n = arr.length;
+//         int rotate = 2;
+//         rotate = rotate % n;
+//         int k = 0;
+//         for(int i=rotate + 1;i<n;i++){
+//             arr1[k] = arr[i];
+//             k++;
+//         };
+//         for(int i=0;i<=rotate; i++){
+//             arr1[k] = arr[i];
+//             k++;
+//         }
+//         System.out.print(Arrays.toString(arr1));
+//     }
+// }
+
+
+
+
+
+
+
+
+
+
+//Array rotation without new array - left rotation:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int arr[] = {1, 2, 3, 4, 5};
+//         int rotate = 2;
+//         int n = arr.length;
+//         rotate = rotate % n;
+//         for(int i=0;i<rotate;i++){
+//             int first = arr[0];
+//             for(int j=0;j<n-1;j++){
+//                 arr[j] = arr[j+1];
+//             }
+//             arr[n-1] = first;
+//         }
+//         System.out.print(Arrays.toString(arr));
+        
+//     }
+// }
+
+
+
+
+//Array rotatio without new array - right rotation:
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         int arr[] = {1, 2, 3, 4, 5};
+//         int rotate = 2;
+//         rotate = rotate % arr.length;
+//         for(int i=0;i<rotate;i++){
+//             int last = arr[arr.length - 1];
+//             for(int j=arr.length-2;j>=0;j--){
+//                 arr[j+1] = arr[j];
+//             }
+//             arr[0] = last;
+//         }
+//         System.out.print(Arrays.toString(arr));
+//     }
+// }
+
+
+
+
+
+
+
+
+
+//Substring search: 
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String one = "Hello world";
+//         String two = "world";
+//         int index = 0;
+//         for(int i=0;i<=one.length() - two.length() ; i++){
+//             int j ;  //j declared here itself
+//             for(j=0;j<two.length();j++){
+//                 if(one.charAt(i+j) != two.charAt(j)){
+//                     break;
+//                 }
+//             }
+//             if(j == two.length()){
+//                 index = i;
+//                 break;
+//             }
+//         }
+//         if(index == 0){
+//             System.out.print("No substring found");
+//         }
+//         else{
+//             System.out.print("Substring found at: " + index);
+//         }
+//     }
+// }
+
+
+
+
+
+//Valid Anagram:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         Scanner sc = new Scanner(System.in);
+//         String a = "litsen";
+//         String b = "silent";
+//         boolean not_anagram = false;
+//         int arr[] = new int[26];
+//         for(int i=0;i<a.length();i++){
+//             arr[a.charAt(i)- 'a']++;
+//         }
+//         for(int i=0;i<b.length();i++){
+//             arr[b.charAt(i) - 'a']--;
+//         }
+//         for(int i=0;i<arr.length;i++){
+//             if(arr[i] != 0){
+//                 not_anagram = true;
+//                 break;
+//             }
+//         }
+//         if(not_anagram){
+//             System.out.print("Not an anagram");
+//         }
+//         else{
+//             System.out.print("Anagram");
+//         }
+        
+//     }
+// }
+
+
+
+
+
+//Kadens Algorithm - max sum subarray:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {-2,1,-3,4,-1,2,1,-5,4};
+//         int max = Integer.MIN_VALUE;
+//         int sum = 0;
+//         for(int i=0;i<arr.length;i++){
+//             for(int j=i;j<arr.length;j++){
+//                 sum = 0;
+//                 for(int k=i;k<=j;k++){
+//                     sum = sum + arr[k];
+//                 }
+//                 max = Math.max(sum, max);
+//             }
+//         }
+//         System.out.print(max);
+//     }
+// }
+
+
+
+
+//Move zeros to end - using array:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {1, 0, 2, 0, 3};
+//         int new_arr[] = new int[arr.length];
+//         int n = arr.length - 1;
+//         int m = 0;
+//         for(int i=0;i<arr.length;i++){
+//             if(arr[i] == 0){
+//                 new_arr[n] = arr[i];
+//                 n--;
+//             }
+//             else{
+//                 new_arr[m] = arr[i];
+//                 m++;
+//             }
+//         }
+//         System.out.print(Arrays.toString(new_arr));
+//     }
+// }
+
+
+
+
+//Move zeros to end - without new Array:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int temp = 0;
+//         int arr[] = {4,0,4,0,4};
+//         for(int i=0;i<arr.length;i++){
+//             for(int j=i+1;j<arr.length;j++){
+//                 if(arr[j-1] == 0){
+//                     temp = arr[j];
+//                     arr[j] = arr[j-1];
+//                     arr[j-1] = temp;
+//                 }
+//             }
+//         }
+//         System.out.print(Arrays.toString(arr));
+//     }
+// }
+
+
+
+
+//Move Zeors to end - without using multiple loop:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {0,0,1,2,3};
+//         int n = 0;
+//         for(int i=0;i<arr.length;i++){
+//             if(arr[i] != 0 ){
+//                 arr[n] = arr[i];
+//                 n++;
+//             }
+//         }
+//         for(int i=3;i<arr.length;i++){
+//             arr[i] = 0;
+//         }
+//         System.out.print(Arrays.toString(arr));
+//     }
+// }
+
+
+
+//Valid Anagram:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "anagram";
+//         String b = "nagaam";
+        
+//          if (a.length() != b.length()) {
+//             System.out.print("Not an Anagram");
+//             return;
+//         }
+//         int arr[] = new int[26];
+//         for(int i=0;i<a.length();i++){
+//             int c = a.charAt(i) -'a';
+//             arr[c]++;
+//         }
+//         for(int i=0;i<b.length();i++){
+//             int c = b.charAt(i) -'a';
+//             arr[c]--;
+//         }
+//         boolean flag = false;
+//         for(int i=0;i<26;i++){
+//             if(arr[i] > 0){
+//                 flag = true;
+//             }
+//         }
+//         if(flag){
+//             System.out.print("Not an Anagram");
+//         }
+//         else{
+//             System.out.print("Anagram");
+//         }
+        
+//     }
+// }
+
+
+
+
+
+//Longest common prefix:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String arr[] = {"@home","@host","@hover"};
+//         Arrays.sort(arr);
+//         String a = arr[0];
+//         String b = arr[arr.length - 1];
+//         //System.out.println(Arrays.toString(arr));
+//         int count = 0;
+//         for(int i=0;i<a.length();i++){
+//             if(a.charAt(i) == b.charAt(i)){
+//                 count++;
+//             }
+//             else{
+//                 break;
+//             }
+//         } 
+//         System.out.print(a.substring(0, count));
+//     }
+// }
+
+
+
+
+
+//Two sum:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {2, 7, 11, 15};
+//         int target= 9;
+//         for(int i=0;i<arr.length;i++){
+//             for(int j=i+1;j<arr.length;j++){
+//                 if(arr[i] + arr[j] == target){
+//                     System.out.print(Arrays.toString(new int[]{i, j}));
+//                     return;
+//                 }
+//             }
+//         }
+//         System.out.print("");
+//     }
+// }
+
+
+
+
+
+
+
+
+// First non repeating character:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "aa";
+//         Map<Character, Integer> map = new HashMap<>();
+//         for(int i=0;i<a.length();i++){
+//             char c = a.charAt(i);
+//             if(map.containsKey(c)){
+//                 map.put(c, map.get(c) + 1);
+//             }
+//             else{
+//                 map.put(c, 1);
+//             }
+//         }
+//         //System.out.println(map);       
+//       for(int i=0;i<a.length();i++){
+//           char m = a.charAt(i);
+//           int x = map.get(m);
+//           if(x == 1){
+//               System.out.print(i);
+//               return;
+//           }
+//       }
+//       System.out.print(-1);
+//     }   
+// }
+
+
+
+
+
+
+
+
+
+
+
+//Valid Palindrome:
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "RaceCar";
+//         a = a.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
+//         int x = 0;
+//         int b = a.length()-1;
+//         while(x<b){
+//             if(a.charAt(x) != a.charAt(b)){
+//                 System.out.print("Not Palindrome");
+//                 return;
+//             }
+//             else{
+//                 x++;
+//                 b--;
+//             }
+//         }
+//         System.out.print("Palindrome");
+//     }
+// }
+
+
+
+
+
+
+
+
+//Remove duplicates from sorted array:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {1};
+//         if(arr.length==0){
+//             System.out.print(0);
+//             return;
+//         }
+//         int a = arr[0];
+//         int m = 1;
+//         for(int i=1;i<arr.length;i++){
+//             if(a!=arr[i]){
+//                 arr[m] = arr[i];
+//                 a = arr[i];
+//                 m++;
+//             }
+//         }
+//         System.out.println(m);
+//         System.out.print(Arrays.toString(arr));
+//     }
+// }
+
+
+
+
+
+
+
+//Maximum subarray of size k:
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         int arr[] = {-2,-1,-3,-4};
+//         int k = 2;
+//         int sum= 0;
+//         for(int i=0;i<k;i++){
+//             sum = sum + arr[i];
+//         }
+//         int max = sum;
+//         for(int i=k, j=0;i<arr.length;i++,j++){
+//             sum = sum + arr[i] - arr[j];
+//             max = Math.max(sum, max);       
+//         }
+//         System.out.print(max);
+//     }
+// }
+
+
+
+
+
+
+
+//Longest substring without repeating characters - using Map:
+
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "abcabcbb";
+//         Map<Character, Integer> map = new HashMap<>();
+//         int sum = 0;
+//         int max = 0;
+//         for(int i=0;i<a.length();i++){
+//             char c = a.charAt(i);
+//             if(map.containsKey(c)){
+//                 sum = Math.max(sum, map.get(c) + 1);
+//             }
+//             map.put(c, i);
+//             max = Math.max(max, i - sum + 1);
+//         }
+//         System.out.print(max);
+//     }
+// }
+
+
+
+
+
+//Longest substring without repeating characters - using Set:
+
+
+// import java.util.*;
+// public class Main{
+//     public static void main(String args[]){
+//         String a = "abcabcbb";
+//         int sum = 0;
+//         int max = 0;
+//         for(int i=0;i<a.length();i++){
+//             Set<Character>set = new HashSet<>();
+//             for(int j=i;j<a.length();j++){
+//                 if(set.contains(a.charAt(j))){
+//                     break;
+//                 }
+//                 set.add(a.charAt(j));
+//                 max = Math.max(max, j-i+1);
+//             }
+//         }
+//         System.out.print(max);
+//     }
+// }
+
+
+
+
+
+

@@ -1,0 +1,685 @@
+Arrays and Hashing:
+
+
+1.Concatenation of Array
+
+Input: nums = [1,4,1,2]
+
+Output: [1,4,1,2,1,4,1,2]
+
+Input: nums = [1,4,1,2]
+
+Output: [1,4,1,2,1,4,1,2]
+
+class Solution {
+    public int[] getConcatenation(int[] nums) {
+        int n = nums.length;
+        int [] arr = new int[n*2];
+        for(int i=0;i<n;i++){
+            arr[i] = arr[i+n] = nums[i];
+        }
+        return arr;
+
+    }
+}
+
+
+
+
+
+2.Contains Duplicate
+
+Input: nums = [1, 2, 3, 3]
+
+Output: true
+
+Input: nums = [1, 2, 3, 4]
+
+Output: false
+
+class Solution {
+    public boolean hasDuplicate(int[] nums) {
+        int n = nums.length;
+        for(int i=0;i<n;i++){
+            for(int j=i+1;j<n;j++){
+                if(nums[i] == nums[j]){
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+}
+
+
+
+3.Valid Anagram
+
+Input: s = "racecar", t = "carrace"
+
+Output: true
+
+Input: s = "jar", t = "jam"
+
+Output: false
+
+class Solution {
+    public boolean isAnagram(String s, String t) {
+        if(s.length()!=t.length()){
+            return false;
+        }
+        int n = s.length();
+        int m = t.length();
+        int [] arr = new int [26];
+        for(int i=0;i<n;i++){
+            arr[s.charAt(i) - 'a']++;
+        }
+        for(int j=0;j<m;j++){
+            arr[t.charAt(j) -'a']--;
+        }
+        for(int i=0;i<arr.length;i++){
+            if(arr[i] > 0){
+                return false;
+            }
+        }
+        return true;
+    }
+    
+    
+}
+
+
+4.Two Sum
+
+Input: nums = [3,4,5,6], target = 7
+
+Output: [0,1]
+
+Input: nums = [4,5,6], target = 10
+
+Output: [0,2]
+
+Input: nums = [4,5,6], target = 10
+
+Output: [0,2]
+
+class Solution {
+    public int[] twoSum(int[] nums, int target) {
+        for(int i=0;i<nums.length;i++){
+            for(int j=i+1;j<nums.length;j++){
+                if(nums[i] + nums[j] == target){
+                    return new int[] {i, j};
+                }
+            }
+        }
+        return new int[0];
+    }
+}
+
+
+5.Longest Common Prefix
+
+Input: strs = ["bat","bag","bank","band"]
+
+Output: "ba"
+
+Input: strs = ["dance","dag","danger","damage"]
+
+Output: "da"
+
+Input: strs = ["neet","feet"]
+
+Output: ""
+
+class Solution {
+    public String longestCommonPrefix(String[] strs) {
+        if(strs.length == 0) return "";
+        Arrays.sort(strs);
+        int n = 0;
+        String a = strs[0];
+        String b = strs[strs.length - 1];
+        for(int i=0;i<a.length();i++){
+            if(a.charAt(i) == b.charAt(i)){
+                n++;
+            }else{
+                break;
+            }   
+        }
+            if(n==0){
+                return "";
+            }
+            return a.substring(0,n);
+    }
+}
+
+
+
+6.Remove Element
+You are given an integer array nums and an integer val. Your task is to remove all occurrences of val from nums in-place.
+
+After removing all occurrences of val, return the number of remaining elements, say k, such that the first k elements of nums do not contain val.
+
+Input: nums = [1,1,2,3,4], val = 1
+
+Output: [2,3,4]
+
+Input: nums = [0,1,2,2,3,0,4,2], val = 2
+
+Output: [0,1,3,0,4]
+
+class Solution {
+    public int removeElement(int[] nums, int val) {
+        int n = 0;
+        for(int i=0;i<nums.length;i++){
+            if(nums[i] != val){
+                nums[n] = nums[i];
+                n++;
+            }
+        }
+        return n;
+    }
+}
+
+
+7.Majority Element:
+
+Input: nums = [5,5,1,1,1,5,5]
+
+Output: 5
+
+Input: nums = [2,2,2]
+
+Output: 2
+
+class Solution {
+    public int majorityElement(int[] nums) {
+        int count = 0;
+        int Candidate = 0;
+        for(int i=0;i<nums.length;i++){
+            if(count == 0){
+                Candidate = nums[i];
+            }   
+            if(Candidate == nums[i]){
+                count++;
+            }
+            else{
+                count--;
+            }
+        }
+        return Candidate;
+    }
+}
+
+Another approach:
+
+class Solution {
+    public int majorityElement(int[] nums) {
+        Map<Integer, Integer> map = new HashMap<>();
+        for(int i=0;i<nums.length;i++){
+            if(map.containsKey(nums[i])){
+                map.put(nums[i], map.get(nums[i])+1);
+            }else{
+            map.put(nums[i],1);
+            }
+        }
+        System.out.print(map);
+        int sum = 0;
+        for(int var : map.keySet()){
+            sum = Math.max(sum, map.get(var));
+        }
+        int ans = 0;
+        for(Map.Entry<Integer, Integer> entry : map.entrySet()){
+            if(entry.getValue() == sum){
+                ans = entry.getKey();
+            }
+        }
+        return ans;
+    }
+}
+
+
+
+
+8.reversing a String:
+
+public class Main {
+    public static void main(String[] args) {
+        String s = "hello";
+        char[] arr = s.toCharArray();
+
+        int left = 0;
+        int right = arr.length - 1;
+
+        while(left < right) {
+            char temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+            left++;
+            right--;
+        }
+
+        String reversed = new String(arr);
+        System.out.println(reversed);
+    }
+}
+
+
+
+Another approach:
+Time Complexity : O(n)
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner (System.in);
+		String input = sc.nextLine();
+		int a = input.length();
+		char [] arr =new char [a];
+		int n = 0;
+		for(int i=a-1;i>=0;i--){
+		    arr[n] = input.charAt(i);
+		    n++;
+		}
+		String result = new String(arr);
+		System.out.println(result);
+	}
+}
+
+
+
+
+Another Approach:
+Time Complexity : O(1)
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String input = sc.nextLine();
+
+        StringBuilder sb = new StringBuilder(input);
+        sb.reverse();   // reverses in-place
+
+        System.out.println(sb.toString());
+    }	
+}
+
+
+
+9.Perfect Number:
+import java.util.*;
+public class Main{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int num = 0;
+        for(int i=1;i<=a/2;i++){
+            if(a%i ==0){
+                num = num + i;
+            }
+        }
+        if(num == a && a>0){
+            System.out.print("perfect Num");
+        }
+        else{
+            System.out.print("Not perfect");
+        }
+    }
+}
+
+
+10.Top K Frequent Elements
+
+Input: nums = [1,2,2,3,3,3], k = 2
+
+Output: [2,3]
+
+Input: nums = [7,7], k = 1
+
+Output: [7]
+
+
+class Solution {
+    public int[] topKFrequent(int[] nums, int k) {
+        Map <Integer, Integer> map = new HashMap<>();
+        for(int i=0;i<nums.length;i++){
+            if(map.containsKey(nums[i])){
+                map.put(nums[i], map.get(nums[i]) + 1);
+            }
+            else{
+                map.put(nums[i], 1);
+            }
+        }
+        System.out.println(map);
+        Map<Integer, List<Integer>> mapout = new HashMap<>();
+        for(int a : map.keySet()){
+            int num = map.get(a);
+            if(!mapout.containsKey(num)){
+                mapout.put(num, new ArrayList<Integer>());
+            }
+            mapout.get(num).add(a);
+        }
+        System.out.print(mapout);
+
+        int index = 0;
+        int[] result = new int[k];
+        for(int i=nums.length;i>=1;i--){
+            if(mapout.containsKey(i)){
+                for(int a : mapout.get(i)){
+                    if(index <k){
+                        result[index] = a;
+                        index++;
+                    }
+                    else{
+                        break;
+                    }
+                }
+            }
+        } 
+        return result;
+    }
+
+}
+
+11.Products of Array Except Self
+
+Input: nums = [1,2,4,6]
+
+Output: [48,24,12,8]
+
+Input: nums = [-1,0,1,2,3]
+
+Output: [0,-6,0,0,0]
+
+class Solution {
+    public int[] productExceptSelf(int[] nums) {
+        int ans[] = new int[nums.length];
+        for(int i=0;i<nums.length;i++){
+            int sol = 1;
+            for(int j=0;j<nums.length;j++){
+                if(i!=j){
+                    sol = sol * nums[j];
+                }
+            }
+            ans[i] = sol;
+        }
+        return ans;
+    }
+}  
+
+
+12.Prime Number:
+
+import java.util.*;
+public class Main{
+    public static void main(String args[]){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a == 1){
+            System.out.print("Not a prime num");
+            return;
+        }
+        else{
+            for(int i=2;i<=Math.sqrt(a);i++){
+                if(a % i ==0){
+                    System.out.print("Not a prime num");
+                    return;
+                }
+            }
+            System.out.print("prime Num");
+        }
+        
+    }
+}
+
+
+13.First 31 Prime Numbers:
+
+public class Main {
+    
+    public static void main(String[] args) {
+        printFirstNPrimes(31);
+    }
+
+    public static void printFirstNPrimes(int n) {
+        int count = 0;   
+        int num = 2;     
+
+        while (count < n) {
+            if (isPrime(num)) {
+                System.out.print(num + " ");
+                count++;
+            }
+            num++;
+        }
+    }
+
+    public static boolean isPrime(int num) {
+        if (num <= 1) return false;
+        for (int i = 2; i <= Math.sqrt(num); i++) {
+            if (num % i == 0) return false;
+        }
+        return true;
+    }
+}
+
+
+
+14.Group Anagrams
+
+Input: strs = ["act","pots","tops","cat","stop","hat"]
+
+Output: [["hat"],["act", "cat"],["stop", "pots", "tops"]]
+
+Input: strs = ["x"]
+
+Output: [["x"]]
+
+Input: strs = [""]
+
+Output: [[""]]
+
+
+class Solution {
+    public List<List<String>> groupAnagrams(String[] strs) {
+        Map<String, List<String>> map = new HashMap<>();
+        for(String var : strs){
+            char arr[] = var.toCharArray();
+            Arrays.sort(arr);
+            String sort = new String(arr);
+            map.putIfAbsent(sort, new ArrayList<>());
+            map.get(sort).add(var);
+        }
+       return new ArrayList<>(map.values());
+    }
+}
+
+Another approach:
+
+class Solution {
+    public List<List<String>> groupAnagrams(String[] strs) {
+        if(strs == null) return new ArrayList<>();
+        HashMap<Integer, List<String>> map = new HashMap<>();
+        int [] arr = { 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41,  43, 47, 53, 59, 61, 67, 71,
+            73, 79, 83, 89, 97, 101};
+            
+            for(String var : strs){
+                int prod = 1;
+                for(int i=0;i<var.length();i++){
+                    prod *= arr[var.charAt(i) - 'a'];
+                }
+                if(map.containsKey(prod)){
+                    map.get(prod).add(var);
+                }
+                else{
+                    map.put(prod, new ArrayList<>());
+                    map.get(prod).add(var);
+                }
+            }
+            System.out.println(map);
+            List<List<String>> res = new ArrayList<>();
+            for(List<String> var : map.values()){
+                res.add(var);
+            }
+            System.out.print(res);
+            return res; 
+    }
+}
+
+
+
+15.Sort an Array:
+
+Input: nums = [10,9,1,1,1,2,3,1]
+
+Output: [1,1,1,1,2,3,9,10]
+
+Input: nums = [5,10,2,1,3]
+
+Output: [1,2,3,5,10]
+
+
+class Solution {
+    public int[] sortArray(int[] nums) {
+        int temp = 0;
+        for(int i=0;i<nums.length;i++){
+            for(int j=i+1;j<nums.length;j++){
+                if(nums[i] > nums[j]){
+                    temp = nums[i];
+                    nums[i] = nums[j];
+                    nums[j] = temp;
+                }
+            }
+        }
+        return nums;
+    }
+}
+
+
+Another approach: Counting Sort
+
+class Solution {
+    public int[] sortArray(int[] nums) {
+
+        Map<Integer, Integer> map = new HashMap<>();
+        int min = nums[0], max = nums[0];
+        for (int i = 0; i < nums.length; i++) {
+
+            if (map.containsKey(nums[i])) {
+                map.put(nums[i], map.get(nums[i]) + 1);
+            } else {
+                map.put(nums[i], 1);
+            }
+
+            if (nums[i] < min) {
+                min = nums[i];
+            }
+
+            if (nums[i] > max) {
+                max = nums[i];
+            }
+        }
+
+        int index = 0;
+
+        for (int i = min; i <= max; i++) {
+            while (map.getOrDefault(i, 0) > 0) {
+                nums[index] = i;
+                index++;
+                map.put(i, map.get(i) - 1);
+            }
+        }
+
+        return nums;
+    }
+}
+
+
+16.Sort Colors
+
+Input: nums = [1,0,1,2]
+
+Output: [0,1,1,2]
+
+Input: nums = [2,1,0]
+
+Output: [0,1,2]
+
+class Solution {
+    public void sortColors(int[] nums) {   
+        int temp = 0;
+        for(int i=0;i<nums.length;i++){
+            for(int j=i+1;j<nums.length;j++){
+                if(nums[i] > nums[j]){
+                    temp = nums[i];
+                    nums[i] = nums[j];
+                    nums[j] = temp;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+17. Min swaps to make an arr even or odd:
+
+Input:  [2, 4, 6, 1, 3, 5]
+Output: 0
+
+Input:  [1, 2, 3, 4, 5, 6]
+Output: 3
+
+
+import java.util.*;
+public class Main
+{
+    public static int swap(int arr[]){
+    int odd = swapOdd(arr);
+    int even = swapEven(arr);
+    return Math.min(odd, even);
+    }
+    private static int swapOdd(int arr[]){
+        int oddCount = 0;
+        int swap = 0;
+        for(int i=0;i<arr.length;i++){
+            if(arr[i]%2 ==1) {
+                oddCount++;
+        }
+        else{
+            swap = swap + oddCount;
+        }
+        
+    }
+    return swap;
+    }
+    private static int swapEven(int arr[]){
+        int evenCount = 0;
+        int swap = 0;
+        for(int i=0;i<arr.length;i++){
+            if(arr[i] % 2 == 0){
+                evenCount++;
+            }
+            else{
+                swap = swap + evenCount;
+            }
+        }
+        return swap;
+    }
+	public static void main(String[] args) {
+	    int arr[] = {1,3,2, 4, 5, 6};
+	    int a = swap(arr);
+	    System.out.print(a);
+	}
+}
+
+
+
+
+
+
+
